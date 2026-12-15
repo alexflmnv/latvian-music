@@ -172,13 +172,17 @@
 ],
 "al": "Lentu Gabalini",
 "sp": "39leI9aam8WOVv3TkHGBYU",
-"y": 1983,
-"ap": true,
+"y": 1981,
+"ap": false,
 "d": 1980,
 "c": "LV",
 "yt": "syy8NSz6ulk",
 "added": "2023-08-20",
-"note": {}
+"note": {
+"en": "From the tape album \"Bolderājas dzelzceļš\" (1981); lyrics by Hardijs Lediņš and Juris Boiko.",
+"ru": "С магнитоальбома «Bolderājas dzelzceļš» (1981); слова Хардийса Ледыньша и Юриса Бойко.",
+"lv": "No magnetofonalbuma \"Bolderājas dzelzceļš\" (1981); vārdi – Hardijs Lediņš un Juris Boiko."
+}
 },
 {
 "n": 13,
@@ -320,13 +324,17 @@
 ],
 "al": "60-tie, Vol. 1",
 "sp": "5jxFLP2NGUbk5chwdcR1yQ",
-"y": 1965,
-"ap": true,
+"y": 1967,
+"ap": false,
 "d": 1960,
 "c": "LV",
 "yt": "9jpzZucUzN8",
 "added": "2023-11-26",
-"note": {}
+"note": {
+"en": "From the film \"Elpojiet dziļi\" (Breathe Deeply, 1967); music by Imants Kalniņš.",
+"ru": "Из фильма «Дышите глубже» (1967); музыка Иманта Калныньша.",
+"lv": "No filmas \"Elpojiet dziļi\" (1967); mūzika – Imants Kalniņš."
+}
 },
 {
 "n": 20,
@@ -339,13 +347,17 @@
 ],
 "al": "60-tie, Vol.2",
 "sp": "1R7fdrpcmCPtA6UiWhctmC",
-"y": 1965,
-"ap": true,
+"y": 1967,
+"ap": false,
 "d": 1960,
 "c": "LV",
 "yt": "eQ0LIYqVEwM",
 "added": "2023-11-26",
-"note": {}
+"note": {
+"en": "From the film \"Elpojiet dziļi\" (Breathe Deeply, 1967); music by Imants Kalniņš.",
+"ru": "Из фильма «Дышите глубже» (1967); музыка Иманта Калныньша.",
+"lv": "No filmas \"Elpojiet dziļi\" (1967); mūzika – Imants Kalniņš."
+}
 },
 {
 "n": 24,
@@ -585,7 +597,7 @@
 ],
 "al": "Dziesmu Izlase, Vol.1 (1981-1982)",
 "sp": "42lMpD35EFRjr6TiKFxeVU",
-"y": 1983,
+"y": 1982,
 "ap": true,
 "d": 1980,
 "c": "LV",
@@ -613,9 +625,9 @@
 "yt": "BEFpumlJp1M",
 "added": "2024-03-16",
 "note": {
-"en": "Anthem of the 1988–89 Baltic independence movement, sung in three languages.",
-"ru": "Гимн движения за независимость Балтии 1988–89 годов, поётся на трёх языках.",
-"lv": "Baltijas neatkarības kustības himna (1988–89), dziedāta trīs valodās."
+"en": "Unofficial anthem of the Baltic Way (23 August 1989); music by Boriss Rezņiks, words by Valdis Pavlovskis.",
+"ru": "Неофициальный гимн «Балтийского пути» (23 августа 1989); музыка Бориса Резника, слова Валдиса Павловскиса.",
+"lv": "Baltijas ceļa (1989. gada 23. augusts) neoficiālā himna; mūzika – Boriss Rezņiks, vārdi – Valdis Pavlovskis."
 }
 },
 {
@@ -1319,25 +1331,6 @@
 "note": {}
 },
 {
-"n": 82,
-"t": "Uruguay",
-"p": [
-"Stones & Holes"
-],
-"a": [
-"stones-holes"
-],
-"al": "Stones & Holes",
-"sp": "40nMgM5yzKfTTtyPzWSzou",
-"y": 2011,
-"ap": false,
-"d": 2010,
-"c": "LV",
-"yt": "o7b_F502m28",
-"added": "2025-04-13",
-"note": {}
-},
-{
 "n": 84,
 "t": "Alus",
 "p": [
@@ -1555,9 +1548,9 @@
 "yt": "GA_8yvJyvx8",
 "added": "2026-02-01",
 "note": {
-"en": "Choral song, a signature piece of the Latvian Song and Dance Festival.",
-"ru": "Хоровая песня, один из символов Праздника песни и танца Латвии.",
-"lv": "Kordziesma, viens no Dziesmu un deju svētku simboliem."
+"en": "Choral song to words from Rainis's poem \"Daugava\"; the unofficial anthem of the Latvian Song Festival.",
+"ru": "Хоровая песня на слова поэмы Райниса «Даугава»; неофициальный гимн Праздника песни.",
+"lv": "Kordziesma ar Raiņa poēmas \"Daugava\" vārdiem; Dziesmu svētku neoficiālā himna."
 }
 },
 {
@@ -1820,38 +1813,15 @@
 "yt": "w1veYAJfrn0",
 "added": "2026-11-14",
 "note": {}
-},
-{
-"n": 118,
-"t": "Disco roze",
-"p": [
-"Gunārs Rozenbergs"
-],
-"a": [
-"gunars-rozenbergs"
-],
-"al": "Laura",
-"sp": "5b51cvJfLNNNcpUON9P6lE",
-"y": 1980,
-"ap": false,
-"d": 1980,
-"c": "LV",
-"yt": "IJr979G_a5M",
-"added": "2026-11-17",
-"note": {
-"en": "Appears twice in the playlist (see track 96).",
-"ru": "Встречается в плейлисте дважды (см. трек 96).",
-"lv": "Sarakstā ir divreiz (sk. 96. ierakstu)."
-}
 }
 ],
 "artists": {
 "raimonds-pauls": {
 "id": "raimonds-pauls",
 "bio": {
-"en": "Latvian composer and pianist, the best-known author of Latvian popular song. Since the 1960s he has written hundreds of songs, film scores and musicals; in the 1980s his songs for Alla Pugacheva and Laima Vaikule made him famous across the USSR. He was Latvia's Minister of Culture in 1989–1993.",
-"ru": "Латвийский композитор и пианист, самый известный автор латышской эстрадной песни. С 1960-х написал сотни песен, музыку к фильмам и мюзиклам; в 1980-е песни для Аллы Пугачёвой и Лаймы Вайкуле прославили его на весь СССР. В 1989–1993 годах был министром культуры Латвии.",
-"lv": "Latviešu komponists un pianists, pazīstamākais latviešu estrādes dziesmu autors. Kopš 60. gadiem sarakstījis simtiem dziesmu, kino mūziku un mūziklus; 80. gados dziesmas Allai Pugačovai un Laimai Vaikulei padarīja viņu slavenu visā PSRS. 1989.–1993. gadā bija kultūras ministrs."
+"en": "Raimonds Pauls, born in 1936 in Riga's Iļģuciems district, is the most famous composer of Latvian popular song. A jazz pianist by training, from the 1960s he led the Riga Estrada Orchestra, where singers such as Nora Bumbiere, Ojārs Grīnbergs and Margarita Vilcāne began their careers, and in 1973 he founded the ensemble Modo. He has written hundreds of songs, film scores and musicals; \"Dāvāja Māriņa\", sung in Latvian by Aija Kukule and Līga Kreicberga, became \"A Million Roses\" in Russian and a hit for Alla Pugacheva across the USSR. He was named People's Artist of the USSR in 1985 and served as Latvia's Minister of Culture from 1989 to 1993. Almost every decade of this guide passes through his songs.",
+"ru": "Раймонд Паулс (род. в 1936 году в рижском районе Ильгюциемс) — самый известный композитор латышской эстрадной песни. Джазовый пианист по образованию, с 1960-х он руководил Рижским эстрадным оркестром, где начинали Нора Бумбиере, Оярс Гринбергс и Маргарита Вилцане, а в 1973 году основал ансамбль Modo. Он написал сотни песен, музыку к фильмам и мюзиклам; «Dāvāja Māriņa», спетая по-латышски Аей Кукуле и Лигой Крейцберга, по-русски стала «Миллионом алых роз» и хитом Аллы Пугачёвой на весь СССР. В 1985 году получил звание народного артиста СССР, в 1989–1993 годах был министром культуры Латвии. Его песни проходят почти через все десятилетия этого путеводителя.",
+"lv": "Raimonds Pauls (dz. 1936. gadā Rīgā, Iļģuciemā) ir pazīstamākais latviešu estrādes dziesmu komponists. Pēc izglītības džeza pianists, kopš 60. gadiem viņš vadīja Rīgas estrādes orķestri, kurā karjeru sāka Nora Bumbiere, Ojārs Grīnbergs un Margarita Vilcāne, bet 1973. gadā dibināja ansambli \"Modo\". Viņš sarakstījis simtiem dziesmu, kino mūziku un mūziklus; Aijas Kukules un Līgas Kreicbergas dziedātā \"Dāvāja Māriņa\" krievu valodā kļuva par \"Miljonu sarkano rožu\" un Allas Pugačovas hitu visā PSRS. 1985. gadā viņam piešķirts PSRS Tautas skatuves mākslinieka nosaukums, 1989.–1993. gadā viņš bija kultūras ministrs. Viņa dziesmas caurvij gandrīz visas šī ceļveža desmitgades."
 },
 "wiki": {
 "en": "Raimonds_Pauls",
@@ -1861,11 +1831,15 @@
 "disc": [
 {
 "y": "1978",
-"t": "Teātris (film music)"
+"t": "Naktsputni (Modo)"
+},
+{
+"y": "1977",
+"t": "Priekšnojauta (with Nora Bumbiere)"
 },
 {
 "y": "1981",
-"t": "Dāvāja Māriņa"
+"t": "Dāvāja Māriņa (Mikrofons poll winner)"
 },
 {
 "y": "2008",
@@ -1876,27 +1850,32 @@
 "name": "Raimonds Pauls",
 "country": "LV",
 "years": "b. 1936",
-"genre": "Estrada, jazz, film music",
+"genre": "Estrada, jazz, film music, musicals",
 "sp": "01pSsqt7FLdq2SC6UqjER3"
 },
 "mirdza-zivere": {
 "id": "mirdza-zivere",
 "bio": {
-"en": "Latvian pop singer, one of the brightest voices of Latvian estrada in the late 1970s and the 1980s. She sang with Zigmars Liepiņš's band Modo and the ensemble Opus and starred in the 1983 musical film \"Vajadzīga soliste\" (A Soloist Wanted).",
-"ru": "Латвийская эстрадная певица, один из самых ярких голосов латышской эстрады конца 1970-х и 1980-х. Пела с группой Зигмара Лиепиньша Modo и ансамблем Opus, снялась в музыкальном фильме «Нужна солистка» (1983).",
-"lv": "Latviešu estrādes dziedātāja, viena no spilgtākajām 70. gadu beigu un 80. gadu balsīm. Dziedāja ar Zigmara Liepiņa grupu \"Modo\" un ansambli \"Opus\", piedalījās muzikālajā filmā \"Vajadzīga soliste\" (1983)."
+"en": "Mirdza Zīvere, born on 20 September 1953, is one of the defining voices of Latvian pop in the late 1970s and the 1980s. She sang with Raimonds Pauls's ensemble Modo and then, from 1982, in Zigmars Liepiņš's group Opus, where her duo with Imants Vanzovičs became the group's trademark and toured the whole Soviet Union. \"Es aiziet nevaru\" won the 1979 Mikrofons song poll, and the funk-tinged \"Žozefīno\" became a favourite of today's crate-diggers. She starred in the 1984 musical film \"Vajadzīga soliste\" (A Soloist Wanted), whose songs are in this guide. Later she worked as a producer and as a theatre and opera director.",
+"ru": "Мирдза Зивере (род. 20 сентября 1953 года) — один из главных голосов латышской эстрады конца 1970-х и 1980-х. Она пела в ансамбле Раймонда Паулса Modo, а с 1982 года — в группе Зигмара Лиепиньша Opus, где её дуэт с Имантом Ванзовичем стал визитной карточкой коллектива, гастролировавшего по всему СССР. «Es aiziet nevaru» победила в радиоопросе «Микрофон» 1979 года, а фанковая «Žozefīno» сегодня любима коллекционерами винила. Она сыграла главную роль в музыкальном фильме «Нужна солистка» (1984), песни из которого есть в путеводителе. Позже работала продюсером, режиссёром театра и оперы.",
+"lv": "Mirdza Zīvere (dz. 1953. gada 20. septembrī) ir viena no 70. gadu beigu un 80. gadu latviešu estrādes raksturīgākajām balsīm. Viņa dziedāja Raimonda Paula ansamblī \"Modo\", bet no 1982. gada – Zigmara Liepiņa grupā \"Opus\", kur viņas duets ar Imantu Vanzoviču kļuva par grupas vizītkarti un koncertēja visā Padomju Savienībā. \"Es aiziet nevaru\" uzvarēja 1979. gada \"Mikrofona\" aptaujā, bet fankīgā \"Žozefīno\" mūsdienās ir vinila kolekcionāru iecienīta. Viņa tēloja galveno lomu muzikālajā filmā \"Vajadzīga soliste\" (1984), kuras dziesmas ir šajā ceļvedī. Vēlāk strādāja kā producente, teātra un operas režisore."
 },
 "wiki": {
-"lv": "Mirdza_Zīvere"
+"lv": "Mirdza_Zīvere",
+"en": "Mirdza_Zīvere"
 },
 "disc": [
 {
-"y": "1981",
-"t": "Modo – 1981 (vocals)"
+"y": "1978",
+"t": "Naktsputni (Modo)"
 },
 {
-"y": "1983",
-"t": "Vajadzīga soliste (film songs)"
+"y": "1981",
+"t": "1981 (Zigmars Liepiņš & Modo)"
+},
+{
+"y": "1984",
+"t": "Vajadzīga soliste (film songs, Opus)"
 },
 {
 "y": "",
@@ -1907,15 +1886,15 @@
 "name": "Mirdza Zīvere",
 "country": "LV",
 "years": "b. 1953",
-"genre": "Pop, estrada",
+"genre": "Estrada, pop",
 "sp": "4cIaHQQ9yH80Nh9CiZJBQL"
 },
 "zigmars-liepins": {
 "id": "zigmars-liepins",
 "bio": {
-"en": "Latvian composer and keyboardist. In the 1970s–80s he led Modo, one of the first Latvian bands built around synthesizers, and wrote hits for Mirdza Zīvere and Laima Vaikule. His best-known work is the rock opera \"Lāčplēsis\" (1988); he later ran the Latvian National Opera.",
-"ru": "Латвийский композитор и клавишник. В 1970–80-е руководил группой Modo, одной из первых латвийских групп, построенных на синтезаторах, писал хиты для Мирдзы Зивере и Лаймы Вайкуле. Самое известное его сочинение — рок-опера «Лачплесис» (1988); позже он руководил Латвийской национальной оперой.",
-"lv": "Latviešu komponists un taustiņinstrumentālists. 70.–80. gados vadīja grupu \"Modo\", vienu no pirmajām Latvijā, kuras skanējuma pamatā bija sintezatori, rakstīja hitus Mirdzai Zīverei un Laimai Vaikulei. Pazīstamākais darbs – rokopera \"Lāčplēsis\" (1988); vēlāk vadīja Latvijas Nacionālo operu."
+"en": "Zigmars Liepiņš, born on 14 October 1952, was keyboardist and songwriter of Raimonds Pauls's ensemble Modo in the 1970s and became its manager in 1978. In 1982 he turned Modo into Opus, keeping the vocal duo of Mirdza Zīvere and Imants Vanzovičs, and led it until 1989 with hits such as \"Vēl ir laiks\", \"Ceļojums\" and \"Sentiments\"; his synthesizer instrumentals like \"Dance-85\" are now cult items. His rock opera \"Lāčplēsis\" (1988, libretto by Māra Zālīte) became one of the symbols of the Awakening and was restaged at Arēna Rīga in 2023. The opera \"Parīzes Dievmātes katedrāle\" (1997) won the Grand Music Award, and from 2013 to 2019 he headed the Latvian National Opera and Ballet.",
+"ru": "Зигмар Лиепиньш (род. 14 октября 1952 года) в 1970-е был клавишником и автором песен ансамбля Раймонда Паулса Modo, а с 1978 года — его руководителем. В 1982 году он превратил Modo в Opus, сохранив вокальный дуэт Мирдзы Зивере и Иманта Ванзовича, и вёл группу до 1989 года с хитами «Vēl ir laiks», «Ceļojums», «Sentiments»; его синтезаторные инструменталы вроде «Dance-85» сегодня культовые. Рок-опера «Лачплесис» (1988, либретто Мары Залите) стала одним из символов Атмоды и в 2023 году заново поставлена на «Арене Рига». Опера «Собор Парижской Богоматери» (1997) получила Большую музыкальную награду, а в 2013–2019 годах он руководил Латвийской национальной оперой и балетом.",
+"lv": "Zigmars Liepiņš (dz. 1952. gada 14. oktobrī) 70. gados bija Raimonda Paula ansambļa \"Modo\" taustiņinstrumentālists un dziesmu autors, bet no 1978. gada – tā vadītājs. 1982. gadā viņš \"Modo\" pārveidoja par \"Opus\", paturot Mirdzas Zīveres un Imanta Vanzoviča duetu, un vadīja grupu līdz 1989. gadam ar hitiem \"Vēl ir laiks\", \"Ceļojums\", \"Sentiments\"; viņa sintezatoru skaņdarbi, piemēram, \"Dance-85\", mūsdienās ir kulta lietas. Rokopera \"Lāčplēsis\" (1988, libreta autore Māra Zālīte) kļuva par vienu no Atmodas simboliem un 2023. gadā no jauna iestudēta \"Arēnā Rīga\". Opera \"Parīzes Dievmātes katedrāle\" (1997) saņēma Lielo mūzikas balvu, bet 2013.–2019. gadā viņš vadīja Latvijas Nacionālo operu un baletu."
 },
 "wiki": {
 "lv": "Zigmars_Liepiņš",
@@ -1932,58 +1911,75 @@
 "t": "1981 (with Modo)"
 },
 {
-"y": "1983",
-"t": "Vajadzīga soliste (film)"
+"y": "1984",
+"t": "Vajadzīga soliste (film songs, Opus)"
 },
 {
 "y": "1986",
-"t": "Pulse 2"
+"t": "Pulse 2 (EP, incl. Dance-85)"
 },
 {
 "y": "1988",
 "t": "Lāčplēsis (rock opera)"
+},
+{
+"y": "1997",
+"t": "Parīzes Dievmātes katedrāle (opera)"
 }
 ],
 "links": [],
 "name": "Zigmars Liepiņš & Modo",
 "country": "LV",
-"years": "b. 1952; Modo 1970s–80s",
-"genre": "Rock, synth-pop, rock opera",
+"years": "b. 1952",
+"genre": "Rock, synth-pop, rock opera, opera",
 "sp": "1qRh8rb3GANdumC7vzFdM3"
 },
 "aija-kukule": {
 "id": "aija-kukule",
 "bio": {
-"en": "Latvian singer known for her work with Raimonds Pauls. In 1981, with Līga Kreicberga, she sang \"Dāvāja Māriņa\" – the Latvian original of the tune the world later knew as \"Million Roses\".",
-"ru": "Латвийская певица, известная по работе с Раймондом Паулсом. В 1981 году вместе с Лигой Крейцберга исполнила «Dāvāja Māriņa» — латышский оригинал мелодии, которая потом стала «Миллионом алых роз».",
-"lv": "Latviešu dziedātāja, pazīstama ar sadarbību ar Raimondu Paulu. 1981. gadā kopā ar Līgu Kreicbergu nodziedāja \"Dāvāja Māriņa\" – oriģinālu melodijai, ko pasaule vēlāk iepazina kā \"Miljons sārtu rožu\"."
+"en": "Aija Kukule was born on 1 October 1956 in Rēzekne and was still a student at the Rēzekne music school when Raimonds Pauls invited her to sing with him. She became a soloist of Modo and of Latvian Radio, and with her short haircut, bright costumes and Latgalian temperament she stood out on the rather puritan Soviet stage of the 1980s. At the 1981 Mikrofons song poll she and Līga Kreicberga won with \"Dāvāja Māriņa\", the melody that became \"A Million Roses\" in Russian. She received the Grand Music Award in 1993 and has since devoted herself mainly to teaching and conducting.",
+"ru": "Ая Кукуле родилась 1 октября 1956 года в Резекне и ещё училась в Резекненском музыкальном училище, когда Раймонд Паулс пригласил её петь. Она стала солисткой Modo и Латвийского радио, а короткой стрижкой, яркими нарядами и латгальским темпераментом выделялась на довольно пуританской советской сцене 1980-х. В радиоопросе «Микрофон» 1981 года она вместе с Лигой Крейцберга победила с песней «Dāvāja Māriņa» — той мелодией, что по-русски стала «Миллионом алых роз». В 1993 году получила Большую музыкальную награду, а затем посвятила себя в основном преподаванию и дирижированию.",
+"lv": "Aija Kukule dzimusi 1956. gada 1. oktobrī Rēzeknē un vēl mācījās Rēzeknes mūzikas skolā, kad Raimonds Pauls aicināja viņu dziedāt. Viņa kļuva par \"Modo\" un Latvijas Radio solisti, bet ar zēngalviņas frizūru, košiem tērpiem un latgalietes temperamentu izcēlās 80. gadu padomju skatuves puritānismā. 1981. gada \"Mikrofona\" aptaujā viņa kopā ar Līgu Kreicbergu uzvarēja ar dziesmu \"Dāvāja Māriņa\" – melodiju, kas krievu valodā kļuva par \"Miljonu sarkano rožu\". 1993. gadā viņa saņēma Lielo mūzikas balvu, vēlāk pievērsās galvenokārt pedagoģijai un diriģēšanai."
 },
 "wiki": {
-"lv": "Aija_Kukule"
+"lv": "Aija_Kukule",
+"en": "Aija_Kukule"
 },
 "disc": [
 {
-"y": "1981",
-"t": "Dāvāja Māriņa (with Līga Kreicberga)"
+"y": "1978",
+"t": "Naktsputni (with Modo)"
 },
 {
-"y": "",
-"t": "Zelta 75 (compilation)"
+"y": "1980",
+"t": "Dzied Aija Kukule (EP)"
+},
+{
+"y": "1985",
+"t": "Raimonda Paula dziesmas"
+},
+{
+"y": "1995",
+"t": "Meža gulbji"
+},
+{
+"y": "2005",
+"t": "Labākās dziesmas (compilation)"
 }
 ],
 "links": [],
 "name": "Aija Kukule",
 "country": "LV",
-"years": "b. 1953",
-"genre": "Pop, estrada",
+"years": "b. 1956",
+"genre": "Estrada, pop",
 "sp": "1L5RPJARBw38J03DEL0ezt"
 },
 "dzeltenie-pastnieki": {
 "id": "dzeltenie-pastnieki",
 "bio": {
-"en": "Riga band formed in 1979; the name means \"The Yellow Postmen\". They were pioneers of new wave and reggae in the USSR and recorded at home on tape. Their tape albums \"Bolderājas dzelzceļš\" (1981) and \"Alise\" (1984) are classics of Soviet underground rock.",
-"ru": "Рижская группа, основанная в 1979 году; название значит «Жёлтые почтальоны». Пионеры новой волны и регги в СССР, записывались дома на магнитофон. Магнитоальбомы «Bolderājas dzelzceļš» (1981) и «Alise» (1984) — классика советского подпольного рока.",
-"lv": "Rīgas grupa, dibināta 1979. gadā. Viena no jaunā viļņa un regeja aizsācējām PSRS, ierakstus veidoja mājās uz lentes. Albumi \"Bolderājas dzelzceļš\" (1981) un \"Alise\" (1984) ir padomju pagrīdes roka klasika."
+"en": "Dzeltenie Pastnieki (\"The Yellow Postmen\") formed in Riga in 1979 around former classmates Ingus Baušķenieks and Viesturs Slava, later joined by Zigmunds Streiķis and Ilgvars Rišķis; lyrics came from Roberts Gobziņš and from the avant-gardists Hardijs Lediņš and Juris Boiko. Between 1981 and 1987 they recorded six albums at home and spread them only on reel-to-reel tapes and cassettes, so the songs travelled from hand to hand without any official release. Critic Artemy Troitsky praised them, and they were the only Latvian-language band in Alexander Kushnir's book \"100 Tape Albums of Soviet Rock\", with chapters on \"Bolderājas dzelzceļš\" and \"Alise\". The albums finally came out on CD from 2003 on Baušķenieks's own label, and composer Mārtiņš Brauns said their sound influenced the whole Latvian scene.",
+"ru": "Dzeltenie Pastnieki («Жёлтые почтальоны») сложились в Риге в 1979 году вокруг бывших одноклассников Ингуса Баушкениекса и Виестурса Славы, позже к ним присоединились Зигмундс Стрейкис и Илгварс Ришкис; тексты писали Робертс Гобзиньш и авангардисты Хардийс Ледыньш и Юрис Бойко. В 1981–1987 годах группа записала дома шесть альбомов и распространяла их только на бобинах и кассетах — песни ходили из рук в руки без всякого официального издания. Их хвалил Артемий Троицкий, и это единственная латышскоязычная группа в книге Александра Кушнира «100 магнитоальбомов советского рока» — с главами о «Bolderājas dzelzceļš» и «Alise». На CD альбомы вышли лишь с 2003 года на собственном лейбле Баушкениекса, а композитор Мартиньш Браунс говорил, что их звучание повлияло на всю латвийскую сцену.",
+"lv": "\"Dzeltenie Pastnieki\" izveidojās Rīgā 1979. gadā ap bijušajiem klasesbiedriem Ingu Baušķenieku un Viesturu Slavu, vēlāk pievienojās Zigmunds Streiķis un Ilgvars Rišķis; tekstus rakstīja Roberts Gobziņš un avangardisti Hardijs Lediņš un Juris Boiko. No 1981. līdz 1987. gadam grupa mājas apstākļos ierakstīja sešus albumus, kas izplatījās tikai magnetofona lentēs un kasetēs – no rokas rokā, bez oficiāla izdevuma. Viņus slavēja kritiķis Artēmijs Troickis, un tā ir vienīgā latviski dziedošā grupa Aleksandra Kušnira grāmatā \"100 padomju roka magnetofonalbumi\" ar nodaļām par \"Bolderājas dzelzceļu\" un \"Alisi\". Kompaktdiskos albumi iznāca tikai no 2003. gada Baušķenieka izdevniecībā, un komponists Mārtiņš Brauns atzina, ka viņu skanējums ietekmējis visu Latvijas mūzikas vidi."
 },
 "wiki": {
 "en": "Dzeltenie_Pastnieki",
@@ -1995,33 +1991,53 @@
 "t": "Bolderājas dzelzceļš"
 },
 {
+"y": "1982",
+"t": "Man ļoti patīk jaunais vilnis"
+},
+{
 "y": "1984",
 "t": "Alise"
 },
 {
+"y": "1984",
+"t": "Vienmēr klusi"
+},
+{
+"y": "1987",
+"t": "Naktis"
+},
+{
+"y": "1995",
+"t": "Mēness dejas"
+},
+{
 "y": "2017",
-"t": "Lentu gabaliņi (archive tapes)"
+"t": "Lentu gabaliņi (archive)"
 }
 ],
 "links": [],
 "name": "Dzeltenie Pastnieki",
 "country": "LV",
-"years": "1979–1987, 2002–",
-"genre": "New wave, synth-pop, post-punk",
+"years": "1979–1987, 1989, 2002–",
+"genre": "New wave, post-punk, synth-pop",
 "sp": "604FLmh4kiMGFS7JiP35O7"
 },
 "carnival-youth": {
 "id": "carnival-youth",
 "bio": {
-"en": "Indie rock band from Riga, formed in 2010 while its members were still at school. After English-language records they turned to Latvian; \"Naivais ku-kū\" (2021) is a set of playful Latvian songs.",
-"ru": "Инди-рок-группа из Риги, собранная в 2010 году ещё школьниками. После англоязычных пластинок перешла на латышский; «Naivais ku-kū» (2021) — набор озорных латышских песен.",
-"lv": "Indie roka grupa no Rīgas, dibināta 2010. gadā vēl skolas laikā. Pēc ierakstiem angļu valodā pievērsās latviešu valodai; \"Naivais ku-kū\" (2021) ir rotaļīgu latviešu dziesmu krājums."
+"en": "Carnival Youth formed in Riga in 2011 around twins Edgars (guitar, vocals) and Emīls Kaupers (drums, vocals) with keyboardist Roberts Vanags. Their debut album \"No Clouds Allowed\" (2014) won the Zelta Mikrofons award for best debut, and in 2016 the band received the European Border Breakers Award, the EU prize for acts succeeding beyond their home country. \"Propeller\" (2016) was named Latvian album of the year, while \"Vienā vilcienā\" (2017) was their first album in Latvian, made for the country's approaching centenary. They have played SXSW, The Great Escape, Sziget, Reeperbahn and Eurosonic; both songs here come from \"Naivais ku-kū\" (2021), including their take on Menuets' \"Alvas zaldātiņi\".",
+"ru": "Carnival Youth собрались в Риге в 2011 году вокруг близнецов Эдгарса (гитара, вокал) и Эмилса Кауперсов (барабаны, вокал) и клавишника Робертса Ванагса. Дебютный альбом «No Clouds Allowed» (2014) получил премию «Золотой микрофон» как лучший дебют, а в 2016 году группа получила European Border Breakers Award — премию ЕС для артистов, добившихся успеха за пределами своей страны. «Propeller» (2016) признан латвийским альбомом года, а «Vienā vilcienā» (2017) стал их первым альбомом на латышском, к приближавшемуся столетию Латвии. Они играли на SXSW, The Great Escape, Sziget, Reeperbahn и Eurosonic; обе песни здесь — с альбома «Naivais ku-kū» (2021), включая их версию «Alvas zaldātiņi» группы Menuets.",
+"lv": "\"Carnival Youth\" izveidojās Rīgā 2011. gadā ap dvīņiem Edgaru (ģitāra, vokāls) un Emīlu Kauperiem (bungas, vokāls) un taustiņinstrumentālistu Robertu Vanagu. Debijas albums \"No Clouds Allowed\" (2014) ieguva \"Zelta mikrofonu\" kā labākā debija, bet 2016. gadā grupa saņēma ES balvu \"European Border Breakers Award\" mūziķiem, kas guvuši panākumus ārpus savas valsts. \"Propeller\" (2016) atzīts par gada albumu, bet \"Vienā vilcienā\" (2017) bija pirmais albums latviešu valodā, veltīts tuvojošajai Latvijas simtgadei. Grupa spēlējusi SXSW, \"The Great Escape\", \"Sziget\", \"Reeperbahn\" un \"Eurosonic\"; abas šeit iekļautās dziesmas ir no albuma \"Naivais ku-kū\" (2021), arī \"Menueta\" \"Alvas zaldātiņu\" versija."
 },
 "wiki": {
 "en": "Carnival_Youth",
 "lv": "Carnival_Youth"
 },
 "disc": [
+{
+"y": "2014",
+"t": "Never Have Enough (EP)"
+},
 {
 "y": "2014",
 "t": "No Clouds Allowed"
@@ -2031,6 +2047,14 @@
 "t": "Propeller"
 },
 {
+"y": "2017",
+"t": "Vienā vilcienā"
+},
+{
+"y": "2019",
+"t": "Good Luck"
+},
+{
 "y": "2021",
 "t": "Naivais ku-kū"
 }
@@ -2038,16 +2062,16 @@
 "links": [],
 "name": "Carnival Youth",
 "country": "LV",
-"years": "2010–",
-"genre": "Indie rock",
+"years": "2011–",
+"genre": "Indie rock, indie pop",
 "sp": "1OZcpETfzoPuEHJN5Y9qUc"
 },
 "chris-noah": {
 "id": "chris-noah",
 "bio": {
-"en": "Krists Indrišonoks (born 1995 in Riga) is a Latvian singer-songwriter. He became known for English-language indie pop; \"Fall Through\" (2018), recorded with a British producer, brought international attention. Later he also began singing in Latvian.",
-"ru": "Кристс Индришонокс (род. 1995, Рига) — латвийский певец и автор песен. Известен англоязычным инди-попом; «Fall Through» (2018), записанная с британским продюсером, принесла ему внимание за рубежом. Позже стал петь и по-латышски.",
-"lv": "Krists Indrišonoks (dz. 1995, Rīgā) – latviešu dziedātājs un dziesmu autors. Pazīstams ar indie popu angļu valodā; ar britu producentu ierakstītā \"Fall Through\" (2018) piesaistīja uzmanību arī ārzemēs. Vēlāk sāka dziedāt arī latviski."
+"en": "Chris Noah is the stage name of Krists Indrišonoks, born in Riga on 27 February 1995, who mixes modern singer-songwriter pop with the sound of 1980s pop rock. He released his first single \"Had It All\" in 2015, and \"You\" became one of the most-played songs in Latvia in 2017; his debut EP \"What About Tomorrow?\" was nominated for best debut. He signed with Sony Music, played Reeperbahn and Tallinn Music Week, co-wrote Lithuania's 2023 Eurovision entry \"Stay\" for Monika Linkytė and sang backing vocals for Dons at Eurovision 2024. After years in English he switched to Latvian, and \"Atvadas nav skumjas, ja zinām, ka drīz tiksimies\" is his first Latvian-language album.",
+"ru": "Chris Noah — сценическое имя Кристса Индришонокса (род. 27 февраля 1995 года в Риге), который соединяет современный поп автора-исполнителя со звучанием поп-рока 1980-х. Первый сингл «Had It All» вышел в 2015 году, а «You» стала одной из самых ротируемых песен Латвии в 2017-м; дебютный EP «What About Tomorrow?» номинировался как лучший дебют. Он подписал контракт с Sony Music, выступал на Reeperbahn и Tallinn Music Week, стал соавтором песни «Stay» Моники Линките для Литвы на «Евровидении-2023» и пел на бэк-вокале у Донса на «Евровидении-2024». После лет англоязычных песен перешёл на латышский: «Atvadas nav skumjas, ja zinām, ka drīz tiksimies» — его первый альбом на латышском.",
+"lv": "Chris Noah ir Krista Indrišonoka (dz. 1995. gada 27. februārī Rīgā) skatuves vārds; viņa mūzikā mūsdienīgs dziesminieka pops satiekas ar 80. gadu poproka skanējumu. Pirmais singls \"Had It All\" iznāca 2015. gadā, bet \"You\" kļuva par vienu no 2017. gada Latvijā atskaņotākajām dziesmām; debijas EP \"What About Tomorrow?\" nominēts kā labākā debija. Viņš parakstīja līgumu ar \"Sony Music\", uzstājies \"Reeperbahn\" un \"Tallinn Music Week\", ir līdzautors Monikas Linkītes dziesmai \"Stay\" Lietuvai Eirovīzijā 2023 un dziedāja pavadošo vokālu Donam Eirovīzijā 2024. Pēc gadiem angļu valodā viņš pārgāja uz latviešu valodu – \"Atvadas nav skumjas, ja zinām, ka drīz tiksimies\" ir viņa pirmais albums latviski."
 },
 "wiki": {
 "en": "Chris_Noah"
@@ -2058,52 +2082,76 @@
 "t": "What About Tomorrow? (EP)"
 },
 {
-"y": "2018",
-"t": "Fall Through (single)"
-},
-{
 "y": "2020",
 "t": "Distance (EP)"
 },
 {
-"y": "2022",
-"t": "Red Light"
+"y": "",
+"t": "Red Light (EP)"
+},
+{
+"y": "2024",
+"t": "Atvadas nav skumjas, ja zinām, ka drīz tiksimies"
 }
 ],
 "links": [],
 "name": "Chris Noah",
 "country": "LV",
 "years": "b. 1995",
-"genre": "Indie pop",
+"genre": "Indie pop, pop rock",
 "sp": "5kBCim1X0RmlHeisRncpQ4"
 },
 "janis-rungis": {
 "id": "janis-rungis",
 "bio": {
-"en": "Joint work of Latvian musician Jānis Ruņģis and singer Kristīne Pāže, heard on the 2022 album \"Grādi\". Kristīne Pāže also sings on the 2024 album by Laika Suns.",
-"ru": "Совместная работа латвийского музыканта Яниса Руньгиса и певицы Кристине Паже — альбом «Grādi» (2022). Кристине Паже также поёт на альбоме Laika Suns 2024 года.",
-"lv": "Latviešu mūziķa Jāņa Ruņģa un dziedātājas Kristīnes Pāžes kopdarbs – albums \"Grādi\" (2022). Kristīne Pāže dzied arī grupas \"Laika Suns\" 2024. gada albumā."
+"en": "Jānis Ruņģis is one of Latvia's most versatile guitarists, at home in jazz, academic, pop and indie settings; he has been writing his own music since 2012. His project \"Jāņa Ruņģa klātbūtne\" (The Presence of Jānis Ruņģis), which he treats as a band with a changing line-up, debuted with \"Ārpus prātus\" and followed with \"Dzīvojumi\", built of delicate piano, guitars and poetic melodies. He also plays bass and sings in the indie trio Spāre and writes film scores, including \"Mothers and Others\", \"Warmth\" and \"Therapy\". \"Fatāls prieks\", sung with Kristīne Pāže, comes from the album \"Grādi\".",
+"ru": "Янис Руньгис — один из самых разносторонних гитаристов Латвии, он работает и в джазе, и в академической музыке, и в попе, и в инди; собственную музыку пишет с 2012 года. Его проект «Jāņa Ruņģa klātbūtne» («Присутствие Яниса Руньгиса»), который он считает группой с меняющимся составом, дебютировал альбомом «Ārpus prātus», а затем выпустил «Dzīvojumi» — нежное фортепиано, гитары и поэтичные мелодии. Он также играет на басу и поёт в инди-трио Spāre и пишет музыку к фильмам, среди них «Mothers and Others», «Warmth» и «Therapy». «Fatāls prieks» с Кристине Паже — с альбома «Grādi».",
+"lv": "Jānis Ruņģis ir viens no daudzpusīgākajiem Latvijas ģitāristiem, kas spēlējis gan džezu, gan akadēmisko mūziku, gan popu un indie; savu mūziku viņš raksta kopš 2012. gada. Projekts \"Jāņa Ruņģa klātbūtne\", ko viņš uztver kā grupu ar mainīgu sastāvu, debitēja ar albumu \"Ārpus prātus\", kam sekoja \"Dzīvojumi\" – smalkas klavieres, ģitāras un poētiskas melodijas. Viņš spēlē arī basģitāru un dzied indie trio \"Spāre\" un raksta kino mūziku, tostarp filmām \"Klātbūtne\", \"Siltums\" un \"Terapija\". \"Fatāls prieks\" ar Kristīni Pāži ir no albuma \"Grādi\"."
 },
 "wiki": {},
 "disc": [
 {
+"y": "",
+"t": "Ārpus prātus"
+},
+{
+"y": "",
+"t": "Dzīvojumi"
+},
+{
 "y": "2022",
 "t": "Grādi"
+},
+{
+"y": "",
+"t": "Pilsonis"
+},
+{
+"y": "",
+"t": "Klātbūtne / Mothers and Others (film score)"
+},
+{
+"y": "",
+"t": "Siltums / Warmth (film score)"
+},
+{
+"y": "",
+"t": "Terapija / Therapy (film score)"
 }
 ],
 "links": [],
 "name": "Jānis Ruņģis & Kristīne Pāže",
 "country": "LV",
-"years": "2020s",
-"genre": "Indie, singer-songwriter",
+"years": "active since the 2010s",
+"genre": "Indie, chamber pop, film music",
 "sp": "65pDTZ3u5tsgK5FCkkKE9b"
 },
 "dz": {
 "id": "dz",
 "bio": {
-"en": "Riga band made up of members of several known Latvian projects. Their self-titled 2021 album is built on atmospheric, experimental arrangements; \"Golova\" is sung in Russian by Aleksandrs Aleksandrovs.",
-"ru": "Рижская группа из участников нескольких известных латвийских проектов. Одноимённый альбом 2021 года — атмосферные экспериментальные аранжировки; «Голову» по-русски поёт Александр Александров.",
-"lv": "Rīgas grupa, ko veido vairāku Latvijā zināmu projektu dalībnieki. Albums \"DZ\" (2021) balstās atmosfēriskās, eksperimentālās aranžijās; \"Golova\" krieviski dzied Aleksandrs Aleksandrovs."
+"en": "DZ is a Riga band made up of musicians already known from other Latvian groups: Staņislavs Kuļikovs, Aleksandrs Aleksandrovs, Adrians Grīns, Kārlis Heimrāts and Katrīne Sabīne Kalniņa. Their self-titled debut album came out on 25 February 2021, with guests including vibraphonist Miķelis Dzenuška and Filips Derums of Martas Asinis. The music is built on atmospheric, experimental instrumental and rhythmic lines that leave room for each listener's own interpretation. \"Голова\" (Head), with Russian lyrics and vocals by Aleksandrs Aleksandrovs, is the album's longest track.",
+"ru": "DZ — рижская группа из музыкантов, уже известных по другим латвийским коллективам: Станислав Куликов, Александр Александров, Адриан Грин, Карлис Хеймратс и Катрине Сабине Калниня. Одноимённый дебютный альбом вышел 25 февраля 2021 года, среди гостей — вибрафонист Микелис Дзенушка и Филипс Дерумс из Martas Asinis. Их музыка строится на атмосферных экспериментальных инструментальных и ритмических линиях, оставляющих место для собственной интерпретации слушателя. «Голова» с русским текстом и вокалом Александра Александрова — самый длинный трек альбома.",
+"lv": "DZ ir Rīgas grupa, kurā spēlē mūziķi no citām Latvijā zināmām apvienībām: Staņislavs Kuļikovs, Aleksandrs Aleksandrovs, Adrians Grīns, Kārlis Heimrāts un Katrīne Sabīne Kalniņa. Debijas albums \"DZ\" iznāca 2021. gada 25. februārī; tajā piedalījās arī vibrafonists Miķelis Dzenuška un \"Martas Asinīm\" pazīstamais Filips Derums. Grupas mūzika balstās atmosfēriskās, eksperimentālās instrumentu un ritma līnijās, kas ļauj katram klausītājam to izjust savādāk. \"Голова\" ar Aleksandra Aleksandrova tekstu krievu valodā un vokālu ir albuma garākais skaņdarbs."
 },
 "wiki": {},
 "disc": [
@@ -2120,65 +2168,133 @@
 ],
 "name": "DZ",
 "country": "LV",
-"years": "2021–",
-"genre": "Atmospheric / experimental rock",
+"years": "2020s",
+"genre": "Experimental, atmospheric rock",
 "sp": "36vbGPzzPpPQ4xk0qjY8Ht"
 },
 "the-sound-poets": {
 "id": "the-sound-poets",
 "bio": {
-"en": "Riga rock band founded by keyboardist Jānis Aišpurs and friends; the name means \"poets of sound\". After years in English they switched to Latvian. \"Tavs karogs\" (2020) was recorded with a choir for the #nācgavilēt project.",
-"ru": "Рижская рок-группа, основанная клавишником Янисом Айшпурсом с друзьями; название значит «поэты звука». После англоязычных лет перешла на латышский. «Tavs karogs» (2020) записана с хором для проекта #nācgavilēt.",
-"lv": "Rīgas roka grupa, ko dibināja taustiņinstrumentālists Jānis Aišpurs ar draugiem. Pēc gadiem angļu valodā pārgāja uz latviešu valodu. \"Tavs karogs\" (2020) ierakstīta ar kori projektā #nācgavilēt."
+"en": "The Sound Poets formed in 2006 and debuted in 2008 with \"Sound Poetry\", sung entirely in English and compared by critics to Coldplay and Arcade Fire. In 2013 they released their first Latvian album, \"Tavs stāsts\", and in 2015 they played Liverpool Sound City. The band describes its music as \"intellectually emotional pop rock\"; its core includes Jānis Aišpurs, Kārlis Josts, Pēteris Lunde, Normunds Lukša and Undīne Balode. \"Tavs karogs\" (Your flag), music by Jānis Aišpurs and words by Renārs Kaupers, was recorded in 2020 with the #NācGavilēt choir and has become a modern patriotic anthem.",
+"ru": "The Sound Poets образовались в 2006 году и дебютировали в 2008-м альбомом «Sound Poetry», полностью на английском; критики сравнивали их с Coldplay и Arcade Fire. В 2013 году вышел их первый альбом на латышском — «Tavs stāsts», а в 2015 году группа выступила на Liverpool Sound City. Сами музыканты называют свой стиль «интеллектуально-эмоциональным поп-роком»; в основе состава — Янис Айшпурс, Карлис Йостс, Петерис Лунде, Нормундс Лукша и Ундине Балоде. «Tavs karogs» («Твой флаг») на музыку Яниса Айшпурса и слова Ренарса Кауперса записана в 2020 году с хором #NācGavilēt и стала современным патриотическим гимном.",
+"lv": "\"The Sound Poets\" izveidojās 2006. gadā un debitēja 2008. gadā ar albumu \"Sound Poetry\" angļu valodā; kritiķi grupu salīdzināja ar \"Coldplay\" un \"Arcade Fire\". 2013. gadā iznāca pirmais albums latviski – \"Tavs stāsts\", bet 2015. gadā grupa spēlēja festivālā \"Liverpool Sound City\". Paši mūziķi savu stilu sauc par intelektuāli emocionālu poproku; grupas kodolā ir Jānis Aišpurs, Kārlis Josts, Pēteris Lunde, Normunds Lukša un Undīne Balode. Jāņa Aišpura un Renāra Kaupera \"Tavs karogs\" 2020. gadā ierakstīta kopā ar kori \"#NācGavilēt\" un kļuvusi par mūsdienu patriotisko himnu."
 },
 "wiki": {
 "lv": "The_Sound_Poets"
 },
 "disc": [
 {
+"y": "2008",
+"t": "Sound Poetry"
+},
+{
+"y": "2013",
+"t": "Tavs stāsts"
+},
+{
 "y": "2020",
-"t": "Tavs karogs (single)"
+"t": "Tavs karogs (single, with #NācGavilēt choir)"
+},
+{
+"y": "2022",
+"t": "Pie vienas uguns"
+},
+{
+"y": "2023",
+"t": "Klusāk"
 }
 ],
 "links": [],
 "name": "The Sound Poets",
 "country": "LV",
-"years": "2007–",
-"genre": "Rock, pop-rock",
+"years": "2006–",
+"genre": "Pop rock, indie",
 "sp": "1PMOOPtmiOf4TQqEixoagE"
 },
 "astronout": {
 "id": "astronout",
 "bio": {
-"en": "Riga pop-rock band with a female lead singer, popular on Latvian radio. \"Dejot trakāk\" comes from the 2019 album \"Multivitamīnu multipaka\".",
-"ru": "Рижская поп-рок-группа с вокалисткой, хорошо известная по латвийскому радио. «Dejot trakāk» — с альбома «Multivitamīnu multipaka» (2019).",
-"lv": "Rīgas poproka grupa ar solisti, labi pazīstama Latvijas radio ēterā. \"Dejot trakāk\" ir no albuma \"Multivitamīnu multipaka\" (2019)."
+"en": "Astro'n'out formed in Riga in January 2003 around singer, guitarist and main songwriter Māra Upmane-Holšteine, whose debut radio hit \"Daļa Rīgas\" about a shady Riga district made the band's name. Their first album \"Kuš kuš\" (2006) was hailed as one of the year's most exciting Latvian rock records, followed by an acoustic album and the louder \"Ģeometrija\". From \"Lauvas\" (2012) onward they worked with producer DJ Rudd, adding electronics; the line-up has included Juris Kalnišs, Mārtiņš Elerts and drummer Mārtiņš Miļevskis. \"Dejot trakāk\" comes from their sixth album \"Multivitamīnu multipaka\" (2019).",
+"ru": "Astro'n'out образовались в Риге в январе 2003 года вокруг певицы, гитаристки и главного автора песен Мары Упмане-Холштейне; её дебютный радиохит «Daļa Rīgas» о сомнительном районе Риги сделал группе имя. Первый альбом «Kuš kuš» (2006) назвали одной из самых ярких латышских рок-пластинок года, за ним последовали акустический альбом и более громкий «Ģeometrija». Начиная с «Lauvas» (2012) группа работает с продюсером DJ Rudd и добавляет электронику; в составе играли Юрис Калнишс, Мартиньш Элертс и барабанщик Мартиньш Милевскис. «Dejot trakāk» — с шестого альбома «Multivitamīnu multipaka» (2019).",
+"lv": "\"Astro'n'out\" izveidojās Rīgā 2003. gada janvārī ap dziedātāju, ģitāristi un galveno dziesmu autori Māru Upmani-Holšteini; pirmais radio hits \"Daļa Rīgas\" grupai radīja vārdu. Debijas albums \"Kuš kuš\" (2006) tika nosaukts par vienu no tā gada aizraujošākajiem latviešu roka ierakstiem, tam sekoja akustisks albums un skaļākā \"Ģeometrija\". Kopš \"Lauvām\" (2012) grupa strādā ar producentu DJ Rudd un pievieno elektroniku; sastāvā spēlējuši Juris Kalnišs, Mārtiņš Elerts un bundzinieks Mārtiņš Miļevskis. \"Dejot trakāk\" ir no sestā albuma \"Multivitamīnu multipaka\" (2019)."
 },
 "wiki": {
 "lv": "Astro'n'out"
 },
 "disc": [
 {
+"y": "2006",
+"t": "Kuš kuš"
+},
+{
+"y": "2008",
+"t": "Astro' Acoustic"
+},
+{
+"y": "2009",
+"t": "Ģeometrija"
+},
+{
+"y": "2012",
+"t": "Lauvas"
+},
+{
+"y": "2017",
+"t": "URDA"
+},
+{
 "y": "2019",
 "t": "Multivitamīnu multipaka"
+},
+{
+"y": "2023",
+"t": "777"
 }
 ],
 "links": [],
 "name": "Astro'n'out",
 "country": "LV",
-"years": "2000s–",
-"genre": "Pop-rock",
+"years": "2003–",
+"genre": "Indie pop, indie rock",
 "sp": "6EsCOzWimM6d3bNd7EXmYW"
 },
 "balozu-pilni-pagalmi": {
 "id": "balozu-pilni-pagalmi",
 "bio": {
-"en": "Latvian indie band whose name means \"Yards full of pigeons\", known for dreamy guitar sound close to shoegaze. \"Nakts sargs\" is from the 2023 album \"Nē!Zināms iemesls\".",
-"ru": "Латвийская инди-группа, название значит «Дворы, полные голубей»; известна мечтательным гитарным звуком, близким к шугейзу. «Nakts sargs» — с альбома «Nē!Zināms iemesls» (2023).",
-"lv": "Latviešu indie grupa ar sapņainu ģitāru skanējumu, tuvu šūgeizam. \"Nakts sargs\" ir no albuma \"Nē!Zināms iemesls\" (2023)."
+"en": "Baložu Pilni Pagalmi (\"Yards Full of Pigeons\") formed in Riga in the spring of 1994; its creative force from the start has been singer and guitarist Māris Šverns. On the Tornis label they quickly became one of the most popular bands of the new Latvian alternative scene, playing melodic rock that is almost always about love. Over three decades they have released more than a dozen albums, from \"Cik dīvaini\" (1994) to \"Stacija mums\" (2014, their tenth) and \"Nē!Zināms iemesls\" (2023). They never had mainstream success, but are regarded as a cult band that inspired generations of Latvian musicians; their 30th anniversary was marked with a concert at Mežaparks in 2024.",
+"ru": "Baložu Pilni Pagalmi («Дворы, полные голубей») появились в Риге весной 1994 года; их творческим мотором с самого начала был певец и гитарист Марис Швернс. На лейбле Tornis группа быстро стала одной из самых популярных на новой латвийской альтернативной сцене — мелодичный рок почти всегда о любви. За три десятилетия вышло больше дюжины альбомов — от «Cik dīvaini» (1994) до десятого «Stacija mums» (2014) и «Nē!Zināms iemesls» (2023). Большого коммерческого успеха у них не было, но группа считается культовой и вдохновила несколько поколений латвийских музыкантов; 30-летие отметили концертом в Межапарке в 2024 году.",
+"lv": "\"Baložu Pilni Pagalmi\" izveidojās Rīgā 1994. gada pavasarī; grupas radošais dzinējs kopš paša sākuma ir dziedātājs un ģitārists Māris Šverns. Izdevniecībā \"Tornis\" grupa ātri kļuva par vienu no populārākajām jaunajā Latvijas alternatīvajā vidē ar melodisku roku, gandrīz vienmēr par mīlestību. Trīsdesmit gados iznākuši vairāk nekā duci albumu – no \"Cik dīvaini\" (1994) līdz desmitajam \"Stacija mums\" (2014) un \"Nē!Zināms iemesls\" (2023). Lielus komerciālus panākumus grupa nav guvusi, taču tiek uzskatīta par kulta grupu, kas iedvesmojusi vairākas latviešu mūziķu paaudzes; 30 gadu jubileja 2024. gadā svinēta ar koncertu Mežaparkā."
 },
 "wiki": {},
 "disc": [
+{
+"y": "1994",
+"t": "Cik dīvaini"
+},
+{
+"y": "1996",
+"t": "Esi ar mani"
+},
+{
+"y": "1998",
+"t": "Vēstules"
+},
+{
+"y": "1999",
+"t": "Zabete baro baložus"
+},
+{
+"y": "2004",
+"t": "Runā ar mani"
+},
+{
+"y": "2014",
+"t": "Stacija mums"
+},
+{
+"y": "2020",
+"t": "Uz karstām oglēm zem degošām zvaigznēm"
+},
 {
 "y": "2023",
 "t": "Nē!Zināms iemesls"
@@ -2187,19 +2303,23 @@
 "links": [],
 "name": "Baložu Pilni Pagalmi",
 "country": "LV",
-"years": "2000s–",
-"genre": "Indie, shoegaze",
+"years": "1994–",
+"genre": "Indie rock",
 "sp": "1KiCGFfdGc5RDccoRXHFjw"
 },
 "mikelis-dzenuska": {
 "id": "mikelis-dzenuska",
 "bio": {
-"en": "Latvian vibraphonist and composer Miķelis Dzenuška with the ensemble Uzvaras Bulvāris (\"Victory Boulevard\"). The 2023 album \"Satiksmes mezgls\" (Traffic junction) is instrumental music with track titles drawn from the Soviet-era city.",
-"ru": "Латвийский вибрафонист и композитор Микелис Дзенушка с ансамблем Uzvaras Bulvāris («Бульвар Победы»). Альбом «Satiksmes mezgls» («Транспортная развязка», 2023) — инструментальная музыка с названиями из советского городского быта.",
-"lv": "Vibrafonists un komponists Miķelis Dzenuška ar ansambli \"Uzvaras bulvāris\". Albums \"Satiksmes mezgls\" (2023) – instrumentāla mūzika ar padomju laika pilsētvides nosaukumiem."
+"en": "Miķelis Dzenuška is a Latvian vibraphonist and composer who leads the band Uzvaras Bulvāris (\"Victory Boulevard\"), named after a Riga street. The group brings together well-known Latvian jazz and pop musicians, among them drummer Jēkabs Zemzaris, bassist Daniēls Pelcis, guitarist Svens Vilsons, pianist Matīss Žilinskis and trumpeter Reinis Puriņš. Their vinyl album \"Latvijas zivis\" (The Fish Suite) on the jazz label Jersika Records was inspired by the first fish Dzenuška caught as a boy in Latgale. \"Konstruktoru birojs\" (Design Bureau) comes from the album \"Satiksmes mezgls\" (Traffic Junction).",
+"ru": "Микелис Дзенушка — латвийский вибрафонист и композитор, руководитель группы Uzvaras Bulvāris («Бульвар Победы»), названной по рижской улице. В группе играют известные латвийские джазовые и поп-музыканты, среди них барабанщик Екабс Земзарис, басист Даниэлс Пелцис, гитарист Свенс Вилсонс, пианист Матисс Жилинскис и трубач Рейнис Пуриньш. Их виниловый альбом «Latvijas zivis» («Рыбная сюита») на джазовом лейбле Jersika Records вдохновлён первой рыбой, которую Дзенушка мальчиком поймал в Латгале. «Konstruktoru birojs» («Конструкторское бюро») — с альбома «Satiksmes mezgls» («Транспортная развязка»).",
+"lv": "Miķelis Dzenuška ir latviešu vibrafonists un komponists, grupas \"Uzvaras Bulvāris\" vadītājs. Grupā spēlē Latvijas džeza un populārajā mūzikā zināmi mūziķi – bundzinieks Jēkabs Zemzaris, basģitārists Daniēls Pelcis, ģitārists Svens Vilsons, pianists Matīss Žilinskis, trompetists Reinis Puriņš un citi. Vinila plati \"Latvijas zivis\" džeza izdevniecībā \"Jersika Records\" iedvesmoja pirmā zivs, ko Dzenuška bērnībā noķēra Latgalē. \"Konstruktoru birojs\" ir no albuma \"Satiksmes mezgls\"."
 },
 "wiki": {},
 "disc": [
+{
+"y": "",
+"t": "Latvijas zivis / The Fish Suite"
+},
 {
 "y": "2023",
 "t": "Satiksmes mezgls"
@@ -2209,15 +2329,15 @@
 "name": "Miķelis Dzenuška & Uzvaras Bulvāris",
 "country": "LV",
 "years": "2020s",
-"genre": "Jazz, instrumental",
+"genre": "Jazz",
 "sp": "6L5yUgqdcYS71x1RbQrURm"
 },
 "imants-kalnins": {
 "id": "imants-kalnins",
 "bio": {
-"en": "Latvian composer whose songs for the rock bands Menuets and Pērkons shaped Latvian rock in the 1970s–80s. He also wrote symphonies, operas and film music; many of his songs became anthems of the Latvian national awakening.",
-"ru": "Латвийский композитор, чьи песни для групп Menuets и Pērkons определили латышский рок 1970–80-х. Писал симфонии, оперы и музыку к кино; многие его песни стали гимнами латвийского национального пробуждения.",
-"lv": "Latviešu komponists, kura dziesmas grupām \"Menuets\" un \"Pērkons\" veidoja 70.–80. gadu latviešu roku. Rakstījis arī simfonijas, operas un kino mūziku; daudzas viņa dziesmas kļuva par Atmodas himnām."
+"en": "Imants Kalniņš, born on 26 May 1941, is a composer of symphonies and oratorios and at the same time the author of some of the best-loved Latvian rock songs. In the 1960s he led the Liepāja band 2xBBM, adored for its heartfelt songs and hippie-like lifestyle, and his music for the film \"Elpojiet dziļi\" (1967) gave Latvia \"Viņi dejoja vienu vasaru\". The band Menuets made its name performing only his songs, and his 1973 song \"Pilsētā, kurā piedzimst vējš\" became Liepāja's official anthem in 1999. His Fourth Symphony, the film music to \"Pūt, vējiņi!\" and countless songs made him an idol of several generations, and the Imantdienas festival has been devoted to his music for half a century.",
+"ru": "Имант Калныньш (род. 26 мая 1941 года) — автор симфоний и ораторий и одновременно автор самых любимых латышских рок-песен. В 1960-е он руководил лиепайской группой 2xBBM, которую обожали за искренние песни и почти хиппистский образ жизни, а музыка к фильму «Дышите глубже» (1967) подарила Латвии «Viņi dejoja vienu vasaru». Группа Menuets прославилась, исполняя только его песни, а песня 1973 года «Pilsētā, kurā piedzimst vējš» в 1999 году стала официальным гимном Лиепаи. Четвёртая симфония, музыка к фильму «Pūt, vējiņi!» и множество песен сделали его кумиром нескольких поколений; его музыке уже полвека посвящён фестиваль Imantdienas.",
+"lv": "Imants Kalniņš (dz. 1941. gada 26. maijā) ir simfoniju un oratoriju autors un vienlaikus mīlētāko latviešu rokdziesmu autors. 60. gados viņš vadīja Liepājas grupu \"2xBBM\", kas bija iemīļota par sirsnīgajām dziesmām un hipijisko dzīvesveidu, bet mūzika filmai \"Elpojiet dziļi\" (1967) Latvijai dāvāja \"Viņi dejoja vienu vasaru\". Grupa \"Menuets\" kļuva slavena, izpildot tikai viņa dziesmas, bet 1973. gada dziesma \"Pilsētā, kurā piedzimst vējš\" 1999. gadā kļuva par oficiālo Liepājas himnu. Ceturtā simfonija, mūzika filmai \"Pūt, vējiņi!\" un neskaitāmas dziesmas padarīja viņu par vairāku paaudžu elku; viņa mūzikai jau pusgadsimtu veltīti \"Imantdienas\" svētki."
 },
 "wiki": {
 "en": "Imants_Kalniņš",
@@ -2226,23 +2346,35 @@
 },
 "disc": [
 {
+"y": "1973",
+"t": "Pūt, vējiņi! (film music)"
+},
+{
+"y": "1973",
+"t": "Symphony No. 4"
+},
+{
 "y": "2001",
 "t": "Imants Kalniņš. Dziesmu izlase (compilation)"
+},
+{
+"y": "2006",
+"t": "Imanta Kalniņa dziesmu spēles (Autobuss Debesīs)"
 }
 ],
 "links": [],
 "name": "Imants Kalniņš",
 "country": "LV",
 "years": "b. 1941",
-"genre": "Art rock, symphonic, song",
+"genre": "Rock, symphonic, choral, film and theatre music",
 "sp": "3OHvq5nAhR4XavjPpadB2X"
 },
 "jauns-meness": {
 "id": "jauns-meness",
 "bio": {
-"en": "Latvian rock band led by singer Ainars Mielavs, formed in 1987 and known for melodic rock and folk motifs. They often performed songs by Imants Kalniņš.",
-"ru": "Латвийская рок-группа во главе с певцом Айнаром Миелавсом, основана в 1987 году; мелодичный рок с фольклорными мотивами. Часто исполняла песни Иманта Калныньша.",
-"lv": "Latviešu roka grupa, ko vada Ainars Mielavs; dibināta 1987. gadā, spēlē melodisku roku ar folkloras motīviem. Bieži izpildījusi Imanta Kalniņa dziesmas."
+"en": "Jauns Mēness (\"New Moon\") was formed in Riga in 1987 by singer Ainars Mielavs and Gints Sola, with poet Guntars Račs writing many early lyrics. Mixing Celtic-tinged rock in the spirit of U2, the introspection of Peter Gabriel and Latvian folk music, they became one of the most popular Latvian bands of the 1990s. Their video \"Piekūns skrien debesīs\" was shown on MTV Europe from 1992, and no Latvian artist released more albums during that decade. The band broke up in 1999 when Mielavs went solo (later continuing as Mielavs un Pārcēlāji) and reunited in 2012; on \"Tā\" they perform a song by Imants Kalniņš with singer Agnese.",
+"ru": "Jauns Mēness («Новолуние») основали в Риге в 1987 году певец Айнарс Миелавс и Гинтс Сола; многие ранние тексты писал поэт Гунтарс Рачс. Смешивая кельтский рок в духе U2, интроспекцию Питера Гэбриела и латышский фольклор, они стали одной из самых популярных латвийских групп 1990-х. Клип «Piekūns skrien debesīs» с 1992 года показывали на MTV Europe, и ни один латвийский исполнитель не выпустил за то десятилетие больше альбомов. Группа распалась в 1999 году, когда Миелавс начал сольную карьеру (позже — Mielavs un Pārcēlāji), и воссоединилась в 2012-м; в «Tā» они исполняют песню Иманта Калныньша с певицей Агнесе.",
+"lv": "\"Jauns Mēness\" Rīgā 1987. gadā dibināja dziedātājs Ainars Mielavs un Gints Sola; daudzus agrīnos tekstus rakstīja dzejnieks Guntars Račs. Apvienojot ķeltisku roku \"U2\" garā, Pītera Geibriela pašizziņu un latviešu folkloru, grupa kļuva par vienu no 90. gadu populārākajām. Videoklips \"Piekūns skrien debesīs\" no 1992. gada rādīts MTV Europe, un neviens cits Latvijas izpildītājs tajā desmitgadē neizdeva vairāk albumu. Grupa izjuka 1999. gadā, kad Mielavs sāka solokarjeru (vēlāk – \"Mielavs un Pārcēlāji\"), un atjaunojās 2012. gadā; dziesmā \"Tā\" viņi izpilda Imanta Kalniņa dziesmu kopā ar dziedātāju Agnesi."
 },
 "wiki": {
 "lv": "Jauns_Mēness",
@@ -2255,43 +2387,49 @@
 },
 {
 "y": "2001",
-"t": "Tā (with Imants Kalniņš)"
+"t": "Imants Kalniņš. Dziesmu izlase (as performers)"
 }
 ],
 "links": [],
 "name": "Jauns Mēness",
 "country": "LV",
-"years": "1987–",
-"genre": "Rock",
+"years": "1987–1999, 2012–",
+"genre": "Folk rock, rock",
 "sp": "7GIvsDVOV1bjghuisC9opx"
 },
 "pauls-butkevics": {
 "id": "pauls-butkevics",
 "bio": {
-"en": "Latvian estrada singer of the 1960s. His recordings appear on the \"60-tie\" series of compilations of Latvian 1960s pop, including \"Viņi dejoja vienu vasaru\" with Līga Liepiņa.",
-"ru": "Латышский эстрадный певец 1960-х. Его записи вошли в серию сборников «60-tie» латышской эстрады того десятилетия, в том числе «Viņi dejoja vienu vasaru» с Лигой Лиепиней.",
-"lv": "60. gadu latviešu estrādes dziedātājs. Viņa ieraksti iekļauti 60. gadu estrādes izlasēs \"60-tie\", tostarp \"Viņi dejoja vienu vasaru\" ar Līgu Liepiņu."
+"en": "Pauls Butkēvičs (8 August 1940 – 12 June 2026) was a Latvian film and theatre actor who appeared in about 150 films in Latvia and abroad. As a young man he worked in Roberts Ligers's Riga pantomime theatre and in the experimental studio of the Dailes Theatre. Fame came with the role of Ralfs in Rolands Kalniņš's film \"Elpojiet dziļi\" (Breathe Deeply, 1967), whose songs by Imants Kalniņš were premiered in Liepāja in August 1967. His performances of \"Viņi dejoja vienu vasaru\" (with Līga Liepiņa) and \"Dziesma par četriem baltiem krekliem\" became classics of Latvian song; Kalniņš himself said this duet was the version closest to his heart. Later films include \"Rallijs\" (1978), \"Ilgais ceļš kāpās\" (1981) and \"Aija\" (1987).",
+"ru": "Паулс Буткевичс (8 августа 1940 – 12 июня 2026) — латвийский актёр театра и кино, сыгравший около 150 ролей в фильмах Латвии и других стран. В молодости работал в рижском театре пантомимы Роберта Лигерса и в экспериментальной студии театра Дайлес. Славу принесла роль Ральфа в фильме Роланда Калныньша «Дышите глубже» (1967), песни Иманта Калныньша к которому впервые прозвучали в Лиепае в августе 1967 года. В его исполнении «Viņi dejoja vienu vasaru» (с Лигой Лиепиней) и «Dziesma par četriem baltiem krekliem» стали классикой латышской песни; сам Калныньш называл этот дуэт самым близким своему сердцу исполнением. Среди поздних фильмов — «Ралли» (1978), «Долгая дорога в дюнах» (1981) и «Айя» (1987).",
+"lv": "Pauls Butkēvičs (1940. gada 8. augusts – 2026. gada 12. jūnijs) bija latviešu teātra un kino aktieris, kas filmējies ap 150 filmās Latvijā un ārzemēs. Jaunībā viņš darbojās Roberta Ligera Rīgas pantomīmas teātrī un Dailes teātra eksperimentālajā studijā. Slavu atnesa Ralfa loma Rolanda Kalniņa filmā \"Elpojiet dziļi\" (1967), kuras Imanta Kalniņa dziesmas pirmo reizi izskanēja Liepājā 1967. gada augustā. Viņa izpildījumā \"Viņi dejoja vienu vasaru\" (ar Līgu Liepiņu) un \"Dziesma par četriem baltiem krekliem\" kļuva par latviešu dziesmu klasiku; pats Kalniņš šo duetu atzina par sirdij tuvāko izpildījumu. Vēlākās lomas – \"Rallijs\" (1978), \"Ilgais ceļš kāpās\" (1981), \"Aija\" (1987)."
 },
-"wiki": {},
+"wiki": {
+"en": "Pauls_Butkēvičs"
+},
 "disc": [
 {
+"y": "1967",
+"t": "Elpojiet dziļi (film songs)"
+},
+{
 "y": "",
-"t": "60-tie, Vol. 1–2 (compilations of 1960s recordings)"
+"t": "60-tie, Vol. 1–2 (compilations)"
 }
 ],
 "links": [],
 "name": "Pauls Butkevičs",
 "country": "LV",
-"years": "active 1960s",
-"genre": "Estrada",
+"years": "1940–2026",
+"genre": "Actor, film songs",
 "sp": "3jhc28UquSUhEWJTRMDeGK"
 },
 "jumprava": {
 "id": "jumprava",
 "bio": {
-"en": "Riga synth-pop band formed in 1984, one of the most popular Latvian groups of the late 1980s. Their songs, such as \"Ziemeļmeita\" and \"Šeit lejā\", mixed synthesizers with a melancholic northern mood.",
-"ru": "Рижская синти-поп-группа, основанная в 1984 году, одна из самых популярных латвийских групп конца 1980-х. Её песни, например «Ziemeļmeita» и «Šeit lejā», соединяли синтезаторы с меланхоличным северным настроением.",
-"lv": "Rīgas sintpopa grupa, dibināta 1984. gadā, viena no populārākajām 80. gadu beigās. Dziesmas kā \"Ziemeļmeita\" un \"Šeit lejā\" apvieno sintezatorus ar melanholisku ziemeļu noskaņu."
+"en": "Jumprava counts 1984 as its founding year, although the ensemble had existed in earlier forms around bassist Ainars Ašmanis, who had played on Zodiac's \"Disco Alliance\". Their first songs heard on Latvian Radio, \"Par rozēm\" and \"Mākonis\", brought crowds to their concerts, and at the end of the 1980s they became teenage idols with socially aware lyrics, modern electronic instruments and a bold stage look. Their first LPs \"Jumprava\" (1988) and \"Pilsēta\" (1989) came out on Melodiya, and songs such as \"Ziemeļmeita\", \"Tālu aizgāja\" and \"Vēlreiz\" earned them a place in the Latvian rock pantheon. The band paused in 1992, returned in 1997 and is still active, releasing \"Insomnia\" in 2019.",
+"ru": "Jumprava считает годом основания 1984-й, хотя ансамбль существовал и раньше вокруг басиста Айнарса Ашманиса, игравшего на альбоме «Диско альянс» группы Zodiac. Первые песни, прозвучавшие на Латвийском радио, — «Par rozēm» и «Mākonis» — привели на концерты толпы слушателей, а к концу 1980-х группа стала кумиром подростков благодаря социально острым текстам, современным электронным инструментам и яркому сценическому образу. Первые пластинки «Jumprava» (1988) и «Pilsēta» (1989) вышли на «Мелодии», а песни «Ziemeļmeita», «Tālu aizgāja» и «Vēlreiz» навсегда вошли в пантеон латышского рока. В 1992 году группа взяла паузу, в 1997-м вернулась и выступает до сих пор; в 2019 году вышел альбом «Insomnia».",
+"lv": "\"Jumprava\" par dibināšanas gadu uzskata 1984., lai gan ansamblis jau iepriekš pastāvēja ap basģitāristu Ainaru Ašmani, kurš spēlēja \"Zodiac\" albumā \"Disco Alliance\". Pirmās radio ēterā izskanējušās dziesmas \"Par rozēm\" un \"Mākonis\" uz koncertiem atveda pūļus, bet 80. gadu beigās grupa kļuva par pusaudžu elkiem ar sociāli aktīviem tekstiem, mūsdienīgiem elektroniskajiem instrumentiem un spilgtu skatuves tēlu. Pirmās plates \"Jumprava\" (1988) un \"Pilsēta\" (1989) izdeva \"Melodija\", bet dziesmas \"Ziemeļmeita\", \"Tālu aizgāja\" un \"Vēlreiz\" ierindoja grupu latviešu roka panteonā. 1992. gadā grupa apstājās, 1997. gadā atgriezās un darbojas joprojām; 2019. gadā iznāca albums \"Insomnia\"."
 },
 "wiki": {
 "en": "Jumprava",
@@ -2299,34 +2437,54 @@
 },
 "disc": [
 {
+"y": "1988",
+"t": "Jumprava"
+},
+{
+"y": "1989",
+"t": "Pilsēta"
+},
+{
+"y": "1995",
+"t": "Jumprava 84–87"
+},
+{
 "y": "1996",
-"t": "88–90 (compilation)"
+"t": "Jumprava 88–90"
+},
+{
+"y": "1998",
+"t": "Laika atšķirību romance"
+},
+{
+"y": "2019",
+"t": "Insomnia"
 }
 ],
 "links": [],
 "name": "Jumprava",
 "country": "LV",
-"years": "1984–",
-"genre": "Synth-pop, new wave",
+"years": "1984–1992, 1997–",
+"genre": "Synth-pop, rock",
 "sp": "3soQ1XLiOVs9DtXdRtJlzD"
 },
 "menuets": {
 "id": "menuets",
 "bio": {
-"en": "Formed in 1968 by students in Jūrmala and inspired by the Beatles, Menuets is often called the first Latvian art-rock band. They became famous for performing songs by Imants Kalniņš, such as \"Alvas zaldātiņi\" and \"Viņi dejoja vienu vasaru\".",
-"ru": "Группа, созданная в 1968 году студентами в Юрмале под влиянием Beatles; её часто называют первой латышской арт-рок-группой. Прославилась исполнением песен Иманта Калныньша — «Alvas zaldātiņi», «Viņi dejoja vienu vasaru».",
-"lv": "1968. gadā Jūrmalā studentu dibināta grupa, iedvesmota no \"The Beatles\"; bieži dēvēta par pirmo latviešu art roka grupu. Slavu ieguva ar Imanta Kalniņa dziesmām, piemēram, \"Alvas zaldātiņi\" un \"Viņi dejoja vienu vasaru\"."
+"en": "Menuets began in 1968 at Jūrmala's 4th secondary school, rehearsing in a garage and borrowing its name from a perfume bottle; its inspiration came from the Beatles and the Woodstock generation. The band became famous as the performer of songs by Imants Kalniņš and for years played only his music: \"Viņi dejoja vienu vasaru\", \"Alvas zaldātiņi\", \"Dzeguzes balss\", \"Balāde par Johanu\". \"Dziesma, ar ko tu sāksies\" became its unofficial anthem, sung by audiences standing. Menuets stopped regular recording and touring in 1987 but has kept returning to the stage, with a 45th-anniversary tour in 2014 and a 50th in 2018, and is considered the oldest still-active band in Latvia. Members of Menuets also co-founded Pērkons.",
+"ru": "Menuets появились в 1968 году в 4-й средней школе Юрмалы: репетировали в гараже, а название позаимствовали с флакона духов; вдохновлялись Beatles и поколением Вудстока. Группа прославилась как исполнитель песен Иманта Калныньша и годами играла только его музыку: «Viņi dejoja vienu vasaru», «Alvas zaldātiņi», «Dzeguzes balss», «Balāde par Johanu». «Dziesma, ar ko tu sāksies» стала её неофициальным гимном, который публика поёт стоя. В 1987 году Menuets прекратили регулярные записи и гастроли, но снова и снова возвращаются на сцену — с туром к 45-летию в 2014 году и к 50-летию в 2018-м; это старейшая из действующих групп Латвии. Музыканты Menuets стояли и у истоков группы Pērkons.",
+"lv": "\"Menuets\" radās 1968. gadā Jūrmalas 4. vidusskolā, pirmos mēģinājumus aizvadīja garāžā, bet nosaukumu aizņēmās no smaržu pudelītes; iedvesma nāca no \"The Beatles\" un Vudstokas paaudzes. Grupa kļuva slavena kā Imanta Kalniņa dziesmu izpildītāja un gadiem spēlēja tikai viņa mūziku: \"Viņi dejoja vienu vasaru\", \"Alvas zaldātiņi\", \"Dzeguzes balss\", \"Balāde par Johanu\". \"Dziesma, ar ko tu sāksies\" kļuva par grupas neoficiālo himnu, ko publika dzied stāvot. 1987. gadā \"Menuets\" pārtrauca regulārus ierakstus un turnejas, taču atkal un atkal atgriežas uz skatuves – ar 45 gadu jubilejas turneju 2014. gadā un 50 gadu jubileju 2018. gadā; tā ir vecākā joprojām aktīvā grupa Latvijā. \"Menueta\" mūziķi bija arī \"Pērkona\" pirmsākumos."
 },
 "wiki": {
 "lv": "Menuets"
 },
 "disc": [
 {
-"y": "1979",
+"y": "",
 "t": "Dzeguzes balss"
 },
 {
-"y": "1996",
+"y": "",
 "t": "In memoriam (compilation)"
 }
 ],
@@ -2334,18 +2492,18 @@
 "name": "Menuets",
 "country": "LV",
 "years": "1968–",
-"genre": "Art rock, progressive rock",
+"genre": "Rock",
 "sp": "0h1p71bc1FlcECoZPbKNXf"
 },
 "zodiac": {
 "id": "zodiac",
 "bio": {
-"en": "Latvian electronic band led by keyboardist Jānis Lūsēns. Their debut \"Disco Alliance\" (1980) sold millions of copies in the USSR and is a landmark of Soviet space disco; the title track and \"Pacific\" are their best-known tunes.",
-"ru": "Латвийская электронная группа под руководством клавишника Яниса Лусенса. Дебютный альбом «Disco Alliance» (1980) разошёлся в СССР миллионными тиражами и стал вехой советского спейс-диско; заглавная тема и «Pacific» — самые известные пьесы.",
-"lv": "Latviešu elektroniskās mūzikas grupa, ko vada taustiņinstrumentālists Jānis Lūsēns. Debijas albums \"Disco Alliance\" (1980) PSRS izplatīts miljonos eksemplāru un ir padomju kosmiskā disko pagrieziena punkts."
+"en": "Zodiac was formed in 1980 by Jānis Lūsēns, then a composition student at the Latvian State Conservatory, with fellow students Ainars Ašmanis, Andris Sīlis, Andris Reinis and Zane Grīva. Because the sound equipment of the time was unsuited to live shows, it was a studio band, and its debut \"Disco Alliance\" (1980, Melodiya) – instrumental space disco on ARP synthesizers – sold out in huge numbers across the Soviet Union. A new line-up recorded \"Music in the Universe\" (1982), after which the band broke up; in 1987 Lūsēns revived it as Zodiaks, playing synth-pop, and alone composed the album \"In Memoriam\" (1989), dedicated to Latvia's cultural and natural heritage. The track \"Zodiac\" was remixed in the 2000s by the Russian duo PPK as \"Reload\", and a star has been named after the band.",
+"ru": "Zodiac основал в 1980 году Янис Лусенс, тогда студент-композитор Латвийской государственной консерватории, вместе с однокурсниками Айнарсом Ашманисом, Андрисом Силисом, Андрисом Рейнисом и Заной Грива. Аппаратура того времени не годилась для концертов, поэтому это была студийная группа, и её дебют «Disco Alliance» (1980, «Мелодия») — инструментальное спейс-диско на синтезаторах ARP — разошёлся огромными тиражами по всему СССР. Новый состав записал «Music in the Universe» (1982), после чего группа распалась; в 1987 году Лусенс возродил её как Zodiaks уже в стиле синти-поп и один сочинил альбом «In Memoriam» (1989), посвящённый культурному и природному наследию Латвии. Трек «Zodiac» в 2000-х переработал российский дуэт PPK под названием «Reload», а одна из звёзд названа в честь группы.",
+"lv": "\"Zodiac\" 1980. gadā dibināja Jānis Lūsēns, toreiz Latvijas Valsts konservatorijas kompozīcijas students, kopā ar studiju biedriem Ainaru Ašmani, Andri Sīli, Andri Reini un Zani Grīvu. Tā laika aparatūra nebija piemērota koncertiem, tāpēc tā bija studijas grupa, un debijas albums \"Disco Alliance\" (1980, \"Melodija\") – instrumentāls kosmiskais disko ar ARP sintezatoriem – izpirka milzu tirāžās visā PSRS. Jauns sastāvs ierakstīja \"Music in the Universe\" (1982), pēc kā grupa izjuka; 1987. gadā Lūsēns to atjaunoja kā \"Zodiaks\" sintipopa stilā un viens pats sacerēja albumu \"In Memoriam\" (1989), veltītu Latvijas kultūras un dabas mantojumam. Skaņdarbu \"Zodiac\" 2000. gados pārstrādāja krievu duets PPK ar nosaukumu \"Reload\", bet grupas vārdā nosaukta zvaigzne."
 },
 "wiki": {
-"en": "Zodiac_(band)",
+"en": "Zodiac_(Latvian_band)",
 "lv": "Zodiaks",
 "ru": "Зодиак_(группа)"
 },
@@ -2355,54 +2513,55 @@
 "t": "Disco Alliance"
 },
 {
-"y": "1983",
+"y": "1982",
 "t": "Music in the Universe"
 },
 {
-"y": "1985",
-"t": "Clouds in My House"
+"y": "",
+"t": "Music from the Films"
 },
 {
 "y": "1989",
-"t": "Mirušais gadsimts"
+"t": "In Memoriam"
 }
 ],
 "links": [],
 "name": "Zodiac (Zodiaks)",
 "country": "LV",
-"years": "1980–",
+"years": "1980–1982, 1987–1989",
 "genre": "Space disco, electronic",
 "sp": "6U2oOJoZhFq85bNRh6ei0P"
 },
 "nsrd": {
 "id": "nsrd",
 "bio": {
-"en": "NSRD (Nebijušu sajūtu restaurēšanas darbnīca – \"The Workshop for the Restoration of Unfelt Feelings\") was a Riga avant-garde collective of the 1980s around Hardijs Lediņš and Juris Boiko, mixing art performance, electronics and pop. A 2018 compilation brought their tapes back.",
-"ru": "NSRD («Мастерская по реставрации неиспытанных чувств») — рижский авангардный коллектив 1980-х вокруг Хардийса Ледыньша и Юриса Бойко, смешивавший перформанс, электронику и поп. Сборник 2018 года вернул их записи слушателям.",
-"lv": "NSRD (Nebijušu sajūtu restaurēšanas darbnīca) – 80. gadu Rīgas avangarda apvienība ap Hardiju Lediņu un Juri Boiko, kas jauca performanci, elektroniku un popu. 2018. gada izlase atdzīvināja viņu ierakstus."
+"en": "NSRD – Nebijušu sajūtu restaurēšanas darbnīca, \"Workshop for the Restoration of Unfelt Feelings\" – was founded in Riga in 1982 by architecture theorist and DJ Hardijs Lediņš (1955–2004) and poet and artist Juris Boiko (1954–2002). It grew out of their night walks to Bolderāja that began in 1980 with Imants Žodžiks, and long-term members also included Inguna Černova and Aigars Sparāns. Part band, part art group, they pioneered electronic avant-garde music in Latvia, mixing new wave, new age and minimalism with performances and art actions; Lediņš and Boiko also wrote lyrics for Dzeltenie Pastnieki. NSRD was active until 1989, and in 2016 the Latvian Centre for Contemporary Art published a large book about them.",
+"ru": "NSRD — Nebijušu sajūtu restaurēšanas darbnīca, «Мастерская по реставрации неиспытанных чувств» — основали в Риге в 1982 году теоретик архитектуры и диджей Хардийс Ледыньш (1955–2004) и поэт и художник Юрис Бойко (1954–2002). Она выросла из их ночных прогулок в Болдерая, начавшихся в 1980 году вместе с Имантом Жоджиксом; среди постоянных участников были также Ингуна Чернова и Айгарс Спаранс. Наполовину группа, наполовину арт-объединение, они первыми в Латвии занялись электронным авангардом, смешивая нью-вейв, нью-эйдж и минимализм с перформансами и акциями; Ледыньш и Бойко писали тексты и для Dzeltenie Pastnieki. NSRD действовали до 1989 года, а в 2016-м Латвийский центр современного искусства выпустил о них большую книгу.",
+"lv": "NSRD – \"Nebijušu sajūtu restaurēšanas darbnīcu\" – Rīgā 1982. gadā dibināja arhitektūras teorētiķis un dīdžejs Hardijs Lediņš (1955–2004) un dzejnieks un mākslinieks Juris Boiko (1954–2002). Tā izauga no viņu nakts pastaigām uz Bolderāju, kas sākās 1980. gadā kopā ar Imantu Žodžiku; ilggadēji dalībnieki bija arī Inguna Černova un Aigars Sparāns. Daļēji grupa, daļēji mākslas apvienība, viņi bija elektroniskā avangarda pionieri Latvijā, apvienojot jauno vilni, new age un minimālismu ar performancēm un akcijām; Lediņš un Boiko rakstīja tekstus arī \"Dzeltenajiem Pastniekiem\". NSRD darbojās līdz 1989. gadam, un 2016. gadā Latvijas Laikmetīgās mākslas centrs izdeva par viņiem apjomīgu grāmatu."
 },
 "wiki": {
-"lv": "NSRD"
+"lv": "NSRD",
+"en": "NSRD"
 },
 "disc": [
 {
-"y": "2018",
-"t": "The Workshop for the Restoration of Unfelt Feelings (archive compilation)"
+"y": "",
+"t": "The Workshop for the Restoration of Unfelt Feelings (compilation, 2018)"
 }
 ],
 "links": [],
 "name": "NSRD",
 "country": "LV",
-"years": "1982–1990s",
-"genre": "Experimental, avant-garde, new wave",
+"years": "1982–1989",
+"genre": "Experimental, electronic, new wave",
 "sp": "6UoTd2xhIP6LPPlxVrPfQM"
 },
 "snk": {
 "id": "snk",
 "bio": {
-"en": "Riga punk band formed in 2021 and disbanded in 2024. Their best-known track is a cover of Dzeltenie Pastnieki's \"Kāpēc tu mani negribi?\".",
-"ru": "Рижская панк-группа, существовавшая в 2021–2024 годах. Самый известный трек — кавер на песню Dzeltenie Pastnieki «Kāpēc tu mani negribi?».",
-"lv": "Rīgas pankroka grupa (2021–2024). Pazīstamākais ieraksts – \"Dzelteno Pastnieku\" dziesmas \"Kāpēc tu mani negribi?\" kaverversija."
+"en": "ŠŅK was a short-lived punk band from the Riga underground scene, active from 2021 to 2024. Their album \"Pats vainīgs!\" (It's your own fault!) came out in 2021, and they played small Riga venues such as Depo and Lastādija. Their fast, raw cover of Dzeltenie Pastnieki's \"Kāpēc tu mani negribi?\" is a good example of how the 1980s tape classics live on among young Latvian punks.",
+"ru": "ŠŅK — недолго просуществовавшая панк-группа рижского андеграунда, активная в 2021–2024 годах. Их альбом «Pats vainīgs!» («Сам виноват!») вышел в 2021 году, они играли на небольших рижских площадках вроде Depo и Lastādija. Их быстрый и сырой кавер на «Kāpēc tu mani negribi?» Dzeltenie Pastnieki — хороший пример того, как магнитофонная классика 1980-х живёт среди молодых латвийских панков.",
+"lv": "ŠŅK bija īslaicīga Rīgas pagrīdes pankgrupa, kas darbojās no 2021. līdz 2024. gadam. Albums \"Pats vainīgs!\" iznāca 2021. gadā, grupa spēlēja tādās Rīgas vietās kā \"Depo\" un \"Lastādija\". Ātrā un neapstrādātā \"Dzelteno Pastnieku\" dziesmas \"Kāpēc tu mani negribi?\" versija labi parāda, kā 80. gadu magnetofonu klasika dzīvo jauno latviešu panku vidū."
 },
 "wiki": {},
 "disc": [
@@ -2421,9 +2580,9 @@
 "perkons": {
 "id": "perkons",
 "bio": {
-"en": "Latvian hard-rock band founded in 1981 by Juris Kulakovs; the name means \"Thunder\". Their rebellious concerts made trouble with Soviet authorities, and their songs were sung during the 1980s awakening.",
-"ru": "Латвийская хард-рок-группа, основанная в 1981 году Юрисом Кулаковым; название значит «Гром». Её бунтарские концерты вызывали гнев советских властей, а песни пели во времена Атмоды.",
-"lv": "Latviešu hārdroka grupa, ko 1981. gadā dibināja Juris Kulakovs. Dumpinieciskie koncerti izraisīja padomju varas dusmas, bet dziesmas dziedāja Atmodas laikā."
+"en": "Pērkons (\"Thunder\") was founded in 1981 by keyboardist and composer Juris Kulakovs (who died in 2024), with Juris and Leons Sējāns, singers Ieva Akurātere and Raimonds Bartaševics and drummer Dainis Strazdiņš; several came from Menuets. Lyrics were mostly poems by Māris Melgalvs and Klāvs Elsbergs. Repeatedly banned, the band kept performing under the cover name \"Ensemble of the kolkhoz Soviet Latvia\" and recorded its tape albums in the flat of Akurātere's parents. In July 1985 a concert in Ogre ended with fans wrecking train carriages on the way home, followed by a show trial and another ban; the events were filmed by Juris Podnieks. At the time of the Awakening Pērkons became a symbol of resistance to everything Soviet.",
+"ru": "Pērkons («Гром») основал в 1981 году клавишник и композитор Юрис Кулаковс (умер в 2024 году) вместе с Юрисом и Леонсом Сеянсами, певцами Иевой Акуратере и Раймондом Барташевичем и барабанщиком Дайнисом Страздиньшем; несколько музыкантов пришли из Menuets. Тексты — в основном стихи Мариса Мелгалвса и Клавса Элсбергса. Группу несколько раз запрещали, и она выступала под прикрытием «ансамбля колхоза \"Советская Латвия\"», а магнитоальбомы записывала в квартире родителей Акуратере. В июле 1985 года концерт в Огре закончился тем, что фанаты по дороге домой разгромили вагоны поезда, — последовали показательный суд и новый запрет; эти события снимал Юрис Подниекс. Во времена Атмоды Pērkons стал символом сопротивления всему советскому.",
+"lv": "\"Pērkonu\" 1981. gadā dibināja taustiņinstrumentālists un komponists Juris Kulakovs (miris 2024. gadā) kopā ar Juri un Leonu Sējāniem, dziedātājiem Ievu Akurāteri un Raimondu Bartaševicu un bundzinieku Daini Strazdiņu; vairāki nāca no \"Menueta\". Teksti pārsvarā bija Māra Melgalva un Klāva Elsberga dzeja. Vairākkārt aizliegta, grupa uzstājās kā \"kolhoza \"Padomju Latvija\" ansamblis\", bet magnetofonalbumus ierakstīja Akurāteres vecāku dzīvoklī. 1985. gada jūlijā koncerts Ogrē beidzās ar to, ka fani mājupceļā sadauzīja vilciena vagonus, sekoja paraugprāva un jauns aizliegums; notikumus filmēja Juris Podnieks. Atmodas laikā \"Pērkons\" kļuva par pretošanās simbolu visam padomju."
 },
 "wiki": {
 "en": "Pērkons_(band)",
@@ -2431,23 +2590,39 @@
 },
 "disc": [
 {
+"y": "1981–82",
+"t": "Mākslas darbi / Zibens pa dibenu (tape albums)"
+},
+{
 "y": "",
-"t": "Dziesmu izlase, Vol. 1 (1981–1982 recordings)"
+"t": "Labu vakar"
+},
+{
+"y": "",
+"t": "Klusā daba ar perspektīvu"
+},
+{
+"y": "1985",
+"t": "Kā jūra, kā zeme, kā debess (rock oratorio)"
+},
+{
+"y": "1994",
+"t": "Dziesmu izlase Nr. 1 (1981–1982)"
 }
 ],
 "links": [],
 "name": "Pērkons",
 "country": "LV",
 "years": "1981–",
-"genre": "Hard rock",
+"genre": "Rock, hard rock",
 "sp": "0vr0zXChKgWdimahgBF8U4"
 },
 "risa-zvejnieki": {
 "id": "risa-zvejnieki",
 "bio": {
-"en": "Latvian group (Zane Šmite – vocals, Ilze Grunte – guitar, Uģis Vītiņš – saxophone and bass, Artis Gulbis – percussion) that plays Latvian folk songs with unusual, not always traditional instruments. They released two albums.",
-"ru": "Латвийская группа (Зане Шмите — вокал, Илзе Грунте — гитара, Угис Витиньш — саксофон и бас, Артис Гулбис — перкуссия), исполняющая латышские народные песни на необычных, не всегда традиционных инструментах. Выпустила два альбома.",
-"lv": "Grupa (Zane Šmite – vokāls, Ilze Grunte – ģitāra, Uģis Vītiņš – saksofons, bass, Artis Gulbis – perkusijas), kas latviešu tautasdziesmas spēlē ar neparastiem, ne vienmēr tradicionāliem instrumentiem. Izdevusi divus albumus."
+"en": "Rīsa zvejnieki (\"The Rice Fishermen\") is a Latvian group that plays Latvian folk songs on unusual, not always traditional instruments. Its members are singer Zane Šmite, guitarist Ilze Grunte, saxophonist and bassist Uģis Vītiņš and percussionist Artis Gulbis; Vītiņš is also known as a member of Dzeltenie Pastnieki. The group released two albums with the folk label Lauska. \"Vira mate\" appeared on the compilation \"Best of Folk Music from Latvia\".",
+"ru": "Rīsa zvejnieki («Рисовые рыбаки») — латвийская группа, исполняющая латышские народные песни на необычных, не всегда традиционных инструментах. В составе — певица Зане Шмите, гитаристка Илзе Грунте, саксофонист и басист Угис Витиньш и перкуссионист Артис Гулбис; Витиньш известен и как участник Dzeltenie Pastnieki. Группа выпустила два альбома на фолк-лейбле Lauska. «Vira mate» вошла в сборник «Best of Folk Music from Latvia».",
+"lv": "\"Rīsa zvejnieki\" ir latviešu grupa, kas latviešu tautasdziesmas spēlē ar neparastiem, ne vienmēr tradicionāliem instrumentiem. Sastāvā – dziedātāja Zane Šmite, ģitāriste Ilze Grunte, saksofonists un basģitārists Uģis Vītiņš un perkusionists Artis Gulbis; Vītiņš pazīstams arī kā \"Dzelteno Pastnieku\" dalībnieks. Grupa izdevusi divus albumus izdevniecībā \"Lauska\". \"Vira mate\" iekļauta izlasē \"Best of Folk Music from Latvia\"."
 },
 "wiki": {},
 "disc": [
@@ -2471,15 +2646,19 @@
 "sign-libra": {
 "id": "sign-libra",
 "bio": {
-"en": "Project of Riga musician Agata Melnikova, who makes airy electronic music inspired by nature and science; her records came out on the RVNG Intl. label. \"Hidden Beauty\" (2023) continues her soft synth style.",
-"ru": "Проект рижской музыкантки Агаты Мельниковой — воздушная электроника, вдохновлённая природой и наукой; пластинки выходили на лейбле RVNG Intl. «Hidden Beauty» (2023) продолжает её мягкий синтезаторный стиль.",
-"lv": "Rīgas mūziķes Agatas Meļņikovas projekts – gaisīga elektronika, iedvesmota no dabas un zinātnes; ieraksti iznākuši izdevniecībā RVNG Intl. \"Hidden Beauty\" (2023) turpina viņas maigo sintezatoru stilu."
+"en": "Sign Libra is the project of Latvian composer and artist Agata Melnikova. Her debut \"Closer to the Equator\", a new-age portrait of a tropical rainforest inspired by BBC nature documentaries, was written for a contemporary ballet at the Latvian National Opera; released digitally in 2016, it found a wide audience when the French label Antinote issued it on vinyl in 2018. \"Sea to Sea\" (RVNG Intl., 2020) explored the \"seas\" of the Moon, while \"Hidden Beauty\" (2023) turned to a more intimate world, drawing on Erik Satie, the early Mylène Farmer and 1990s R&B. Her wordless, reverb-drenched voice is central to her music, and she has said that praise from Aphex Twin was her most heartwarming moment.",
+"ru": "Sign Libra — проект латвийского композитора и художницы Агаты Мельниковой. Её дебют «Closer to the Equator» — нью-эйдж-портрет тропического леса, вдохновлённый документальными фильмами BBC о природе, — был написан для современного балета в Латвийской национальной опере; цифровой релиз вышел в 2016 году, а широкую известность принесло виниловое издание французского лейбла Antinote в 2018-м. «Sea to Sea» (RVNG Intl., 2020) исследовал лунные «моря», а «Hidden Beauty» (2023) обратился к более интимному миру — с отсылками к Эрику Сати, ранней Милен Фармер и R&B 1990-х. В центре её музыки — вокал без слов в облаке реверберации; по её словам, самым трогательным моментом была похвала от Aphex Twin.",
+"lv": "\"Sign Libra\" ir latviešu komponistes un mākslinieces Agatas Meļņikovas projekts. Debijas albums \"Closer to the Equator\" – tropu lietusmeža portrets new age garā, iedvesmots no BBC dabas filmām, – sākotnēji tapa laikmetīgajam baletam Latvijas Nacionālajā operā; digitāli izdots 2016. gadā, plašu dzirdamību tas ieguva, kad franču izdevniecība \"Antinote\" 2018. gadā to izdeva vinilā. \"Sea to Sea\" (RVNG Intl., 2020) pēta Mēness \"jūras\", bet \"Hidden Beauty\" (2023) pievēršas intīmākai pasaulei ar atsaucēm uz Ēriku Sati, agrīno Milēnu Farmēru un 90. gadu R&B. Viņas mūzikas centrā ir vokāls bez vārdiem, un pati māksliniece atzinusi, ka sirsnīgākais brīdis bija Aphex Twin uzslava."
 },
 "wiki": {},
 "disc": [
 {
-"y": "2017",
+"y": "2016",
 "t": "Closer to the Equator"
+},
+{
+"y": "2020",
+"t": "Sea to Sea"
 },
 {
 "y": "2023",
@@ -2490,48 +2669,76 @@
 "name": "Sign Libra",
 "country": "LV",
 "years": "2010s–",
-"genre": "Electronic, ambient, synth-pop",
+"genre": "Ambient, electronic, art pop",
 "sp": "3g62tZ8oYAPmT5GMJzLrvh"
 },
 "pienvedeja": {
 "id": "pienvedeja",
 "bio": {
-"en": "Latvian indie band whose name means \"The Milkman's Adventures\", known since the 1990s for quirky, poetic songs. In 2025 they released their own version of the Dzeltenie Pastnieki classic \"Kāpēc tu mani negribi?\".",
-"ru": "Латвийская инди-группа, название значит «Приключения молочника»; с 1990-х известна чудаковатыми поэтичными песнями. В 2025 году выпустила свою версию классики Dzeltenie Pastnieki «Kāpēc tu mani negribi?».",
-"lv": "Latviešu indie grupa, kopš 90. gadiem pazīstama ar savdabīgām, poētiskām dziesmām. 2025. gadā izdeva savu versiju \"Dzelteno Pastnieku\" klasikai \"Kāpēc tu mani negribi?\"."
+"en": "Pienvedēja piedzīvojumi (\"The Milkman's Adventures\") formed in 1994 in Sabile, a small town in western Latvia, and its line-up has never changed: singer and bassist Māris Žigats and brothers Aldis and Pēteris Lunde. Their first self-released cassettes famously ended up in a Riga department store next to schlager, because the sales staff reasoned that country boys must play country music. Wider fame came with the albums \"Cilvēks ar trepēm\" and \"Mazā meža zivs\", full of hits sung in Žigats's peculiar voice. They celebrated 20 years with a show at Palladium Riga in 2014, released the award-winning \"Nelaiks\" in 2019 and \"Bezmiegs\" in 2025; their 2025 version of \"Kāpēc tu mani negribi?\" pays tribute to Dzeltenie Pastnieki.",
+"ru": "Pienvedēja piedzīvojumi («Приключения молочника») появились в 1994 году в Сабиле, маленьком городке на западе Латвии, и состав с тех пор не менялся: певец и басист Марис Жигатс и братья Алдис и Петерис Лунде. Их первые самиздатовские кассеты, по легенде, попали в рижском универмаге на полку со шлягерами — продавщицы решили, что деревенские парни должны играть шлягер. Широкая известность пришла с альбомами «Cilvēks ar trepēm» и «Mazā meža zivs», полными хитов, спетых своеобразным голосом Жигатса. 20-летие группа отметила концертом в Palladium Riga в 2014 году, в 2019-м выпустила отмеченный наградами альбом «Nelaiks», в 2025-м — «Bezmiegs»; их версия «Kāpēc tu mani negribi?» (2025) — дань уважения Dzeltenie Pastnieki.",
+"lv": "\"Pienvedēja piedzīvojumi\" izveidojās 1994. gadā Sabilē, un sastāvs kopš tā laika nav mainījies: dziedātājs un basģitārists Māris Žigats un brāļi Aldis un Pēteris Lundes. Pirmās pašizdotās kasetes universālveikalā \"Centrs\" savulaik nonāca pie šlāgeriem – pārdevējas sprieda, ka lauku puiši spēlē šlāgeri. Plašāka atpazīstamība nāca ar albumiem \"Cilvēks ar trepēm\" un \"Mazā meža zivs\", kas pilni ar hitiem Žigata īpatnējā balsī. 20 gadu jubileju grupa nosvinēja ar koncertu \"Palladium\" 2014. gadā, 2019. gadā izdeva godalgoto albumu \"Nelaiks\", 2025. gadā – \"Bezmiegs\"; 2025. gada \"Kāpēc tu mani negribi?\" versija ir veltījums \"Dzeltenajiem Pastniekiem\"."
 },
 "wiki": {
 "lv": "Pienvedēja_piedzīvojumi"
 },
 "disc": [
 {
+"y": "",
+"t": "Cilvēks ar trepēm"
+},
+{
+"y": "",
+"t": "Mazā meža zivs"
+},
+{
 "y": "2004",
 "t": "1994–2004 (compilation)"
 },
 {
+"y": "2019",
+"t": "Nelaiks"
+},
+{
 "y": "2025",
-"t": "Kāpēc tu mani negribi? (single)"
+"t": "Bezmiegs"
 }
 ],
 "links": [],
 "name": "Pienvedēja piedzīvojumi",
 "country": "LV",
-"years": "1990s–",
-"genre": "Indie rock, folk-rock",
+"years": "1994–",
+"genre": "Alternative rock, indie",
 "sp": "5zHMsdWDY6kINMWyhyBrit"
 },
 "martas-asinis": {
 "id": "martas-asinis",
 "bio": {
-"en": "New-wave project from Riga started in 2009 by Filips Derums, a member of the Latvian indie bands Bērnības Milicija, Mazie Smirdīgie Kociņi and Neviens Nezin. Critics have called it a Latvian indie-dance phenomenon.",
-"ru": "Нью-вейв-проект из Риги, начатый в 2009 году Филипсом Дерумсом — участником латвийских инди-групп Bērnības Milicija, Mazie Smirdīgie Kociņi и Neviens Nezin. Критики называли его феноменом латышского инди-дэнса.",
-"lv": "Rīgas jaunā viļņa projekts, ko 2009. gadā aizsāka Filips Derums (\"Bērnības Milicija\", \"Mazie Smirdīgie Kociņi\", \"Neviens Nezin\"). Dēvēts par latviešu indie deju fenomenu."
+"en": "Martas Asinis (\"Marta's Blood\") is a Riga music project started in 2009 by Filips Derums, best known as a member of Latvian indie bands such as Bērnības Milicija. With playful numbering – \"Otrais albums\", \"Ceturtais albums\", \"Sestais albums\", \"7\" – the project has built a large catalogue of new-wave and dance-pop songs in Latvian. Critics have called it a phenomenon of Latvian indie dance music. \"OK.Super!\" comes from \"Sestais albums\" (The Sixth Album, 2014); Derums also appears as a guest on the album by DZ.",
+"ru": "Martas Asinis («Кровь Марты») — рижский музыкальный проект, начатый в 2009 году Филипсом Дерумсом, известным по латвийским инди-группам вроде Bērnības Milicija. С игривой нумерацией альбомов — «Otrais albums», «Ceturtais albums», «Sestais albums», «7» — проект собрал большой каталог нью-вейв- и дэнс-поп-песен на латышском. Критики называли его феноменом латышского инди-дэнса. «OK.Super!» — с «Sestais albums» («Шестой альбом», 2014); Дерумс также участвует гостем на альбоме DZ.",
+"lv": "\"Martas Asinis\" ir Rīgas mūzikas projekts, ko 2009. gadā aizsāka Filips Derums, pazīstams no tādām indie grupām kā \"Bērnības Milicija\". Ar rotaļīgu albumu numerāciju – \"Otrais albums\", \"Ceturtais albums\", \"Sestais albums\", \"7\" – projekts radījis plašu jaunā viļņa un deju popa dziesmu katalogu latviešu valodā. Kritiķi to dēvējuši par latviešu indie deju mūzikas fenomenu. \"OK.Super!\" ir no \"Sestā albuma\" (2014); Derums piedalās arī grupas DZ albumā."
 },
 "wiki": {},
 "disc": [
 {
+"y": "",
+"t": "Otrais albums"
+},
+{
+"y": "",
+"t": "Ceturtais albums"
+},
+{
 "y": "2014",
 "t": "Sestais albums"
+},
+{
+"y": "",
+"t": "7"
+},
+{
+"y": "",
+"t": "Bauda"
 }
 ],
 "links": [],
@@ -2544,12 +2751,16 @@
 "credo": {
 "id": "credo",
 "bio": {
-"en": "Latvian pop-rock band. \"Disnejlenda\" from the album \"Neko nevar skaidri zināt\" (2002) was a radio hit.",
-"ru": "Латвийская поп-рок-группа. «Disnejlenda» с альбома «Neko nevar skaidri zināt» (2002) была радиохитом.",
-"lv": "Latviešu poproka grupa. \"Disnejlenda\" no albuma \"Neko nevar skaidri zināt\" (2002) bija radio hits."
+"en": "Credo is a legendary band from Liepāja that began as the vocal-instrumental ensemble of the \"Baltija\" woodworking plant and officially took the name Credo in 1979. That year it won the Liepāja Soviet estrada music festival, singer Guntis Veits joined, and its collaboration with Raimonds Pauls began; in December 1980 one of Latvia's best guitarists, Armands Alksnis, joined and pushed the sound towards rock. Most members consider the 1980s and the work with Pauls the band's best period; Pauls said Credo brought a completely new sound compared with the estrada singers of the time. Over the decades more than 30 musicians have played in Credo; \"Disnejlenda\" comes from the album \"Neko nevar skaidri zināt\" (2002).",
+"ru": "Credo — легендарная группа из Лиепаи, начинавшая как вокально-инструментальный ансамбль деревообрабатывающего комбината «Балтия» и официально получившая название Credo в 1979 году. В том же году она победила на лиепайском фестивале советской эстрадной музыки, к ней присоединился певец Гунтис Вейтс и началось сотрудничество с Раймондом Паулсом; в декабре 1980 года в группу пришёл один из лучших гитаристов Латвии Армандс Алкснис, и звучание сдвинулось к року. Лучшим периодом большинство участников считает 1980-е и работу с Паулсом; сам Паулс говорил, что Credo принесли совсем новое звучание по сравнению с эстрадными певцами того времени. За десятилетия в Credo сыграли более 30 музыкантов; «Disnejlenda» — с альбома «Neko nevar skaidri zināt» (2002).",
+"lv": "\"Credo\" ir leģendāra Liepājas grupa, kas sāka kā kokapstrādes kombināta \"Baltija\" vokāli instrumentālais ansamblis un 1979. gadā oficiāli ieguva nosaukumu \"Credo\". Tajā pašā gadā grupa uzvarēja Liepājas padomju estrādes mūzikas festivālā, pievienojās solists Guntis Veits un sākās sadarbība ar Raimondu Paulu; 1980. gada decembrī grupai pievienojās viens no labākajiem Latvijas ģitāristiem Armands Alksnis, un skanējums pievērsās rokam. Par veiksmīgāko laiku vairums dalībnieku uzskata 80. gadus un darbu ar Paulu; pats Pauls teicis, ka \"Credo\" ienesa pavisam citu skanējumu nekā tā laika estrādes dziedātāji. Gadu gaitā grupā spēlējuši vairāk nekā 30 mūziķu; \"Disnejlenda\" ir no albuma \"Neko nevar skaidri zināt\" (2002)."
 },
 "wiki": {},
 "disc": [
+{
+"y": "2000",
+"t": "Viss mainās"
+},
 {
 "y": "2002",
 "t": "Neko nevar skaidri zināt"
@@ -2558,16 +2769,16 @@
 "links": [],
 "name": "Credo",
 "country": "LV",
-"years": "1990s–",
-"genre": "Pop-rock",
+"years": "1970s–",
+"genre": "Pop rock, estrada",
 "sp": "13boT9Eu4zWyxbyp8VMftO"
 },
 "nesen": {
 "id": "nesen",
 "bio": {
-"en": "Latvian indie rock band; \"Sāls un pipari\" (Salt and pepper) comes from the 2021 album \"Tas būs ilgi\".",
-"ru": "Латвийская инди-рок-группа; «Sāls un pipari» («Соль и перец») — с альбома «Tas būs ilgi» (2021).",
-"lv": "Latviešu indie roka grupa; \"Sāls un pipari\" ir no albuma \"Tas būs ilgi\" (2021)."
+"en": "Nesen (\"Recently\") is a Riga indie rock band that combines melodic songwriting with dense, heavy instrumental arrangements. Its debut album \"Tas būs ilgi\" (It will take long) was self-released on 14 February 2021 and later issued on vinyl with a gatefold cover designed by the band itself. The rhythm section links it with other bands in this guide: bassist Kārlis Josts also plays in The Sound Poets and Laika Suns, and drummer Jānis Burmeisters in Laika Suns. \"Sāls un pipari\" (Salt and Pepper) is from the debut album.",
+"ru": "Nesen («Недавно») — рижская инди-рок-группа, соединяющая мелодичные песни с плотными тяжёлыми инструментальными аранжировками. Дебютный альбом «Tas būs ilgi» («Это будет долго») группа выпустила сама 14 февраля 2021 года, позже он вышел на виниле в развороте с оформлением, сделанным самими музыкантами. Ритм-секция связывает её с другими группами путеводителя: басист Карлис Йостс играет также в The Sound Poets и Laika Suns, барабанщик Янис Бурмейстерс — в Laika Suns. «Sāls un pipari» («Соль и перец») — с дебютного альбома.",
+"lv": "\"Nesen\" ir Rīgas indie roka grupa, kas apvieno melodiskas dziesmas ar blīvām, smagām instrumentālām aranžijām. Debijas albumu \"Tas būs ilgi\" grupa pati izdeva 2021. gada 14. februārī, vēlāk tas iznāca arī vinilā ar pašu grupas veidotu dizainu. Ritma sekcija grupu saista ar citām šī ceļveža grupām: basģitārists Kārlis Josts spēlē arī \"The Sound Poets\" un \"Laika Suns\", bundzinieks Jānis Burmeisters – \"Laika Suns\". \"Sāls un pipari\" ir no debijas albuma."
 },
 "wiki": {},
 "disc": [
@@ -2580,15 +2791,15 @@
 "name": "Nesen",
 "country": "LV",
 "years": "2010s–",
-"genre": "Indie rock",
+"genre": "Indie rock, alternative",
 "sp": "2mIcP0Sy1cvxhsctA79CEC"
 },
 "ede": {
 "id": "ede",
 "bio": {
-"en": "Latvian indie project; \"Tas pazūd\" (It disappears) is from the 2023 album \"Formas\".",
-"ru": "Латвийский инди-проект; «Tas pazūd» («Это исчезает») — с альбома «Formas» (2023).",
-"lv": "Latviešu indie projekts; \"Tas pazūd\" ir no albuma \"Formas\" (2023)."
+"en": "ede is a Latvian indie project. \"Tas pazūd\" (It Disappears) comes from the album \"Formas\" (Forms, 2023). Little biographical information has been published so far.",
+"ru": "ede — латвийский инди-проект. «Tas pazūd» («Это исчезает») — с альбома «Formas» («Формы», 2023). Биографических сведений пока опубликовано мало.",
+"lv": "ede ir latviešu indie projekts. \"Tas pazūd\" ir no albuma \"Formas\" (2023). Biogrāfisku ziņu pagaidām publicēts maz."
 },
 "wiki": {},
 "disc": [
@@ -2607,15 +2818,23 @@
 "aston-kais": {
 "id": "aston-kais",
 "bio": {
-"en": "Latvian rock band playing long, psychedelic instrumental pieces; the title track of \"Modus Operandi\" (2022) runs about eight minutes.",
-"ru": "Латвийская рок-группа, играющая длинные психоделические инструментальные пьесы; заглавный трек альбома «Modus Operandi» (2022) длится около восьми минут.",
-"lv": "Latviešu roka grupa, kas spēlē garus psihedēliskus instrumentālus skaņdarbus; albuma \"Modus Operandi\" (2022) titulskaņdarbs ilgst ap astoņām minūtēm."
+"en": "Aston Kais is a Latvian rock band that plays long, mostly instrumental psychedelic pieces; the title track of their album \"Modus Operandi\" (2022) runs about eight minutes. The band has also released the singles \"Atklājējs\" and \"Burvis\" and played the Devilstone festival in Anykščiai, Lithuania, in 2023. Little biographical information has been published so far.",
+"ru": "Aston Kais — латвийская рок-группа, играющая длинные, в основном инструментальные психоделические пьесы; заглавный трек альбома «Modus Operandi» (2022) длится около восьми минут. Группа также выпустила синглы «Atklājējs» и «Burvis» и выступала на фестивале Devilstone в литовском Аникщяе в 2023 году. Биографических сведений пока опубликовано мало.",
+"lv": "\"Aston Kais\" ir latviešu rokgrupa, kas spēlē garus, pārsvarā instrumentālus psihedēliskus skaņdarbus; albuma \"Modus Operandi\" (2022) titulskaņdarbs ilgst ap astoņām minūtēm. Grupa izdevusi arī singlus \"Atklājējs\" un \"Burvis\" un 2023. gadā spēlēja festivālā \"Devilstone\" Anīkšču pilsētā Lietuvā. Biogrāfisku ziņu pagaidām publicēts maz."
 },
 "wiki": {},
 "disc": [
 {
 "y": "2022",
 "t": "Modus Operandi"
+},
+{
+"y": "",
+"t": "Atklājējs (single)"
+},
+{
+"y": "",
+"t": "Burvis (single)"
 }
 ],
 "links": [],
@@ -2628,12 +2847,16 @@
 "laika-suns": {
 "id": "laika-suns",
 "bio": {
-"en": "Latvian band named after the Soviet space dog Laika. Their 2024 album \"Imitācija\" features guest singer Kristīne Pāže.",
-"ru": "Латвийская группа, названная в честь советской собаки-космонавта Лайки. На альбоме «Imitācija» (2024) поёт гостья Кристине Паже.",
-"lv": "Latviešu grupa, nosaukta padomju kosmosa suņa Laikas vārdā. Albumā \"Imitācija\" (2024) piedalās dziedātāja Kristīne Pāže."
+"en": "Laika Suns (\"Laika the Dog\", after the Soviet space dog) is a Riga indie rock four-piece led by Arnis Račinskis, a scene veteran who previously fronted the hit-making indie band Mofo. The line-up is completed by guitarist Elvijs Pārpucis, bassist Kārlis Josts (also of The Sound Poets and Nesen) and drummer Jānis Burmeisters. Their sound draws on 1990s space rock as much as on hip-hop beats. The album \"Imitācija\" (2024) took five years to finish, through the pandemic and the war; both songs here come from it, \"rīts rīts rīts rīts rīts rīts\" featuring singer Kristīne Pāže.",
+"ru": "Laika Suns («Собака Лайка», в честь советской собаки-космонавта) — рижская инди-рок-четвёрка во главе с Арнисом Рачинскисом, ветераном сцены, ранее возглавлявшим популярную инди-группу Mofo. В составе также гитарист Элвийс Парпуцис, басист Карлис Йостс (The Sound Poets, Nesen) и барабанщик Янис Бурмейстерс. Их звук вдохновлён и спейс-роком 1990-х, и хип-хоп-битами. Альбом «Imitācija» (2024) создавался пять лет — сквозь пандемию и войну; обе песни здесь с него, в «rīts rīts rīts rīts rīts rīts» поёт Кристине Паже.",
+"lv": "\"Laika Suns\" ir Rīgas indie roka kvartets, ko vada Arnis Račinskis – skatuves veterāns, kurš agrāk vadīja hitu grupu \"Mofo\". Sastāvā arī ģitārists Elvijs Pārpucis, basģitārists Kārlis Josts (\"The Sound Poets\", \"Nesen\") un bundzinieks Jānis Burmeisters. Skanējumā jūtams gan 90. gadu kosmiskais roks, gan hiphopa biti. Albums \"Imitācija\" (2024) tapa piecus gadus – cauri pandēmijai un karam; abas šeit iekļautās dziesmas ir no tā, \"rīts rīts rīts rīts rīts rīts\" dzied Kristīne Pāže."
 },
 "wiki": {},
 "disc": [
+{
+"y": "",
+"t": "Nakts karalis (EP)"
+},
 {
 "y": "2024",
 "t": "Imitācija"
@@ -2643,39 +2866,63 @@
 "name": "Laika Suns",
 "country": "LV",
 "years": "2010s–",
-"genre": "Indie, alternative",
+"genre": "Indie rock",
 "sp": "5X4fmjZzOkkeZ1bje2T3cB"
 },
 "reinis-jaunais": {
 "id": "reinis-jaunais",
 "bio": {
-"en": "Latvian producer-singer Reinis Jaunais in a 2024 duet with Erna Daugaviete, \"Nest\".",
-"ru": "Латвийский музыкант и продюсер Рейнис Яунайс в дуэте с Эрной Даугавиете — сингл «Nest» (2024).",
-"lv": "Mūziķis un producents Reinis Jaunais duetā ar Ernu Daugavieti – singls \"Nest\" (2024)."
+"en": "Reinis Jaunais, also known as Reinis Young, is a travelling guitarist from Riga whose music has been described as travel experiences painted with sounds; he has played across Europe and beyond and recorded with musicians from Nepal, Australia and Italy. His releases range from the solo \"Plika ģitāra\" (Bare Guitar) and \"Draugu orķestris\" with Artūrs Veinbergs to the trio album \"Pretpolu vienādības\" (2020). \"Nest\" (2024) is an instrumental world-music album made with cellist and composer Erna Daugaviete and kokle player Zane Lasmane, with visuals by his wife Laima Jaunā; it was nominated for nearly all major Latvian music awards.",
+"ru": "Рейнис Яунайс, также известный как Reinis Young, — странствующий гитарист из Риги; его музыку описывают как «путевые впечатления, нарисованные звуками». Он выступал по всей Европе и за её пределами и записывался с музыкантами из Непала, Австралии и Италии. Его релизы — от сольного «Plika ģitāra» («Голая гитара») и «Draugu orķestris» с Артурсом Вейнбергсом до трио-альбома «Pretpolu vienādības» (2020). «Nest» (2024) — инструментальный альбом world music, записанный с виолончелисткой и композитором Эрной Даугавиете и исполнительницей на кокле Зане Ласмане, с визуальным оформлением его жены Лаймы Яуной; он номинировался почти на все главные музыкальные премии Латвии.",
+"lv": "Reinis Jaunais jeb Reinis Young ir ceļojošs ģitārists no Rīgas, kura mūziku raksturo kā ar skaņām gleznotus ceļojumu iespaidus; viņš spēlējis visā Eiropā un ārpus tās un ierakstījies ar mūziķiem no Nepālas, Austrālijas un Itālijas. Viņa izdevumi ir no solo albuma \"Plika ģitāra\" un \"Draugu orķestra\" ar Artūru Veinbergu līdz trio albumam \"Pretpolu vienādības\" (2020). \"Nest\" (2024) ir instrumentāls pasaules mūzikas albums, tapis kopā ar čellisti un komponisti Ernu Daugavieti un kokļotāju Zani Lasmani, ar sievas Laimas Jaunās vizuālo noformējumu; tas nominēts gandrīz visām nozīmīgākajām Latvijas mūzikas balvām."
 },
 "wiki": {},
 "disc": [
 {
+"y": "",
+"t": "Plika ģitāra"
+},
+{
+"y": "",
+"t": "Draugu orķestris (with Artūrs Veinbergs)"
+},
+{
+"y": "2020",
+"t": "Pretpolu vienādības (Reinis Jaunais ar Trio)"
+},
+{
+"y": "",
+"t": "ZEME"
+},
+{
 "y": "2024",
-"t": "Nest (single)"
+"t": "Nest"
 }
 ],
 "links": [],
 "name": "Reinis Jaunais & Erna Daugaviete",
 "country": "LV",
-"years": "2020s",
-"genre": "Pop, electronic",
+"years": "2010s–",
+"genre": "World music, guitar, instrumental",
 "sp": "1yTxFLhT1rBzAiKF06uDfL"
 },
 "ruslan-px": {
 "id": "ruslan-px",
 "bio": {
-"en": "FunCOOLio is a Riga instrumental funk and fusion band formed in 2011 and built around the Hammond organ. In 2023 they released a bossa-nova album with Ruslan Px; \"Dzintari\" is named after the Jūrmala seaside district.",
-"ru": "FunCOOLio — рижская инструментальная фанк- и фьюжн-группа, основанная в 2011 году, с хаммонд-органом в центре звучания. В 2023 году вместе с Ruslan Px выпустила альбом босса-новы; «Dzintari» названа в честь курортного района Юрмалы.",
-"lv": "FunCOOLio – Rīgas instrumentāla fanka un fjūžena grupa (dibināta 2011), kuras skanējuma centrā ir Hammond ērģeles. 2023. gadā kopā ar Ruslan Px izdeva bosanovas albumu; \"Dzintari\" nosaukta Jūrmalas apkaimes vārdā."
+"en": "FunCOOLio is a Riga instrumental funk and fusion quintet that unites 1970s funk with the structure of modern electronic music and the sound of the Hammond organ. The line-up includes guitarist George Panfilov, drummer Juri Osipovich, bassist Denis Gradalev, saxophonist Fred Hormain and organist Vladimir Tuzov; they have played Klaipėda Jazz and other festivals and released three albums. On \"Ruslan Px & FunCOOLio Play Bossa-Nova\" (April 2023) they team up with Ruslan Px for a set of bossa novas named after places on the Latvian coast, such as \"Lielupe\" and \"Dzintari\", the latter featuring Fred Hormain.",
+"ru": "FunCOOLio — рижский инструментальный квинтет фанка и фьюжна, соединяющий фанк 1970-х со структурой современной электронной музыки и звучанием хаммонд-органа. В составе гитарист Георгий Панфилов, барабанщик Юрий Осипович, басист Денис Градалев, саксофонист Фред Хормейн и органист Владимир Тузов; они играли на Klaipėda Jazz и других фестивалях и выпустили три альбома. На «Ruslan Px & FunCOOLio Play Bossa-Nova» (апрель 2023) они объединились с Ruslan Px ради босса-нов, названных в честь мест латвийского побережья, — «Lielupe» и «Dzintari», последняя с Фредом Хормейном.",
+"lv": "FunCOOLio ir Rīgas instrumentālais fanka un fjūžena kvintets, kas apvieno 70. gadu fanku ar mūsdienu elektroniskās mūzikas struktūru un Hammond ērģeļu skanējumu. Sastāvā – ģitārists Georgijs Panfilovs, bundzinieks Juri Osipovich, basģitārists Deniss Gradaļevs, saksofonists Fred Hormain un ērģelnieks Vladimir Tuzov; grupa spēlējusi \"Klaipėda Jazz\" un citos festivālos un izdevusi trīs albumus. Albumā \"Ruslan Px & FunCOOLio Play Bossa-Nova\" (2023. gada aprīlis) viņi kopā ar Ruslan Px spēlē bosanovas, kas nosauktas Latvijas piekrastes vietu vārdā, – \"Lielupe\" un \"Dzintari\", pēdējā ar Fred Hormain."
 },
 "wiki": {},
 "disc": [
+{
+"y": "",
+"t": "FunCOOLio – VOL.1"
+},
+{
+"y": "",
+"t": "FunCOOLio – VOL.2"
+},
 {
 "y": "2023",
 "t": "Ruslan Px & FunCOOLio Play Bossa-Nova"
@@ -2689,37 +2936,51 @@
 ],
 "name": "Ruslan Px & FunCOOLio",
 "country": "LV",
-"years": "FunCOOLio 2011–",
-"genre": "Bossa nova, jazz-funk, fusion",
+"years": "FunCOOLio since the early 2010s",
+"genre": "Funk, fusion, bossa nova",
 "sp": "7gne0MjXaN6LNczwbiKSbr"
 },
 "sniedze-praulina": {
 "id": "sniedze-praulina",
 "bio": {
-"en": "Latvian singer-songwriter; \"Izoletta\" is from her 2017 album \"Inkrustācija\". Little information about her is available in English.",
-"ru": "Латвийская певица и автор песен; «Izoletta» — с её альбома «Inkrustācija» (2017). Сведений о ней в открытых источниках немного.",
-"lv": "Latviešu dziedātāja un dziesmu autore; \"Izoletta\" ir no albuma \"Inkrustācija\" (2017)."
+"en": "Sniedze Prauliņa, born on 28 August 1991, is a Latvian multi-instrumentalist, composer and singer who sang in the vocal ensemble Anima Solla and the choirs Ave Sol and Mūza. She gained wider recognition in 2015 on Latvian Television's show for young academic musicians, \"Radīti mūzikai\". Her debut solo album \"Inkrustācija\" (2017), a dreamy space-rock journey on which she plays flute, traverso, clavichord, piano and synthesizers and samples NASA Voyager recordings, came with a storybook and was nominated for the Austras award. She has also released two albums with the group Juuk and wrote a song for Andra Gauja's film \"Nekas mūs neapturēs\".",
+"ru": "Снедзе Праулиня (род. 28 августа 1991 года) — латвийская мультиинструменталистка, композитор и певица, певшая в вокальном ансамбле Anima Solla и хорах Ave Sol и Mūza. Широкую известность ей принесло участие в 2015 году в телешоу Латвийского телевидения для молодых академических музыкантов «Radīti mūzikai». Дебютный сольный альбом «Inkrustācija» (2017) — мечтательное спейс-роковое путешествие, где она играет на флейте, траверсо, клавикорде, фортепиано и синтезаторах и использует записи «Вояджера» NASA, — вышел с книжкой-сказкой и номинировался на премию Austras. С группой Juuk она выпустила два альбома и написала песню для фильма Андры Гауи «Nekas mūs neapturēs».",
+"lv": "Sniedze Prauliņa (dz. 1991. gada 28. augustā) ir latviešu multiinstrumentāliste, komponiste un dziedātāja, kas dziedājusi vokālajā ansamblī \"Anima Solla\" un koros \"Ave Sol\" un \"Mūza\". Plašāku atpazīstamību viņa ieguva 2015. gadā Latvijas Televīzijas jauno akadēmisko mūziķu šovā \"Radīti mūzikai\". Debijas solo albums \"Inkrustācija\" (2017) – sapņains kosmiskā roka ceļojums, kurā viņa spēlē flautu, traverso, klavikordu, klavieres un sintezatorus un izmanto NASA \"Voyager\" ierakstus, – iznāca ar pasaku grāmatiņu un tika nominēts \"Austras balvai\". Ar grupu \"Juuk\" viņa izdevusi divus albumus un sarakstījusi dziesmu Andras Gaujas filmai \"Nekas mūs neapturēs\"."
 },
-"wiki": {},
+"wiki": {
+"en": "Sniedze_Prauliņa"
+},
 "disc": [
+{
+"y": "2014",
+"t": "INTRO (with choir Mūza)"
+},
 {
 "y": "2017",
 "t": "Inkrustācija"
+},
+{
+"y": "2019",
+"t": "Indulgenču tirgotāji (with Juuk)"
+},
+{
+"y": "2021",
+"t": "Sikspārņi (with Juuk)"
 }
 ],
 "links": [],
 "name": "Sniedze Prauliņa",
 "country": "LV",
-"years": "2010s–",
-"genre": "Folk, art-pop",
+"years": "b. 1991",
+"genre": "Art pop, space rock, contemporary",
 "sp": "4jMy9w6yRWVAK9xCJQkxYn"
 },
 "dzelzs-vilks": {
 "id": "dzelzs-vilks",
 "bio": {
-"en": "Latvian modern rock band from Riga, formed in 1996; its core members are the brothers Jānis and Edgars Žilde. The name means \"Iron Wolf\". \"Ļauj man tevi...\" is the title song of their 2003 release.",
-"ru": "Латвийская рок-группа из Риги, основанная в 1996 году; ядро — братья Янис и Эдгарс Жилде. Название значит «Железный волк». «Ļauj man tevi...» — заглавная песня релиза 2003 года.",
-"lv": "Latviešu mūsdienu roka grupa no Rīgas, dibināta 1996. gadā; tās kodols ir brāļi Jānis un Edgars Žildes. \"Ļauj man tevi...\" ir 2003. gada izdevuma titulskaņdarbs."
+"en": "Dzelzs Vilks (\"Iron Wolf\") is a rock band from Sigulda formed in 1991, led by singer and guitarist Juris Kaukulis with keyboardist Kaspars Tobis; the rhythm section has included Armands Butkevičs, Mārcis Judzis and Kārlis Alviķis. Their music is heavy and melodic at once, borrowing from many genres, and their energetic shows have taken them to the biggest festivals in Latvia, Poland, Germany and Lithuania. The band has received six Latvian Music Recording Awards. In later years they turned to Latvian folk poetry (dainas), setting it to their own melodies on albums such as \"Vakara zvaigzne\" and \"Uija, uija, nikni vilki\"; Kaukulis and Tobis have also composed music for contemporary dance. \"Ļauj man tevi...\" is the title song of their 2003 release.",
+"ru": "Dzelzs Vilks («Железный волк») — рок-группа из Сигулды, основанная в 1991 году; её ведут певец и гитарист Юрис Каукулис и клавишник Каспарс Тобис, в ритм-секции играли Армандс Буткевичс, Марцис Юдзис и Карлис Алвикис. Их музыка одновременно тяжёлая и мелодичная, с заимствованиями из многих жанров, а энергичные концерты привели группу на крупнейшие фестивали Латвии, Польши, Германии и Литвы. Группа получила шесть Латвийских премий за музыкальные записи. В последние годы они обратились к латышской народной поэзии — дайнам, положив её на собственные мелодии в альбомах «Vakara zvaigzne» и «Uija, uija, nikni vilki»; Каукулис и Тобис писали музыку и для современного танца. «Ļauj man tevi...» — заглавная песня релиза 2003 года.",
+"lv": "\"Dzelzs Vilks\" ir 1991. gadā dibināta Siguldas rokgrupa, ko vada dziedātājs un ģitārists Juris Kaukulis un taustiņinstrumentālists Kaspars Tobis; ritma sekcijā spēlējuši Armands Butkevičs, Mārcis Judzis un Kārlis Alviķis. Viņu mūzika ir reizē smaga un melodiska, aizgūstot no daudziem žanriem, un enerģiskie koncerti grupu aizveduši uz lielākajiem festivāliem Latvijā, Polijā, Vācijā un Lietuvā. Grupa saņēmusi sešas Latvijas mūzikas ierakstu gada balvas. Pēdējos gados tā pievērsusies dainām, liekot tās savās melodijās albumos \"Vakara zvaigzne\" un \"Uija, uija, nikni vilki\"; Kaukulis un Tobis rakstījuši mūziku arī laikmetīgajai dejai. \"Ļauj man tevi...\" ir 2003. gada izdevuma titulskaņdarbs."
 },
 "wiki": {
 "lv": "Dzelzs_Vilks"
@@ -2728,21 +2989,29 @@
 {
 "y": "2003",
 "t": "Ļauj man tevi..."
+},
+{
+"y": "",
+"t": "Vakara zvaigzne"
+},
+{
+"y": "2008",
+"t": "Uija, uija, nikni vilki"
 }
 ],
 "links": [],
 "name": "Dzelzs Vilks",
 "country": "LV",
-"years": "1996–",
-"genre": "Modern rock",
+"years": "1991–",
+"genre": "Rock, folk rock",
 "sp": "04N3SLYM2pqOw9VEguKIcf"
 },
 "tante-gaida": {
 "id": "tante-gaida",
 "bio": {
-"en": "Young Latvian indie project (\"Aunt Gaida\"). Songs such as \"Klusumā apsēsties\" (2024) and \"Satiksimies mierā\" (2025) are quiet, intimate pop.",
-"ru": "Молодой латвийский инди-проект («Тётя Гайда»). Песни «Klusumā apsēsties» (2024) и «Satiksimies mierā» (2025) — тихий, камерный поп.",
-"lv": "Jauns latviešu indie projekts. Dziesmas \"Klusumā apsēsties\" (2024) un \"Satiksimies mierā\" (2025) ir kluss, intīms pops."
+"en": "Tante Gaida (\"Aunt Gaida\") is a young Latvian indie project with quiet, intimate songs in Latvian. They have performed at the Dod Pieci charity marathon and recorded for Latvian Radio 5's \"Pieci ieraksti\" series, and released videos such as \"Atzīšanās gaidīšanā\" and \"Daudz kas mirst šonedēļ\" (with Ella Skalberga). \"Klusumā apsēsties\" (To sit down in silence) came out as a single in 2024, and \"Satiksimies mierā\" (Let's meet in peace) is from the album \"happenings isnt endings\" (2025).",
+"ru": "Tante Gaida («Тётя Гайда») — молодой латвийский инди-проект с тихими, камерными песнями на латышском. Они выступали на благотворительном марафоне Dod Pieci и записывались в серии «Pieci ieraksti» Латвийского радио 5, выпускали клипы «Atzīšanās gaidīšanā» и «Daudz kas mirst šonedēļ» (с Эллой Скалбергой). «Klusumā apsēsties» («Присесть в тишине») вышла синглом в 2024 году, а «Satiksimies mierā» («Встретимся в покое») — с альбома «happenings isnt endings» (2025).",
+"lv": "\"Tante Gaida\" ir jauns latviešu indie projekts ar klusām, intīmām dziesmām latviešu valodā. Grupa uzstājusies labdarības maratonā \"Dod pieci\", ierakstījusies Latvijas Radio 5 sērijā \"Pieci ieraksti\" un izdevusi videoklipus \"Atzīšanās gaidīšanā\" un \"Daudz kas mirst šonedēļ\" (ar Ellu Skalbergu). \"Klusumā apsēsties\" iznāca kā singls 2024. gadā, bet \"Satiksimies mierā\" ir no albuma \"happenings isnt endings\" (2025)."
 },
 "wiki": {},
 "disc": [
@@ -2759,36 +3028,15 @@
 "name": "Tante Gaida",
 "country": "LV",
 "years": "2020s",
-"genre": "Indie, dream pop",
+"genre": "Indie pop",
 "sp": "42iHc3BsSGb7I46gc3v1ea"
-},
-"stones-holes": {
-"id": "stones-holes",
-"bio": {
-"en": "Indie band with an English-language debut album released in 2011; \"Uruguay\" is from that record. Little information about the band is available.",
-"ru": "Инди-группа с англоязычным дебютным альбомом 2011 года; «Uruguay» — с этой пластинки. Сведений о группе в открытых источниках немного.",
-"lv": "Indie grupa ar debijas albumu angļu valodā (2011); \"Uruguay\" ir no šī ieraksta."
-},
-"wiki": {},
-"disc": [
-{
-"y": "2011",
-"t": "Stones & Holes"
-}
-],
-"links": [],
-"name": "Stones & Holes",
-"country": "LV",
-"years": "2010s",
-"genre": "Indie rock",
-"sp": "3l46O3i4OjPzGTJXEXA9BD"
 },
 "depustutes": {
 "id": "depustutes",
 "bio": {
-"en": "Riga punk band; bassist Karlīna Jansone also played in ŠŅK. \"Alus\" (Beer) is from the 2024 album \"Kretīnu pavadā\".",
-"ru": "Рижская панк-группа; басистка Карлина Янсоне играла также в ŠŅK. «Alus» («Пиво») — с альбома «Kretīnu pavadā» (2024).",
-"lv": "Rīgas pankgrupa; basģitāriste Karlīna Jansone spēlēja arī \"ŠŅK\". \"Alus\" ir no albuma \"Kretīnu pavadā\" (2024)."
+"en": "Depustūtes is a Riga punk band playing short, fast songs in Latvian; \"Alus\" (Beer) lasts barely two minutes. Their album \"Kretīnu pavadā\" came out in 2024. They play the small clubs of the Riga underground such as Depo, and have also performed in Tartu with the Valmiera band Ilonas Maska.",
+"ru": "Depustūtes — рижская панк-группа с короткими быстрыми песнями на латышском; «Alus» («Пиво») длится едва две минуты. Их альбом «Kretīnu pavadā» вышел в 2024 году. Группа играет в маленьких клубах рижского андеграунда вроде Depo, выступала и в Тарту вместе с валмиерской группой Ilonas Maska.",
+"lv": "\"Depustūtes\" ir Rīgas pankgrupa ar īsām, ātrām dziesmām latviešu valodā; \"Alus\" ilgst knapi divas minūtes. Albums \"Kretīnu pavadā\" iznāca 2024. gadā. Grupa spēlē Rīgas pagrīdes klubos, piemēram, \"Depo\", un uzstājusies arī Tartu kopā ar Valmieras grupu \"Ilonas maska\"."
 },
 "wiki": {},
 "disc": [
@@ -2807,9 +3055,9 @@
 "rigas-modes": {
 "id": "rigas-modes",
 "bio": {
-"en": "Retro-pop band formed in 2008 in Ogre (originally called Komjaunatne). Sung only in Latvian, they are often compared with Pulp and called one of the most original Latvian bands.",
-"ru": "Ретро-поп-группа, основанная в 2008 году в Огре (первоначально называлась Komjaunatne). Поёт только по-латышски; её часто сравнивают с Pulp и называют одной из самых самобытных латвийских групп.",
-"lv": "Retro popa grupa, dibināta 2008. gadā Ogrē (sākotnēji \"Komjaunatne\"). Dzied tikai latviski; bieži salīdzināta ar \"Pulp\" un dēvēta par vienu no oriģinālākajām latviešu grupām."
+"en": "Rīgas Modes (\"Riga Fashions\") is a pop band formed in 2008 in Ogre that debuted under this name in 2014 with the single \"Naktslokāls\" (Nightclub) and a retro-pop EP. Their first full-length album \"Fantastiski\" (2016) established them on the Latvian scene and won a Zelta Mikrofons award. They name INXS and the Ramones, as well as the Latvian bands Pērkons and Satellites LV, among their influences; critics have compared them to Pulp and called them one of the most original Latvian bands. They sing only in Latvian and have said they would sooner try Danish than English. \"Boifrendi\" is from \"Fantastiski\", \"Mēs braucām visu nakti\" from \"Patiesie nodomi\" (2021).",
+"ru": "Rīgas Modes («Рижские моды») — поп-группа, основанная в 2008 году в Огре и дебютировавшая под этим именем в 2014 году синглом «Naktslokāls» («Ночной клуб») и ретро-поп-EP. Первый полноформатный альбом «Fantastiski» (2016) утвердил их на латвийской сцене и получил премию «Золотой микрофон». Среди влияний они называют INXS и Ramones, а также латвийские группы Pērkons и Satellites LV; критики сравнивали их с Pulp и называли одной из самых самобытных групп Латвии. Поют только по-латышски и говорили, что скорее попробуют датский, чем английский. «Boifrendi» — с альбома «Fantastiski», «Mēs braucām visu nakti» — с «Patiesie nodomi» (2021).",
+"lv": "\"Rīgas Modes\" ir 2008. gadā Ogrē dibināta popgrupa, kas ar šo nosaukumu debitēja 2014. gadā ar singlu \"Naktslokāls\" un retro popa EP. Pirmais pilnmetrāžas albums \"Fantastiski\" (2016) nostiprināja grupu Latvijas mūzikas vidē un ieguva \"Zelta mikrofonu\". Par savām ietekmēm grupa sauc INXS un \"Ramones\", kā arī \"Pērkonu\" un \"Satellites LV\"; kritiķi to salīdzinājuši ar \"Pulp\" un dēvējuši par vienu no oriģinālākajām Latvijas grupām. Grupa dzied tikai latviski un teikusi, ka drīzāk izmēģinātu dāņu, nevis angļu valodu. \"Boifrendi\" ir no albuma \"Fantastiski\", \"Mēs braucām visu nakti\" – no \"Patiesie nodomi\" (2021)."
 },
 "wiki": {
 "en": "Rīgas_Modes",
@@ -2832,22 +3080,22 @@
 "links": [],
 "name": "Rīgas Modes",
 "country": "LV",
-"years": "2008– (as Rīgas Modes since 2014)",
-"genre": "Retro pop",
+"years": "2008–",
+"genre": "Retro pop, new wave",
 "sp": "6EuKVq13UNJ2Dc5i4JuGUk"
 },
 "bel-tempo": {
 "id": "bel-tempo",
 "bio": {
-"en": "Indie-electronic duo of Andis Ansons and Jūlijs Raimonds Melngailis, based in Riga and London and working together since 2018. Their sound mixes dusty beats, analogue synths and soft vocals; they played Eurosonic in 2022.",
-"ru": "Инди-электронный дуэт Андиса Ансонса и Юлийса Раймондса Мелнгайлиса, живущих между Ригой и Лондоном и работающих вместе с 2018 года. Пыльные биты, аналоговые синтезаторы и мягкий вокал; в 2022 году выступали на Eurosonic.",
-"lv": "Andja Ansona un Jūlija Raimonda Melngaiļa indie elektronikas duets, kas darbojas starp Rīgu un Londonu kopš 2018. gada. Analogie sintezatori, putekļaini biti un maigs vokāls; 2022. gadā uzstājās \"Eurosonic\"."
+"en": "Bel Tempo is an indie-electronic duo of Andis Ansons, known from the bands Bandmaster and Autographic, and Jūlijs Melngailis, working between Riga and London since 2018. Their sound combines voluptuous beats, analogue synthesis and soft vocals, and has been compared to Caribou, Sampha, Toro y Moi and Jamie xx. They were the first act on the label Amity Recordings and played the Eurosonic showcase festival; the EP \"Pessimismus\" includes \"DeepBluSea\" with singer Eliza Legzdiņa. \"12°C\" was released in 2025.",
+"ru": "Bel Tempo — инди-электронный дуэт Андиса Ансонса, известного по группам Bandmaster и Autographic, и Юлийса Мелнгайлиса; с 2018 года они работают между Ригой и Лондоном. Их звук — объёмные биты, аналоговые синтезаторы и мягкий вокал; их сравнивали с Caribou, Sampha, Toro y Moi и Jamie xx. Они стали первыми артистами лейбла Amity Recordings и выступали на шоукейс-фестивале Eurosonic; на EP «Pessimismus» есть «DeepBluSea» с певицей Элизой Легздиней. «12°C» вышла в 2025 году.",
+"lv": "\"Bel Tempo\" ir indie elektronikas duets – Andis Ansons, pazīstams no grupām \"Bandmaster\" un \"Autographic\", un Jūlijs Melngailis; kopš 2018. gada viņi strādā starp Rīgu un Londonu. Skanējums apvieno sulīgus bītus, analogo sintēzi un maigu vokālu, un to salīdzina ar Caribou, Sampha, Toro y Moi un Jamie xx. Duets bija pirmais izdevniecības \"Amity Recordings\" mākslinieks un uzstājies \"Eurosonic\"; EP \"Pessimismus\" iekļauta \"DeepBluSea\" ar dziedātāju Elīzu Legzdiņu. \"12°C\" iznāca 2025. gadā."
 },
 "wiki": {},
 "disc": [
 {
-"y": "2020",
-"t": "debut EP"
+"y": "",
+"t": "Pessimismus (EP)"
 },
 {
 "y": "2025",
@@ -2864,30 +3112,34 @@
 "gunars-rozenbergs": {
 "id": "gunars-rozenbergs",
 "bio": {
-"en": "Latvian estrada singer whose songs \"Sniega deja\" and \"Disko roze\" date from the disco era; they were collected on the album \"Laura\" (2003).",
-"ru": "Латвийский эстрадный певец эпохи диско; его песни «Sniega deja» и «Disko roze» собраны на альбоме «Laura» (2003).",
-"lv": "Latviešu estrādes dziedātājs disko laikmetā; dziesmas \"Sniega deja\" un \"Disko roze\" apkopotas albumā \"Laura\" (2003)."
+"en": "Gunārs Rozenbergs is a Latvian composer and bandleader of the estrada era; his instrumental ensemble recorded light dance music such as \"Laura\" and \"Disko roze\". He is among the musicians portrayed in musicologist Daiga Mazvērsīte's book \"Melnbaltās dziesmas 2\", about the time when big orchestras gave way to vocal-instrumental ensembles. \"Disko roze\" (Disco Rose), from around 1980, is a typical piece of Soviet Latvian disco and has been revived by the Dailes Bigbends; \"Sniega deja\" (Snow Dance) comes from the same compilation \"Laura\".",
+"ru": "Гунарс Розенбергс — латвийский композитор и руководитель ансамбля эпохи эстрады; его инструментальный ансамбль записывал лёгкую танцевальную музыку, например «Laura» и «Disko roze». Он среди героев книги музыковеда Дайги Мазверсите «Melnbaltās dziesmas 2» о времени, когда большие оркестры уступили место вокально-инструментальным ансамблям. «Disko roze» («Диско-роза», около 1980 года) — типичный образец советского латышского диско, её заново исполнял Dailes Bigbends; «Sniega deja» («Снежный танец») — с того же сборника «Laura».",
+"lv": "Gunārs Rozenbergs ir estrādes laika latviešu komponists un ansambļa vadītājs; viņa instrumentālais ansamblis ierakstīja vieglu deju mūziku, piemēram, \"Laura\" un \"Disko roze\". Viņš ir viens no muzikoloģes Daigas Mazvērsītes grāmatas \"Melnbaltās dziesmas 2\" varoņiem – par laiku, kad lielos orķestrus nomainīja vokāli instrumentālie ansambļi. \"Disko roze\" (ap 1980) ir tipisks padomju Latvijas disko paraugs, ko no jauna izpildījis \"Dailes Bigbends\"; \"Sniega deja\" ir no tās pašas izlases \"Laura\"."
 },
 "wiki": {},
 "disc": [
 {
 "y": "2003",
 "t": "Laura (compilation)"
+},
+{
+"y": "2003",
+"t": "Dubultā superizlase IV (compilation)"
 }
 ],
 "links": [],
 "name": "Gunārs Rozenbergs",
 "country": "LV",
-"years": "active late 1970s–1980s",
-"genre": "Estrada, disco",
+"years": "active from the 1970s",
+"genre": "Estrada, disco, instrumental",
 "sp": "7pFWoVvpmr8wqZOAyvnAG7"
 },
 "minus-2": {
 "id": "minus-2",
 "bio": {
-"en": "Latvian band known from the compilation \"Latviešu disko non stop\" (2007), where they perform a Latvian-language \"Feličita\", a cover of Al Bano & Romina Power's \"Felicità\". Little information about them is available.",
-"ru": "Латвийская группа, известная по сборнику «Latviešu disko non stop» (2007), где она исполняет латышскую «Feličita» — кавер на «Felicità» Аль Бано и Ромины Пауэр. Сведений о группе немного.",
-"lv": "Grupa, pazīstama no izlases \"Latviešu disko non stop\" (2007), kur izpilda \"Feličita\" – Al Bano un Rominas Pauerei \"Felicità\" latvisko versiju."
+"en": "Mīnus 2 is a Latvian group known from the compilation \"Latviešu disko non stop\" (2007). Their \"Feličita\" is a Latvian-language version of Al Bano and Romina Power's 1982 Italian hit \"Felicità\", typical of the cover versions that filled Latvian dance floors. Little else has been published about the group.",
+"ru": "Mīnus 2 — латвийская группа, известная по сборнику «Latviešu disko non stop» (2007). Их «Feličita» — латышская версия итальянского хита Аль Бано и Ромины Пауэр «Felicità» (1982), типичная для каверов, наполнявших латвийские танцплощадки. Других сведений о группе почти не опубликовано.",
+"lv": "\"Mīnus 2\" ir latviešu grupa, kas pazīstama no izlases \"Latviešu disko non stop\" (2007). Viņu \"Feličita\" ir Al Bano un Rominas Pauerei 1982. gada itāļu hita \"Felicità\" versija latviski, tipiska kaverversijām, kas piepildīja Latvijas deju grīdas. Citu ziņu par grupu publicēts maz."
 },
 "wiki": {},
 "disc": [
@@ -2906,30 +3158,38 @@
 "mara-krievkalne": {
 "id": "mara-krievkalne",
 "bio": {
-"en": "Latvian singer heard on the compilation \"Latviešu disko non stop\" (2007) with \"Kara mia\". Little information about her is available.",
-"ru": "Латвийская певица; «Kara mia» вошла в сборник «Latviešu disko non stop» (2007). Сведений о ней немного.",
-"lv": "Dziedātāja, dzirdama izlasē \"Latviešu disko non stop\" (2007) ar dziesmu \"Kara mia\"."
+"en": "Māra Krievkalne was a popular Latvian estrada singer of the 1970s and 1980s, known for the warmth of her voice. She sang in the ensemble Sono with Zdzislavs Romanovskis and Ēriks Kamarūts, and in the 1990s performed with Žoržs Siksna and Andris Daņiļenko. Her repertoire includes Latvian versions of international hits, such as \"Čikitita\" (1981, after ABBA) and \"Kara mia\" on the compilation \"Latviešu disko non stop\". She still performs occasionally, as in 2014's \"Māsa Gauja\" with the retro ensemble Vintāža; composer Kristaps Krievkalns is her nephew.",
+"ru": "Мара Криевкалне — популярная латвийская эстрадная певица 1970-х и 1980-х, известная теплом своего голоса. Она пела в ансамбле Sono со Здзиславом Романовским и Эриком Камарутсом, а в 1990-х выступала с Жоржем Сиксной и Андрисом Даниленко. В её репертуаре латышские версии международных хитов — «Čikitita» (1981, по ABBA) и «Kara mia» на сборнике «Latviešu disko non stop». Она и сейчас иногда выступает — например, «Māsa Gauja» (2014) с ретро-ансамблем Vintāža; композитор Кристапс Криевкалнс — её племянник.",
+"lv": "Māra Krievkalne bija populāra 70. un 80. gadu latviešu estrādes dziedātāja, pazīstama ar sava balss siltumu. Viņa dziedāja ansamblī \"Sono\" kopā ar Zdzislavu Romanovski un Ēriku Kamarūtu, bet 90. gados uzstājās ar Žoržu Siksnu un Andri Daņiļenko. Viņas repertuārā ir pasaules hitu latviskās versijas, piemēram, \"Čikitita\" (1981, pēc ABBA) un \"Kara mia\" izlasē \"Latviešu disko non stop\". Viņa joprojām laiku pa laikam uzstājas – piemēram, \"Māsa Gauja\" (2014) ar retro ansambli \"Vintāža\"; komponists Kristaps Krievkalns ir viņas brāļadēls."
 },
 "wiki": {},
 "disc": [
 {
+"y": "1981",
+"t": "Čikitita"
+},
+{
 "y": "2007",
 "t": "Latviešu disko non stop (compilation)"
+},
+{
+"y": "2014",
+"t": "Māsa Gauja (with Vintāža)"
 }
 ],
 "links": [],
 "name": "Mara Krievkalne",
 "country": "LV",
-"years": "—",
-"genre": "Disco, estrada",
+"years": "active from the 1970s",
+"genre": "Estrada",
 "sp": "7DuEmh4S7OeBRbxqChdUj9"
 },
 "shipsea": {
 "id": "shipsea",
 "bio": {
-"en": "Latvian indie-pop project; \"Siltā gaismā\" (In warm light) is from the 2022 album \"Apgaismo mani\".",
-"ru": "Латвийский инди-поп-проект; «Siltā gaismā» («В тёплом свете») — с альбома «Apgaismo mani» (2022).",
-"lv": "Latviešu indie popa projekts; \"Siltā gaismā\" ir no albuma \"Apgaismo mani\" (2022)."
+"en": "Shipsea is the solo project of Jānis Šipkēvics, singer, composer and co-founder of Instrumenti, which he started in 2015 for music outside the band's repertoire. He performs it with Miķelis Putniņš and Rūdolfs Macats; earlier songs include \"Taviem ceļiem\", \"Mežaparks\" and \"Citu vārdu\". The album \"Apgaismo mani\" (Illuminate me) came out in 2022, and he performed it live at the Dailes Theatre; \"Siltā gaismā\" (In warm light) also exists in a version with the chamber orchestra Sinfonietta Rīga.",
+"ru": "Shipsea — сольный проект Яниса Шипкевича, певца, композитора и сооснователя Instrumenti, начатый в 2015 году для музыки за пределами репертуара группы. Он выступает с Микелисом Путниньшем и Рудольфсом Мацатсом; среди ранних песен — «Taviem ceļiem», «Mežaparks» и «Citu vārdu». Альбом «Apgaismo mani» («Освети меня») вышел в 2022 году, его концертная программа прозвучала в театре Дайлес; «Siltā gaismā» («В тёплом свете») существует и в версии с камерным оркестром Sinfonietta Rīga.",
+"lv": "\"Shipsea\" ir Jāņa Šipkēvica – dziedātāja, komponista un \"Instrumentu\" līdzdibinātāja – solo projekts, ko viņš aizsāka 2015. gadā mūzikai ārpus grupas repertuāra. Viņš to izpilda kopā ar Miķeli Putniņu un Rūdolfu Macatu; agrākās dziesmas – \"Taviem ceļiem\", \"Mežaparks\", \"Citu vārdu\". Albums \"Apgaismo mani\" iznāca 2022. gadā, un tā koncertprogramma izskanēja Dailes teātrī; \"Siltā gaismā\" ir arī versijā ar kamerorķestri \"Sinfonietta Rīga\"."
 },
 "wiki": {},
 "disc": [
@@ -2941,16 +3201,16 @@
 "links": [],
 "name": "Shipsea",
 "country": "LV",
-"years": "2010s–",
-"genre": "Indie pop",
+"years": "2015–",
+"genre": "Indie pop, art pop",
 "sp": "2dP3vAHGlsogt104pVNylr"
 },
 "martins-brauns": {
 "id": "martins-brauns",
 "bio": {
-"en": "Latvian composer who led the 1980s rock band Sīpoli and wrote choral music, film and theatre scores. His choral song \"Saule, Pērkons, Daugava\" is among the best-known pieces of the Latvian Song Festival.",
-"ru": "Латвийский композитор, лидер рок-группы Sīpoli в 1980-х; пишет хоровую музыку, музыку к кино и театру. Его хоровая песня «Saule, Pērkons, Daugava» — одна из самых известных на Празднике песни Латвии.",
-"lv": "Latviešu komponists, 80. gadu roka grupas \"Sīpoli\" līderis, rakstījis kormūziku, kino un teātra mūziku. Kordziesma \"Saule, Pērkons, Daugava\" ir viena no pazīstamākajām Dziesmu svētku dziesmām."
+"en": "Mārtiņš Brauns (17 September 1951 – 24 November 2021) was a Latvian composer who grew up in Alūksne and studied at the Conservatory. From 1975 to 1986 he led Sīpoli, considered one of the best Latvian rock bands, and he later headed the music department of the National Theatre. He debuted in film in 1974 and scored all six feature films of director Arvīds Krievs, winning the Lielais Kristaps film award seven times. His most famous work, \"Saule, Pērkons, Daugava\", set to Rainis's poem \"Daugava\" for a Valmiera Theatre production in the late 1980s, became the unofficial anthem of the Latvian Song Festival; in 2014 its Catalan version was sung by about a million people at an independence rally in Barcelona.",
+"ru": "Мартиньш Браунс (17 сентября 1951 – 24 ноября 2021) — латвийский композитор, выросший в Алуксне и учившийся в консерватории. В 1975–1986 годах он руководил Sīpoli, одной из лучших латышских рок-групп, позже возглавлял музыкальную часть Национального театра. В кино дебютировал в 1974 году, написал музыку ко всем шести игровым фильмам режиссёра Арвида Криевса и семь раз получал кинопремию «Большой Кристап». Самое известное его сочинение — «Saule, Pērkons, Daugava» на стихи поэмы Райниса «Даугава», написанное в конце 1980-х для спектакля Валмиерского театра, — стало неофициальным гимном Праздника песни, а в 2014 году его каталанскую версию спели около миллиона человек на митинге за независимость в Барселоне.",
+"lv": "Mārtiņš Brauns (1951. gada 17. septembris – 2021. gada 24. novembris) bija latviešu komponists, kas uzauga Alūksnē un studēja konservatorijā. No 1975. līdz 1986. gadam viņš vadīja \"Sīpolus\", vienu no labākajām latviešu rokgrupām, vēlāk vadīja Nacionālā teātra mūzikas daļu. Kino viņš debitēja 1974. gadā, rakstīja mūziku visām sešām Arvīda Krieva spēlfilmām un septiņas reizes saņēma \"Lielo Kristapu\". Viņa slavenākais darbs \"Saule, Pērkons, Daugava\" ar Raiņa poēmas \"Daugava\" vārdiem, sacerēts 80. gadu beigās Valmieras teātra izrādei, kļuva par Dziesmu svētku neoficiālo himnu, bet 2014. gadā tā katalāņu versiju Barselonā neatkarības demonstrācijā dziedāja ap miljons cilvēku."
 },
 "wiki": {
 "lv": "Mārtiņš_Brauns",
@@ -2958,48 +3218,56 @@
 },
 "disc": [
 {
+"y": "1980s",
+"t": "Sīpoli (LP)"
+},
+{
 "y": "",
-"t": "1980s Sīpoli (band)"
+"t": "Mauglis (theatre music, LP)"
 },
 {
 "y": "2018",
-"t": "Daugava (Latvian Radio Choir, Sigvards Kļava)"
+"t": "Brauns: Daugava (Latvian Radio Choir, Sigvards Kļava)"
 }
 ],
 "links": [],
 "name": "Mārtiņš Brauns",
 "country": "LV",
-"years": "b. 1951",
-"genre": "Rock, choral, contemporary",
+"years": "1951–2021",
+"genre": "Rock, choral, film and theatre music",
 "sp": "6SG7Y4adi9jdXGmtmUmCHn"
 },
 "sipoli": {
 "id": "sipoli",
 "bio": {
-"en": "Latvian rock band of the 1980s led by composer Mārtiņš Brauns; the name means \"Onions\". \"Kranča Dēmona ārija\" comes from their 1987 album.",
-"ru": "Латвийская рок-группа 1980-х под руководством композитора Мартиньша Браунса; название значит «Луковицы». «Kranča Dēmona ārija» — с альбома 1987 года.",
-"lv": "80. gadu latviešu roka grupa, ko vadīja komponists Mārtiņš Brauns. \"Kranča Dēmona ārija\" ir no 1987. gada albuma."
+"en": "Sīpoli (\"Onions\") was the rock band of composer Mārtiņš Brauns from 1975 to 1986 and is remembered as one of the best Latvian rock groups of its time. True to a hippie-era attitude that valued concerts over recordings, the band left very few studio recordings: only two vinyl records were released, one with an onion on the cover and one with Brauns's music for the play \"Mauglis\" (Mowgli). Among its members was singer Niks Matvejevs. \"Kranča Dēmona ārija\" (Aria of the Demon Kranch) is from the LP \"Sīpoli\".",
+"ru": "Sīpoli («Луковицы») — рок-группа композитора Мартиньша Браунса, существовавшая в 1975–1986 годах; её вспоминают как одну из лучших латышских рок-групп своего времени. Верная хиппистскому отношению, ставившему концерты выше записей, группа оставила очень мало студийных записей: вышли лишь две пластинки — одна с луковицей на обложке и одна с музыкой Браунса к спектаклю «Маугли». Среди участников был певец Никс Матвеевс. «Kranča Dēmona ārija» («Ария демона Кранча») — с пластинки «Sīpoli».",
+"lv": "\"Sīpoli\" bija komponista Mārtiņa Brauna rokgrupa no 1975. līdz 1986. gadam, un to atceras kā vienu no sava laika labākajām latviešu rokgrupām. Hipiju laika domāšanā koncerts bija svarīgāks par ierakstu, tāpēc studijas ierakstu palicis ļoti maz: iznāca tikai divas plates – viena ar sīpolu uz vāka un otra ar Brauna mūziku izrādei \"Mauglis\". Grupā dziedāja arī Niks Matvejevs. \"Kranča Dēmona ārija\" ir no plates \"Sīpoli\"."
 },
 "wiki": {},
 "disc": [
 {
-"y": "1987",
-"t": "Sīpoli"
+"y": "1980s",
+"t": "Sīpoli (LP)"
+},
+{
+"y": "",
+"t": "Mauglis (theatre music, LP)"
 }
 ],
 "links": [],
 "name": "Sīpoli",
 "country": "LV",
-"years": "1980s",
+"years": "1975–1986",
 "genre": "Rock, art rock",
 "sp": "3Pq54GFpQCFhnIu1L1HrP2"
 },
 "elpo": {
 "id": "elpo",
 "bio": {
-"en": "Latvian project; \"Klusumā\" (In silence) is from the 2026 album \"Brīvību meklējot\" (Searching for freedom).",
-"ru": "Латвийский проект; «Klusumā» («В тишине») — с альбома «Brīvību meklējot» («В поисках свободы», 2026).",
-"lv": "Latviešu projekts; \"Klusumā\" ir no albuma \"Brīvību meklējot\" (2026)."
+"en": "ELPO is a young Latvian act releasing songs in Latvian, among them \"Pipari uz mēles\", \"Blakus\" and \"Labākais laiks\". \"Klusumā\" (In Silence) comes from the album \"Brīvību meklējot\" (Searching for Freedom, 2026). Little biographical information has been published so far.",
+"ru": "ELPO — молодой латвийский исполнитель с песнями на латышском, среди них «Pipari uz mēles», «Blakus» и «Labākais laiks». «Klusumā» («В тишине») — с альбома «Brīvību meklējot» («В поисках свободы», 2026). Биографических сведений пока опубликовано мало.",
+"lv": "ELPO ir jauns latviešu izpildītājs ar dziesmām latviešu valodā, to vidū \"Pipari uz mēles\", \"Blakus\" un \"Labākais laiks\". \"Klusumā\" ir no albuma \"Brīvību meklējot\" (2026). Biogrāfisku ziņu pagaidām publicēts maz."
 },
 "wiki": {},
 "disc": [
@@ -3012,44 +3280,68 @@
 "name": "ELPO",
 "country": "LV",
 "years": "2020s",
-"genre": "Indie, alternative",
+"genre": "Pop, indie",
 "sp": "7BwnJhBJ3JC2TgThlcX7cw"
 },
 "tumsa": {
 "id": "tumsa",
 "bio": {
-"en": "Latvian rock band (the name means \"Darkness\"); \"Tā tas mās'\" appeared on the 2002 compilation \"100% svaigs, Vol. 1\".",
-"ru": "Латвийская рок-группа (название значит «Тьма»); «Tā tas mās'» вошла в сборник «100% svaigs, Vol. 1» (2002).",
-"lv": "Latviešu roka grupa; \"Tā tas mās'\" iekļauta izlasē \"100% svaigs, Vol. 1\" (2002)."
+"en": "Tumsa (\"Darkness\") was formed in Liepāja in 1991, first as Katapults, with singer Fēlikss Ķiģelis. In 1995 the 18-year-old Mārtiņš Freimanis joined and soon became the band's leader, writing almost all the lyrics and much of the music – for years the band was billed as \"Mārtiņš Freimanis un grupa Tumsa\". The harder rock of the debut \"Putni\" (1997) gave way to a poppier sound on \"Katram savu Atlantīdu\" (2000) and \"Spēlējot debesis\" (2003); Freimanis also sang for Latvia at Eurovision 2003 with the group F.L.Y. \"Un pirms mēs aizmigām\" brought the band its first Latvian Music Recording Award as radio hit of 2006. Freimanis died in 2011, but Tumsa continued and released \"Nemiera kaijas\" in 2024. \"Tā tas mās'\" appeared on the 2002 compilation \"100% svaigs\".",
+"ru": "Tumsa («Тьма») появилась в Лиепае в 1991 году, сначала под названием Katapults, с певцом Феликсом Кигелисом. В 1995 году в группу пришёл 18-летний Мартиньш Фрейманис, вскоре ставший её лидером: он писал почти все тексты и многое из музыки, и группа годами выступала как «Mārtiņš Freimanis un grupa Tumsa». Более тяжёлый рок дебюта «Putni» (1997) сменился более попсовым звучанием на «Katram savu Atlantīdu» (2000) и «Spēlējot debesis» (2003); Фрейманис также представлял Латвию на «Евровидении-2003» в составе группы F.L.Y. «Un pirms mēs aizmigām» принесла группе первую Латвийскую премию за музыкальные записи как радиохит 2006 года. Фрейманис умер в 2011 году, но Tumsa продолжила работу и в 2024-м выпустила «Nemiera kaijas». «Tā tas mās'» вошла в сборник «100% svaigs» (2002).",
+"lv": "\"Tumsa\" izveidojās Liepājā 1991. gadā, sākumā ar nosaukumu \"Katapults\", ar dziedātāju Fēliksu Ķiģeli. 1995. gadā grupai pievienojās 18 gadus vecais Mārtiņš Freimanis, kurš drīz kļuva par tās līderi, rakstot gandrīz visus tekstus un lielu daļu mūzikas, – gadiem grupa saucās \"Mārtiņš Freimanis un grupa Tumsa\". Debijas albuma \"Putni\" (1997) smagāko roku nomainīja popīgāks skanējums albumos \"Katram savu Atlantīdu\" (2000) un \"Spēlējot debesis\" (2003); Freimanis 2003. gadā pārstāvēja Latviju Eirovīzijā grupā F.L.Y. \"Un pirms mēs aizmigām\" grupai atnesa pirmo Latvijas mūzikas ierakstu gada balvu kā 2006. gada radio hits. Freimanis mira 2011. gadā, taču \"Tumsa\" turpina darbu un 2024. gadā izdeva albumu \"Nemiera kaijas\". \"Tā tas mās'\" iekļauta izlasē \"100% svaigs\" (2002)."
 },
 "wiki": {},
 "disc": [
 {
-"y": "2002",
-"t": "100% svaigs, Vol. 1 (compilation)"
+"y": "1997",
+"t": "Putni"
+},
+{
+"y": "",
+"t": "Nesaprasto cilvēku zemē"
+},
+{
+"y": "2000",
+"t": "Katram savu Atlantīdu"
+},
+{
+"y": "2001",
+"t": "1..2..3.."
+},
+{
+"y": "2003",
+"t": "Spēlējot debesis"
+},
+{
+"y": "2024",
+"t": "Nemiera kaijas"
 }
 ],
 "links": [],
 "name": "Tumsa",
 "country": "LV",
-"years": "1990s–",
-"genre": "Rock",
+"years": "1991–",
+"genre": "Rock, pop rock",
 "sp": "44iSy0YiyGuDq4u5lozllO"
 },
 "margarita-vilcane": {
 "id": "margarita-vilcane",
 "bio": {
-"en": "Latvian estrada singer, a star of the 1960s–70s and a frequent performer of songs by Raimonds Pauls, such as \"Zilie lini\" (Blue flax).",
-"ru": "Латвийская эстрадная певица, звезда 1960–70-х, частая исполнительница песен Раймонда Паулса — например, «Zilie lini» («Голубой лён»).",
-"lv": "Latviešu estrādes dziedātāja, 60.–70. gadu zvaigzne, bieži izpildījusi Raimonda Paula dziesmas, piemēram, \"Zilie lini\"."
+"en": "Margarita Vilcāne began her career as an estrada singer in 1962 – a shy factory worker who sang in an amateur ensemble in her free time and grew into a singer who staged her songs like small theatre performances. She became known as the \"queen of Latvian estrada\" and had a long collaboration with Raimonds Pauls, singing \"Baltā saule\" and, with Ojārs Grīnbergs, \"Zilie lini\" (Blue Flax, 1970). For years she refused to let a book be written about her, until musicologist Daiga Mazvērsīte published \"Mirgo mana Margarita\".",
+"ru": "Маргарита Вилцане начала карьеру эстрадной певицы в 1962 году — застенчивая работница фабрики, певшая в свободное время в самодеятельном ансамбле, выросла в певицу, превращавшую свои песни в маленькие театральные спектакли. Её называют «королевой латышской эстрады»; долгие годы она сотрудничала с Раймондом Паулсом и пела «Baltā saule», а с Оярсом Гринбергсом — «Zilie lini» («Голубой лён», 1970). Она долго не соглашалась на книгу о себе, пока музыковед Дайга Мазверсите не издала «Mirgo mana Margarita».",
+"lv": "Margarita Vilcāne estrādes dziedātājas karjeru sāka 1962. gadā – kautrīga rūpnīcas strādniece, kas brīvajā laikā dziedāja amatieru ansamblī, izauga par dziedātāju, kura savas dziesmas veido kā teatrālas izrādes. Viņu dēvē par Latvijas estrādes karalieni; ilgus gadus viņa sadarbojās ar Raimondu Paulu un dziedāja \"Baltā saule\", bet ar Ojāru Grīnbergu – \"Zilie lini\" (1970). Ilgi viņa atteicās no grāmatas par sevi, līdz muzikoloģe Daiga Mazvērsīte izdeva \"Mirgo mana Margarita\"."
 },
 "wiki": {
 "lv": "Margarita_Vilcāne"
 },
 "disc": [
 {
-"y": "1977",
-"t": "Rudens"
+"y": "1970",
+"t": "Zilie lini (with Ojārs Grīnbergs)"
+},
+{
+"y": "",
+"t": "Cher Ami"
 },
 {
 "y": "",
@@ -3059,16 +3351,16 @@
 "links": [],
 "name": "Margarita Vilcāne",
 "country": "LV",
-"years": "b. 1940",
+"years": "active since 1962",
 "genre": "Estrada",
 "sp": "5M8vBASGnGq8Ucr1jUKpuw"
 },
 "nora-bumbiere": {
 "id": "nora-bumbiere",
 "bio": {
-"en": "Latvian estrada singer, one of the most popular voices of the 1960s–70s, known for her duets with Viktors Lapčenoks and songs by Raimonds Pauls.",
-"ru": "Латвийская эстрадная певица, один из самых популярных голосов 1960–70-х; известна дуэтами с Виктором Лапченоком и песнями Раймонда Паулса.",
-"lv": "Latviešu estrādes dziedātāja, viena no populārākajām 60.–70. gadu balsīm; pazīstama ar duetiem ar Viktoru Lapčenoku un Raimonda Paula dziesmām."
+"en": "Nora Bumbiere (13 March 1947, Jelgava – 12 January 1994) is remembered as one of the most popular Latvian singers of all time. At 18 she joined Raimonds Pauls's Riga Estrada Orchestra, and her first hit, \"Papu, saki mammai pats!\" (1970), was a duet with Ojārs Grīnbergs. In 1972 Pauls paired her with Viktors Lapčenoks; they married the following year and in 1973 became the lead singers of Pauls's new ensemble Modo, which she left in 1977. In the 1970s she was the most popular singer in Latvia and won the Mikrofons song poll three times, including with \"Par pēdējo lapu\" (1977). Her later years were troubled; a documentary, \"Nora\", was released in 2020, and a monument stands in Jelgava.",
+"ru": "Нора Бумбиере (13 марта 1947, Елгава – 12 января 1994) считается одной из самых популярных латышских певиц всех времён. В 18 лет она пришла в Рижский эстрадный оркестр Раймонда Паулса, а её первым хитом стала «Papu, saki mammai pats!» (1970) — дуэт с Оярсом Гринбергсом. В 1972 году Паулс поставил её в пару с Виктором Лапченоком; через год они поженились и в 1973-м стали солистами нового ансамбля Паулса Modo, который она покинула в 1977 году. В 1970-е она была самой популярной певицей Латвии и трижды побеждала в опросе «Микрофон», в том числе с «Par pēdējo lapu» (1977). Последние годы были тяжёлыми; в 2020 году вышел документальный фильм «Nora», а в Елгаве ей установлен памятник.",
+"lv": "Nora Bumbiere (1947. gada 13. marts, Jelgava – 1994. gada 12. janvāris) tiek uzskatīta par vienu no visu laiku populārākajām latviešu dziedātājām. 18 gadu vecumā viņa sāka dziedāt Raimonda Paula Rīgas estrādes orķestrī, un pirmais hits \"Papu, saki mammai pats!\" (1970) bija duets ar Ojāru Grīnbergu. 1972. gadā Pauls viņai par partneri izraudzījās Viktoru Lapčenoku; nākamajā gadā viņi apprecējās un 1973. gadā kļuva par Paula jaunā ansambļa \"Modo\" solistiem, ko viņa pameta 1977. gadā. 70. gados viņa bija populārākā dziedātāja Latvijā un trīs reizes uzvarēja \"Mikrofona\" aptaujā, arī ar \"Par pēdējo lapu\" (1977). Pēdējie gadi bija smagi; 2020. gadā iznāca dokumentālā filma \"Nora\", Jelgavā viņai uzcelts piemineklis."
 },
 "wiki": {
 "lv": "Nora_Bumbiere",
@@ -3076,39 +3368,59 @@
 },
 "disc": [
 {
-"y": "1977",
-"t": "Priekšnojauta"
+"y": "1972",
+"t": "Kurzeme (with Viktors Lapčenoks)"
 },
 {
-"y": "",
-"t": "Populārākās latviešu kino dziesmas (compilation)"
+"y": "1974",
+"t": "Nekal mani gredzenā"
+},
+{
+"y": "1975",
+"t": "Dzied Nora Bumbiere un Viktors Lapčenoks"
+},
+{
+"y": "1976",
+"t": "Laternu stundā"
+},
+{
+"y": "1977",
+"t": "Priekšnojauta"
 }
 ],
 "links": [],
 "name": "Nora Bumbiere",
 "country": "LV",
-"years": "1947–2009",
+"years": "1947–1994",
 "genre": "Estrada",
 "sp": "4CYZRz0HWS20cTgIhD8Vy0"
 },
 "kaspars-dimiters": {
 "id": "kaspars-dimiters",
 "bio": {
-"en": "Latvian singer-songwriter and author known for ironic, theatrical songs; \"Tu mana Āfrika, mana Antarktīda\" was a hit of the 1985 Mikrofons song poll and later appeared on the album \"Princesīte\" (2004).",
-"ru": "Латвийский бард и литератор, известный ироничными театральными песнями; «Tu mana Āfrika, mana Antarktīda» — хит радиоопроса «Микрофон» 1985 года, позже вошла в альбом «Princesīte» (2004).",
-"lv": "Latviešu dziesminieks, pazīstams ar ironiskām, teatrālām dziesmām; \"Tu mana Āfrika, mana Antarktīda\" bija 1985. gada \"Mikrofona\" aptaujas hits, vēlāk iekļauta albumā \"Princesīte\" (2004)."
+"en": "Kaspars Dimiters, born in Riga on 1 May 1957, is a singer-songwriter, composer and poet who has been a major voice in Latvian music for decades. His \"Tu mana Āfrika, mana Antarktīda\" was a hit of the 1985 Mikrofons poll, and in the 1990s he caused the biggest stir of the new wave of \"dziesminieki\" (singer-songwriters); the album \"Krusta skola\" (1994), born out of his time at the Krusta skola community in Krimulda, is among his best known. His songs range from tender love songs to blunt criticism of Latvian politics and society, and many draw on his Orthodox faith. The 100-song collection \"Ielūgums uz dzīvi\" sums up his work.",
+"ru": "Каспарс Димитерс (род. 1 мая 1957 года в Риге) — бард, композитор и поэт, на протяжении десятилетий один из заметных голосов латышской музыки. Его «Tu mana Āfrika, mana Antarktīda» стала хитом радиоопроса «Микрофон» 1985 года, а в 1990-е именно он вызвал наибольший резонанс среди новой волны «дзиесминиеков» (авторов-исполнителей); альбом «Krusta skola» (1994), рождённый в общине «Krusta skola» в Кримулде, — один из самых известных. Его песни — от нежных о любви до резкой критики латвийской политики и общества, многие питаются его православной верой. Сборник из 100 песен «Ielūgums uz dzīvi» подводит итог его творчеству.",
+"lv": "Kaspars Dimiters (dz. 1957. gada 1. maijā Rīgā) ir dziesminieks, komponists un dzejnieks, gadu desmitiem viena no spilgtākajām balsīm latviešu mūzikā. Viņa \"Tu mana Āfrika, mana Antarktīda\" bija 1985. gada \"Mikrofona\" aptaujas hits, bet 90. gados tieši viņš izraisīja lielāko rezonansi jaunajā dziesminieku kustībā; albums \"Krusta skola\" (1994), kas dzimis Krimuldas Krusta skolā, ir viens no pazīstamākajiem. Viņa dziesmas ir gan maigas mīlestības dziesmas, gan asa Latvijas politikas un sabiedrības kritika, daudzās jūtama pareizticīgā ticība. Simts dziesmu izlase \"Ielūgums uz dzīvi\" apkopo viņa daiļradi."
 },
 "wiki": {
 "lv": "Kaspars_Dimiters"
 },
 "disc": [
 {
-"y": "1985",
-"t": "Tu mana Āfrika, mana Antarktīda (Mikrofons)"
+"y": "1994",
+"t": "Krusta skola"
 },
 {
 "y": "2004",
 "t": "Princesīte"
+},
+{
+"y": "",
+"t": "Ievainotie"
+},
+{
+"y": "",
+"t": "Ielūgums uz dzīvi (100-song collection)"
 }
 ],
 "links": [],
@@ -3121,30 +3433,38 @@
 "autobuss-debesis": {
 "id": "autobuss-debesis",
 "bio": {
-"en": "Latvian rock band (the name means \"Bus in the sky\"); on the 2006 album \"Imanta Kalniņa dziesmu spēles\" they recorded songs by Imants Kalniņš, including \"Lilioma dziesma\".",
-"ru": "Латвийская рок-группа (название значит «Автобус в небе»); на альбоме «Imanta Kalniņa dziesmu spēles» (2006) записала песни Иманта Калныньша, в том числе «Lilioma dziesma».",
-"lv": "Latviešu roka grupa; albumā \"Imanta Kalniņa dziesmu spēles\" (2006) ierakstīja Imanta Kalniņa dziesmas, arī \"Lilioma dziesma\"."
+"en": "Autobuss Debesīs (\"Bus in the Sky\") gave its first concert in 1998 in Liepāja, in the summer garden of Mārtiņš Vilsons's independent theatre Mūris, playing songs by Imants Kalniņš – one of which, \"Autobuss debesīs\", gave the band its name. Its singer is the composer's son, Marts Kristiāns Kalniņš, and the music was composed by Imants Kalniņš himself. The first full album \"Logs puspavērts\" (2001) went platinum in Latvia with more than 16,000 copies sold, and \"Ir tikai tveice\" (lyrics by poet and politician Aigars Jirgens) and \"Autobuss debesīs\" became radio hits. The band has played across Latvia as well as in Finland, Germany and the USA; \"Lilioma dziesma\" comes from \"Imanta Kalniņa dziesmu spēles\" (2006).",
+"ru": "Autobuss Debesīs («Автобус в небе») дал первый концерт в 1998 году в Лиепае, в летнем саду независимого театра Мартиньша Вилсонса «Mūris», исполняя песни Иманта Калныньша; одна из них, «Autobuss debesīs», и дала группе имя. Поёт сын композитора Мартс Кристиан Калныньш, а музыку писал сам Имант Калныньш. Первый полноформатный альбом «Logs puspavērts» (2001) стал в Латвии платиновым — продано более 16 000 экземпляров, а «Ir tikai tveice» (слова поэта и политика Айгара Йиргенса) и «Autobuss debesīs» стали радиохитами. Группа выступала по всей Латвии, а также в Финляндии, Германии и США; «Lilioma dziesma» — с альбома «Imanta Kalniņa dziesmu spēles» (2006).",
+"lv": "\"Autobuss Debesīs\" pirmo koncertu sniedza 1998. gadā Liepājā, Mārtiņa Vilsona neatkarīgā teātra \"Mūris\" vasaras dārzā, izpildot Imanta Kalniņa dziesmas; viena no tām, \"Autobuss debesīs\", deva grupai vārdu. Dzied komponista dēls Marts Kristiāns Kalniņš, bet mūziku sacerējis pats Imants Kalniņš. Pirmais pilnais albums \"Logs puspavērts\" (2001) Latvijā ieguva platīna statusu ar vairāk nekā 16 000 pārdotu eksemplāru, bet \"Ir tikai tveice\" (dzejnieka un politiķa Aigara Jirgena vārdi) un \"Autobuss debesīs\" kļuva par radio hitiem. Grupa koncertējusi visā Latvijā, kā arī Somijā, Vācijā un ASV; \"Lilioma dziesma\" ir no albuma \"Imanta Kalniņa dziesmu spēles\" (2006)."
 },
 "wiki": {},
 "disc": [
 {
+"y": "2001",
+"t": "Logs puspavērts"
+},
+{
 "y": "2006",
 "t": "Imanta Kalniņa dziesmu spēles"
+},
+{
+"y": "",
+"t": "Dziesmu izlase (compilation)"
 }
 ],
 "links": [],
 "name": "Autobuss Debesīs",
 "country": "LV",
-"years": "1990s–",
-"genre": "Rock",
+"years": "1998–",
+"genre": "Rock, pop rock",
 "sp": "3O6llRbFlmcZgHJ9kEIVri"
 },
 "moon-over-mara": {
 "id": "moon-over-mara",
 "bio": {
-"en": "Newer project whose single \"Overconnected\" appeared on the 2026 release \"Nascence\". Little public information is available yet.",
-"ru": "Новый проект; «Overconnected» вошла в релиз «Nascence» (2026). Открытых сведений пока мало.",
-"lv": "Jauns projekts; \"Overconnected\" iekļauta izdevumā \"Nascence\" (2026)."
+"en": "Moon Over Māra is a young Riga band singing in English. \"Overconnected\", released with an official music video, comes from their album \"Nascence\" (2026), and the band presented its material in concerts in Riga, including at the Vagonu Hall in 2026. Little biographical information has been published so far.",
+"ru": "Moon Over Māra — молодая рижская группа, поющая по-английски. «Overconnected», вышедшая с официальным клипом, — с альбома «Nascence» (2026); группа представляла материал на концертах в Риге, в том числе в Vagonu Hall в 2026 году. Биографических сведений пока опубликовано мало.",
+"lv": "\"Moon Over Māra\" ir jauna Rīgas grupa, kas dzied angliski. \"Overconnected\", kam izdots oficiāls videoklips, ir no albuma \"Nascence\" (2026), un grupa savu mūziku prezentējusi koncertos Rīgā, arī \"Vagonu hallē\" 2026. gadā. Biogrāfisku ziņu pagaidām publicēts maz."
 },
 "wiki": {},
 "disc": [
@@ -3157,15 +3477,15 @@
 "name": "Moon Over Māra",
 "country": "LV",
 "years": "2020s",
-"genre": "Indie, alternative",
+"genre": "Indie rock, alternative",
 "sp": "0q4gZqNJtgYsYrVRaNdWz4"
 },
 "the-hobos": {
 "id": "the-hobos",
 "bio": {
-"en": "Rock band from Liepāja led by singer Rolands Ūdris, active since 1999. With English-language songs influenced by American rock and folk, they became one of the leading Latvian rock bands and toured Northern Europe.",
-"ru": "Рок-группа из Лиепаи во главе с певцом Роландсом Удрисом, с 1999 года. Англоязычные песни под влиянием американского рока и фолка сделали её одной из ведущих латвийских рок-групп; гастролировала по Северной Европе.",
-"lv": "Liepājas roka grupa, ko vada Rolands Ūdris; darbojas kopš 1999. gada. Dziesmas angļu valodā ar amerikāņu roka un folka ietekmēm padarīja to par vienu no vadošajām Latvijas roka grupām."
+"en": "The Hobos were formed in 1999 by singer and songwriter Rolands Ūdris, who had returned to Latvia after years of travelling the world, with guitarist Egons Kronbergs, bassist Mārtiņš Burkēvics and drummer Vilnis Krieviņš. Their debut \"Numbvision\" (1999), with the radio hit \"Christian (I'm Gonna Be)\", went gold in Latvia and Lithuania and was named best pop/rock album of the year; one critic called it the best thing to come out of the Latvian music scene in a decade. \"Perfect Solution\" (2001) and \"Flashback Mornings\" (2002) both won best rock album, and \"Radio Jah Jah\" (2004) was the first Latvian double album in years, its second disc covering the band's favourite songs. In January 2016 Ūdris was hit by a car in Riga and never fully recovered.",
+"ru": "The Hobos основал в 1999 году певец и автор песен Роландс Удрис, вернувшийся в Латвию после многолетних путешествий по миру, вместе с гитаристом Эгонсом Кронбергсом, басистом Мартиньшем Буркевичсом и барабанщиком Вилнисом Криевиньшем. Дебют «Numbvision» (1999) с радиохитом «Christian (I'm Gonna Be)» стал золотым в Латвии и Литве и был признан лучшим поп-рок-альбомом года; один критик назвал его лучшим, что случилось на латвийской сцене за десятилетие. «Perfect Solution» (2001) и «Flashback Mornings» (2002) получили награды как лучшие рок-альбомы, а «Radio Jah Jah» (2004) стал первым за много лет латвийским двойным альбомом — на втором диске любимые песни группы в её исполнении. В январе 2016 года Удриса сбила машина в Риге, и он так и не оправился полностью.",
+"lv": "\"The Hobos\" 1999. gadā dibināja dziedātājs un dziesmu autors Rolands Ūdris, kurš atgriezās Latvijā pēc ilgiem ceļojumiem pa pasauli, kopā ar ģitāristu Egonu Kronbergu, basģitāristu Mārtiņu Burkēvicu un bundzinieku Vilni Krieviņu. Debijas albums \"Numbvision\" (1999) ar radio hitu \"Christian (I'm Gonna Be)\" ieguva zelta statusu Latvijā un Lietuvā un tika atzīts par gada labāko popa/roka albumu; kāds kritiķis to nosauca par labāko, kas desmitgadē noticis Latvijas mūzikā. \"Perfect Solution\" (2001) un \"Flashback Mornings\" (2002) saņēma balvas kā labākie roka albumi, bet \"Radio Jah Jah\" (2004) bija pirmais Latvijas dubultalbums pēc ilga laika, kura otrajā diskā – grupas mīļākās dziesmas. 2016. gada janvārī Ūdri Rīgā notrieca automašīna, un viņš tā arī pilnībā neatlaba."
 },
 "wiki": {
 "en": "The_Hobos",
@@ -3193,15 +3513,15 @@
 "name": "The Hobos",
 "country": "LV",
 "years": "1999–",
-"genre": "Rock, folk-rock",
+"genre": "Rock",
 "sp": "5KCUyVUeZqg8ivBtNChnyG"
 },
 "uk": {
 "id": "uk",
 "bio": {
-"en": "Latvian folk-rock band (not to be confused with the British prog group U.K.). \"Marihuana\" comes from the album \"K.U.\" (2006).",
-"ru": "Латвийская фолк-рок-группа (не путать с британской прог-группой U.K.). «Marihuana» — с альбома «K.U.» (2006).",
-"lv": "Latviešu folkroka grupa (nejaukt ar britu progroka grupu U.K.). \"Marihuana\" ir no albuma \"K.U.\" (2006)."
+"en": "U.K. is a side project of two members of The Hobos, singer Rolands Ūdris and guitarist Egons Kronbergs – the name is simply their initials. They recorded the album \"K.U.\" (2006) during a break in The Hobos' activity. It is not to be confused with the British progressive rock group U.K.",
+"ru": "U.K. — сайд-проект двух участников The Hobos, певца Роландса Удриса и гитариста Эгонса Кронбергса; название — просто их инициалы. Альбом «K.U.» (2006) они записали во время паузы в работе The Hobos. Не путать с британской прог-рок-группой U.K.",
+"lv": "U.K. ir divu \"The Hobos\" dalībnieku – dziedātāja Rolanda Ūdra un ģitārista Egona Kronberga – blakusprojekts; nosaukums ir viņu iniciāļi. Albumu \"K.U.\" (2006) viņi ierakstīja \"The Hobos\" darbības pārtraukumā. Nejaukt ar britu progresīvā roka grupu U.K."
 },
 "wiki": {},
 "disc": [
@@ -3214,57 +3534,69 @@
 "name": "U.K. (Latvian band)",
 "country": "LV",
 "years": "2000s",
-"genre": "Folk rock",
+"genre": "Rock, folk rock",
 "sp": "1YUvmoSw8rZodEvhCfvmTx"
 },
 "vadims-dmitrijevs": {
 "id": "vadims-dmitrijevs",
 "bio": {
-"en": "Jazz quintet of Latvian musician Vadims Dmitrijevs; \"How Little I Knew\" is a live recording from the 2024 album \"Integration!\".",
-"ru": "Джазовый квинтет латвийского музыканта Вадима Дмитриева; «How Little I Knew» — концертная запись с альбома «Integration!» (2024).",
-"lv": "Mūziķa Vadima Dmitrijeva džeza kvintets; \"How Little I Knew\" ir koncertieraksts no albuma \"Integration!\" (2024)."
+"en": "Vadims Dmitrijevs is an up-and-coming Latvian jazz trombonist who leads his own quintet. Its album \"Integration!\" (2024) was released by Jersika Records, the Riga label founded in 2017 by Mareks Ameriks, and was recorded live to analogue reel-to-reel tape on a Studer B67 machine. Reviewers described it as swinging hard bop; the quintet also appears on the label's compilation \"Live at the M/Darbnīca Vol. 1: Jazz in Riga\" (2023). \"How Little I Knew\" is one of the album's live tracks.",
+"ru": "Вадим Дмитриев — молодой латвийский джазовый тромбонист, руководитель собственного квинтета. Альбом «Integration!» (2024) вышел на рижском лейбле Jersika Records, основанном в 2017 году Мареком Америксом, и был записан вживую на аналоговую ленту на магнитофоне Studer B67. Рецензенты описывали его как свингующий хард-боп; квинтет есть и на сборнике лейбла «Live at the M/Darbnīca Vol. 1: Jazz in Riga» (2023). «How Little I Knew» — одна из концертных записей альбома.",
+"lv": "Vadims Dmitrijevs ir jauns latviešu džeza trombonists, kas vada savu kvintetu. Albums \"Integration!\" (2024) iznāca Rīgas izdevniecībā \"Jersika Records\", ko 2017. gadā dibināja Mareks Ameriks, un tika ierakstīts dzīvajā uz analogās lentes ar Studer B67 magnetofonu. Recenzenti to raksturoja kā svingojošu hardbopu; kvintets dzirdams arī izdevniecības izlasē \"Live at the M/Darbnīca Vol. 1: Jazz in Riga\" (2023). \"How Little I Knew\" ir viens no albuma koncertierakstiem."
 },
 "wiki": {},
 "disc": [
 {
 "y": "2024",
-"t": "Integration! (live versions)"
+"t": "Integration!"
+},
+{
+"y": "2023",
+"t": "Live at the M/Darbnīca Vol. 1 (various artists)"
 }
 ],
 "links": [],
 "name": "Vadims Dmitrijevs Quintet",
 "country": "LV",
 "years": "2020s",
-"genre": "Jazz",
+"genre": "Jazz, hard bop",
 "sp": "3pnF0H0kWeAQBxi9oqGxSx"
 },
 "baiba": {
 "id": "baiba",
 "bio": {
-"en": "Latvian singer; \"Too Cool\" was released as a single in 2023.",
-"ru": "Латвийская певица; «Too Cool» вышла синглом в 2023 году.",
-"lv": "Latviešu dziedātāja; \"Too Cool\" izdota kā singls 2023. gadā."
+"en": "BAIBA is the stage name of Baiba Dēķena, who grew up in the Latvian countryside, studied piano at the Kandava music school and culture management in Liepāja, and now lives in Innsbruck, Austria. Her debut album \"These Storms\" (2017), made with Tyrolean producer Christoph Holzknecht (CHRS), was folk-tinged; on the second album \"Lighter\" she moved to playful, self-produced electropop, and its title track entered the European Independent Music Charts. In 2020 she took second place in the Italian young musicians' contest Upload Sounds, and she also runs music-production workshops for girls. \"Too Cool\", about people who look confident but are fragile inside, is the fourth single from her EP \"Compulsive\".",
+"ru": "BAIBA — сценическое имя Байбы Декены, которая выросла в латвийской деревне, училась игре на фортепиано в Кандавской музыкальной школе и культурному менеджменту в Лиепае, а теперь живёт в Инсбруке (Австрия). Дебютный альбом «These Storms» (2017), записанный с тирольским продюсером Кристофом Хольцкнехтом (CHRS), был с фолковым оттенком; на втором альбоме «Lighter» она перешла к игривому электропопу собственного продюсирования, а заглавная песня попала в European Independent Music Charts. В 2020 году она заняла второе место на итальянском конкурсе молодых музыкантов Upload Sounds и проводит мастер-классы по музыкальному продюсированию для девушек. «Too Cool» — о людях, которые выглядят уверенными, но хрупки внутри, — четвёртый сингл с EP «Compulsive».",
+"lv": "BAIBA ir Baibas Dēķenas skatuves vārds; viņa uzauga Latvijas laukos, mācījās klavierspēli Kandavas mūzikas skolā un kultūras menedžmentu Liepājā, bet tagad dzīvo Insbrukā, Austrijā. Debijas albums \"These Storms\" (2017), tapis ar Tiroles producentu Kristofu Holcknehtu (CHRS), bija ar folka noskaņu; otrajā albumā \"Lighter\" viņa pievērsās rotaļīgam, pašas producētam elektropopam, un titulskaņdarbs iekļuva Eiropas neatkarīgās mūzikas topā. 2020. gadā viņa ieguva otro vietu Itālijas jauno mūziķu konkursā \"Upload Sounds\" un vada mūzikas producēšanas darbnīcas meitenēm. \"Too Cool\" – par cilvēkiem, kas izskatās pārliecināti, bet iekšēji ir trausli, – ir ceturtais singls no EP \"Compulsive\"."
 },
 "wiki": {},
 "disc": [
 {
-"y": "2023",
-"t": "Too Cool (single)"
+"y": "2017",
+"t": "These Storms"
+},
+{
+"y": "",
+"t": "Lighter"
+},
+{
+"y": "",
+"t": "Compulsive (EP)"
 }
 ],
 "links": [],
 "name": "Baiba",
 "country": "LV",
 "years": "2010s–",
-"genre": "Indie pop, soul",
+"genre": "Electropop",
 "sp": "77PF1nfgZDwWdkkqmNqWCw"
 },
 "instrumenti": {
 "id": "instrumenti",
 "bio": {
-"en": "Riga indie-pop duo of Jānis Šipkēvics and Reinis Sējāns, known for theatrical shows and bold art direction. After English-language albums they released \"Cilvēks\" (2019), their first album in Latvian.",
-"ru": "Рижский инди-поп-дуэт Яниса Шипкевича и Рейниса Сеянса, известный театральными шоу и смелым визуальным стилем. После англоязычных альбомов выпустил «Cilvēks» (2019) — первый альбом на латышском.",
-"lv": "Rīgas indie popa duets – Jānis Šipkēvics un Reinis Sējāns, pazīstams ar teatrāliem šoviem. Pēc albumiem angļu valodā izdeva \"Cilvēks\" (2019) – pirmo albumu latviski."
+"en": "Instrumenti is an electronic indie-pop band from Riga founded by two academically trained musicians, Jānis Šipkēvics and Reinis Sējāns, who had both sung in the vocal group Cosmos; producer Gatis Zaķis became a full member in 2014. They started performing in 2009 in their signature panda suits and quickly gained a reputation as one of the best live acts in the Baltics. Their debut album \"TRU\" (2011) was recorded in Reykjavík with the team behind Sigur Rós and Björk records and went gold. After English-language albums they returned to Latvian with \"Atkala\" (2017), which topped the Latvian chart, and its \"little brother\" \"Cilvēks\" (2019); they have since filled Daugavas Stadium and Arēna Rīga. Šipkēvics also has a solo project, Shipsea.",
+"ru": "Instrumenti — рижская группа электронного инди-попа, основанная двумя музыкантами с академическим образованием — Янисом Шипкевичем и Рейнисом Сеянсом, певшими в вокальной группе Cosmos; продюсер Гатис Зақис стал полноправным участником в 2014 году. Они начали выступать в 2009 году в фирменных костюмах панд и быстро прослыли одной из лучших концертных групп Балтии. Дебютный альбом «TRU» (2011) записан в Рейкьявике с командой, работавшей над пластинками Sigur Rós и Björk, и стал золотым. После англоязычных альбомов они вернулись к латышскому с «Atkala» (2017), возглавившим латвийский чарт, и его «младшим братом» «Cilvēks» (2019); с тех пор собирали стадион «Даугава» и «Арену Рига». У Шипкевича есть и сольный проект — Shipsea.",
+"lv": "\"Instrumenti\" ir Rīgas elektroniskā indie popa grupa, ko dibināja divi akadēmiski izglītoti mūziķi – Jānis Šipkēvics un Reinis Sējāns, kuri abi dziedāja vokālajā grupā \"Cosmos\"; producents Gatis Zaķis kļuva par pilntiesīgu dalībnieku 2014. gadā. Viņi sāka uzstāties 2009. gadā savos pandu tērpos un ātri ieguva vienas no labākajām Baltijas koncertgrupām slavu. Debijas albums \"TRU\" (2011) ierakstīts Reikjavīkā ar komandu, kas strādājusi pie \"Sigur Rós\" un Bjorkas ierakstiem, un ieguva zelta statusu. Pēc albumiem angļu valodā grupa atgriezās pie latviešu valodas ar \"Atkalu\" (2017), kas ieņēma pirmo vietu Latvijas topā, un tās \"brālīti\" \"Cilvēks\" (2019); kopš tā laika grupa piepildījusi \"Daugavas\" stadionu un \"Arēnu Rīga\". Šipkēvicam ir arī solo projekts \"Shipsea\"."
 },
 "wiki": {
 "en": "Instrumenti",
@@ -3272,8 +3604,20 @@
 },
 "disc": [
 {
-"y": "2009",
+"y": "2011",
 "t": "TRU"
+},
+{
+"y": "",
+"t": "Procrastination"
+},
+{
+"y": "",
+"t": "Iekams"
+},
+{
+"y": "2017",
+"t": "Atkala"
 },
 {
 "y": "2019",
@@ -3283,16 +3627,16 @@
 "links": [],
 "name": "Instrumenti",
 "country": "LV",
-"years": "2005–",
-"genre": "Indie pop, art pop",
+"years": "2007–",
+"genre": "Indie pop, electronic",
 "sp": "7aifttRblwr2CswzvfNfc5"
 },
 "atmostas-baltija": {
 "id": "atmostas-baltija",
 "bio": {
-"en": "\"The Baltics Are Waking Up\" — a song in Estonian, Latvian and Lithuanian, written in 1988 by Latvian composer Boriss Rezņiks and sung by Viktors Zemgals (Latvia), Žilvinas Bubelis (Lithuania) and Tarmo Pihlap (Estonia). It became the anthem of the Baltic independence movement and of the 1989 Baltic Way.",
-"ru": "«Пробуждается Балтия» — песня на эстонском, латышском и литовском, написанная в 1988 году латвийским композитором Борисом Резником; поют Викторс Земгалс (Латвия), Жилвинас Бубялис (Литва) и Тармо Пихлап (Эстония). Стала гимном движения за независимость стран Балтии и «Балтийского пути» 1989 года.",
-"lv": "Dziesma igauņu, latviešu un lietuviešu valodā, ko 1988. gadā sarakstīja komponists Boriss Rezņiks; dzied Viktors Zemgals (Latvija), Žilvins Bubelis (Lietuva) un Tarmo Pihlaps (Igaunija). Kļuva par Baltijas neatkarības kustības un 1989. gada Baltijas ceļa himnu."
+"en": "\"Atmostas Baltija\" (The Baltics Are Waking Up) was written in 1988 by composer Boriss Rezņiks, long-time leader of the band Eolika, to lyrics by Valdis Pavlovskis, then a director at the Riga puppet theatre. The song names all three countries – Lithuania, Latvia, Estonia – and is sung in Latvian, Lithuanian and Estonian; its first, Latvian verse is sung by Viktors Zemgals. It was not written for the Baltic Way, but on 23 August 1989, when around two million people joined hands from Tallinn to Vilnius, it became the event's unofficial anthem. In 2019 Rezņiks was named Riga's Person of the Year for the song, and rapper Ozols recorded a new version for the Baltic Way's 30th anniversary.",
+"ru": "«Atmostas Baltija» («Пробуждается Балтия») написал в 1988 году композитор Борис Резник, многолетний руководитель группы Eolika, на слова Валдиса Павловскиса, тогда режиссёра Рижского театра кукол. В песне названы все три страны — Литва, Латвия, Эстония — и она звучит на латышском, литовском и эстонском; первый, латышский куплет поёт Викторс Земгалс. Она не писалась специально для «Балтийского пути», но 23 августа 1989 года, когда около двух миллионов человек взялись за руки от Таллина до Вильнюса, стала неофициальным гимном акции. В 2019 году Резник был признан «Рижанином года» за эту песню, а рэпер Ozols записал новую версию к 30-летию «Балтийского пути».",
+"lv": "\"Atmostas Baltija\" 1988. gadā sarakstīja komponists Boriss Rezņiks, ilggadējais grupas \"Eolika\" vadītājs, ar Valda Pavlovska, toreiz Leļļu teātra režisora, vārdiem. Dziesmā minētas visas trīs valstis – Lietuva, Latvija, Igaunija –, un tā skan latviski, lietuviski un igauniski; pirmo, latviešu pantu dzied Viktors Zemgals. Tā netika rakstīta speciāli Baltijas ceļam, taču 1989. gada 23. augustā, kad ap diviem miljoniem cilvēku sadevās rokās no Tallinas līdz Viļņai, kļuva par akcijas neoficiālo himnu. 2019. gadā Rezņiks par šo dziesmu tika atzīts par \"Gada rīdzinieku\", bet reperis Ozols ierakstīja jaunu versiju Baltijas ceļa 30. gadadienai."
 },
 "wiki": {
 "en": "The_Baltics_Are_Waking_Up",
@@ -3308,7 +3652,7 @@
 "name": "Atmostas Baltija (1988)",
 "country": "LV",
 "years": "1988",
-"genre": "Anthem, rock",
+"genre": "Song of the Awakening",
 "sp": "1l8OUvGeEGGPDG0elD77h3"
 }
 }

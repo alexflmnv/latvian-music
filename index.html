@@ -204,7 +204,7 @@ function card(x){
   const others=x.p.filter(n=>!x.a.some(id=>(A[id]?.name||'').toLowerCase().includes(n.toLowerCase().split(' ')[0])));
   const note=x.note&&(x.note[L]||x.note.en);
   return `<article class="card" style="--g:${g}">${vidHtml(x)}<div class="body">
-<div class="top"><h3>${esc(x.t)}</h3><span class="num">#${x.n}</span></div>
+<div class="top"><h3>${esc(x.t)}</h3></div>
 <div class="who">${who}</div>
 <div class="meta">${others.length?esc(x.p.join(', '))+'<br>':''}<b>${x.ap?'≈ ':''}${x.y}</b> · ${esc(t('album'))}: ${esc(x.al)}</div>
 ${note?`<div class="note">${esc(note)}</div>`:''}
