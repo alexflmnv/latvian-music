@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Latvian sound guide</title>
+<title>Guide to the music of Latvia</title>
 <meta name="claude:search" content="A guide to Latvian songs from one personal playlist, from 1960s estrada to today's indie, sorted by decade and by artist, in English, Russian and Latvian. Each song has a video, year, album and short notes; each artist has a short biography, links and a selected discography. Deep carmine bands, white cards and a dot chart of songs per decade, like a record-shop catalogue or a music encyclopedia.">
 <meta name="theme-color" content="#6e1426">
 <link rel="manifest" href="manifest.webmanifest">
@@ -30,8 +30,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 <style>
 header{background:var(--sea);color:#fff}
 header .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
-.brand i{width:14px;height:14px;border-radius:50%;background:var(--amb);display:inline-block}
+.brand{font-weight:800;font-size:clamp(22px,3.2vw,30px);line-height:1.15;padding:8px 0;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand i{width:18px;height:18px;flex:none;border-radius:50%;background:var(--amb);display:inline-block}
 .langs{display:flex;gap:4px}
 .langs button{background:transparent;border:1px solid #ffffff40;border-radius:6px;min-width:44px;min-height:36px;color:#fff;font-weight:600;font-size:14px}
 .langs button[aria-pressed=true]{background:var(--amb);border-color:var(--amb);color:#22121a}
@@ -49,10 +49,10 @@ header .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header><div class="wrap">
-<a class="brand" href="#top"><i></i><span data-t="brand">Latvian sound guide</span></a>
+<a class="brand" href="./" id="home"><i></i><span data-t="brand">Guide to the music of Latvia</span></a>
 <div class="langs" id="langs"></div>
 </div></header>
-<section class="hero" id="top"><div class="wrap">
+<section class="hero"><div class="wrap">
 <div>
 <div class="stats" id="stats"></div>
 </div>
@@ -146,9 +146,9 @@ footer a{color:#fff}
 <script>
 {
 const T={
-en:{brand:'Latvian sound guide',h1:'Latvian songs, decade by decade',lead:'A catalogue built from one personal Spotify playlist: Latvian music from 1960s estrada to today\'s indie, with videos, notes and short artist biographies.',songs:'songs',artists:'artists',decades:'decades',vd:'Decades',va:'Artists',all:'All',search:'Search songs, artists, albums',album:'Album',play:'Play',ytsearch:'Search on YouTube',novid:'No video found yet',back:'← Back',bioin:'Biography in',disc:'Discography (selected)',links:'Links',intl:'Songs in the guide',noresult:'Nothing found.',foot1:'Source: Spotify playlist “Baltija” (Latvian songs). Updated',foot2:'Years marked ≈ are approximate: the original recording date of reissued or archive tracks could not be confirmed exactly.',from:'from the',legend:'Each dot is a song; amber dots have an approximate year. Tap a decade to open it.'},
-ru:{brand:'Путеводитель по латвийской музыке',h1:'Латвийские песни по десятилетиям',lead:'Каталог по одному личному плейлисту в Spotify: латвийская музыка от эстрады 1960-х до сегодняшнего инди — с видео, справками и короткими биографиями исполнителей.',songs:'песен',artists:'исполнителей',decades:'десятилетий',vd:'Десятилетия',va:'Исполнители',all:'Все',search:'Поиск по песням, исполнителям, альбомам',album:'Альбом',play:'Играть',ytsearch:'Найти на YouTube',novid:'Видео пока не найдено',back:'← Назад',bioin:'Биография на',disc:'Дискография (избранное)',links:'Ссылки',intl:'Песни в путеводителе',noresult:'Ничего не найдено.',foot1:'Источник: плейлист Spotify «Baltija» (латвийские песни). Обновлено',foot2:'Годы со знаком ≈ приблизительные: точную дату оригинальной записи для переизданий и архивных треков подтвердить не удалось.',from:'с',legend:'Каждая точка — песня; янтарные — с приблизительным годом. Нажмите на десятилетие, чтобы открыть его.'},
-lv:{brand:'Latvijas mūzikas ceļvedis',h1:'Latviešu dziesmas pa desmitgadēm',lead:'Katalogs, veidots no viena personīga Spotify saraksta: latviešu mūzika no 60. gadu estrādes līdz mūsdienu indie – ar video, piezīmēm un īsām izpildītāju biogrāfijām.',songs:'dziesmas',artists:'izpildītāji',decades:'desmitgades',vd:'Desmitgades',va:'Izpildītāji',all:'Visas',search:'Meklēt dziesmas, izpildītājus, albumus',album:'Albums',play:'Atskaņot',ytsearch:'Meklēt YouTube',novid:'Video vēl nav atrasts',back:'← Atpakaļ',bioin:'Biogrāfija',disc:'Diskogrāfija (izlase)',links:'Saites',intl:'Dziesmas ceļvedī',noresult:'Nekas nav atrasts.',foot1:'Avots: Spotify saraksts “Baltija” (latviešu dziesmas). Atjaunots',foot2:'Ar ≈ atzīmētie gadi ir aptuveni: atkārtoti izdotu un arhīva ierakstu oriģinālo datumu precīzi apstiprināt neizdevās.',from:'no',legend:'Katrs punkts ir dziesma; dzintara krāsas – ar aptuvenu gadu. Pieskarieties desmitgadei, lai to atvērtu.'}};
+en:{brand:'Guide to the music of Latvia',h1:'Latvian songs, decade by decade',lead:'A catalogue built from one personal Spotify playlist: Latvian music from 1960s estrada to today\'s indie, with videos, notes and short artist biographies.',songs:'songs',artists:'artists',decades:'decades',vd:'Decades',va:'Artists',all:'All',search:'Search songs, artists, albums',album:'Album',play:'Play',ytsearch:'Search on YouTube',novid:'No video found yet',back:'← Back',bioin:'Biography in',disc:'Discography (selected)',links:'Links',src:'Sources of the biography',srcnone:'Little has been published about this artist; the note is based on Spotify and YouTube data.',intl:'Songs in the guide',noresult:'Nothing found.',foot1:'Source: Spotify playlist “Baltija” (Latvian songs). Updated',foot2:'Years marked ≈ are approximate: the original recording date of reissued or archive tracks could not be confirmed exactly.',from:'from the',legend:'Each dot is a song; amber dots have an approximate year. Tap a decade to open it.'},
+ru:{brand:'Путеводитель по музыке Латвии',h1:'Латвийские песни по десятилетиям',lead:'Каталог по одному личному плейлисту в Spotify: латвийская музыка от эстрады 1960-х до сегодняшнего инди — с видео, справками и короткими биографиями исполнителей.',songs:'песен',artists:'исполнителей',decades:'десятилетий',vd:'Десятилетия',va:'Исполнители',all:'Все',search:'Поиск по песням, исполнителям, альбомам',album:'Альбом',play:'Играть',ytsearch:'Найти на YouTube',novid:'Видео пока не найдено',back:'← Назад',bioin:'Биография на',disc:'Дискография (избранное)',links:'Ссылки',src:'Источники биографии',srcnone:'Об этом исполнителе опубликовано мало; справка основана на данных Spotify и YouTube.',intl:'Песни в путеводителе',noresult:'Ничего не найдено.',foot1:'Источник: плейлист Spotify «Baltija» (латвийские песни). Обновлено',foot2:'Годы со знаком ≈ приблизительные: точную дату оригинальной записи для переизданий и архивных треков подтвердить не удалось.',from:'с',legend:'Каждая точка — песня; янтарные — с приблизительным годом. Нажмите на десятилетие, чтобы открыть его.'},
+lv:{brand:'Latvijas mūzikas ceļvedis',h1:'Latviešu dziesmas pa desmitgadēm',lead:'Katalogs, veidots no viena personīga Spotify saraksta: latviešu mūzika no 60. gadu estrādes līdz mūsdienu indie – ar video, piezīmēm un īsām izpildītāju biogrāfijām.',songs:'dziesmas',artists:'izpildītāji',decades:'desmitgades',vd:'Desmitgades',va:'Izpildītāji',all:'Visas',search:'Meklēt dziesmas, izpildītājus, albumus',album:'Albums',play:'Atskaņot',ytsearch:'Meklēt YouTube',novid:'Video vēl nav atrasts',back:'← Atpakaļ',bioin:'Biogrāfija',disc:'Diskogrāfija (izlase)',links:'Saites',src:'Biogrāfijas avoti',srcnone:'Par šo izpildītāju publicēts maz; piezīme balstīta uz Spotify un YouTube datiem.',intl:'Dziesmas ceļvedī',noresult:'Nekas nav atrasts.',foot1:'Avots: Spotify saraksts “Baltija” (latviešu dziesmas). Atjaunots',foot2:'Ar ≈ atzīmētie gadi ir aptuveni: atkārtoti izdotu un arhīva ierakstu oriģinālo datumu precīzi apstiprināt neizdevās.',from:'no',legend:'Katrs punkts ir dziesma; dzintara krāsas – ar aptuvenu gadu. Pieskarieties desmitgadei, lai to atvērtu.'}};
 const LN={lv:'LV',en:'EN',ru:'RU'};
 const LNAME={en:'English',ru:'Русский',lv:'Latviešu'};
 const EMBED=!/claude|anthropic/.test(location.hostname)&&location.protocol!=='file:';
@@ -230,10 +230,10 @@ function render(){
   }
   $('list').innerHTML=h||`<p class="empty">${esc(t('noresult'))}</p>`;
 }
-let bioLang=null;
+let bioLang=null,inApp=false;
 function artist(id){
   const a=DATA.artists[id];if(!a){$('artist').classList.remove('on');return}
-  const bl=bioLang&&a.bio[bioLang]?bioLang:(a.bio[L]?L:'en');
+  const bl=a.bio[L]?L:'en';
   const wl=a.wiki||{},links=[];
   if(a.sp)links.push(['Spotify',`https://open.spotify.com/artist/${a.sp}`]);
   const wk=wl[L]?L:Object.keys(wl)[0];
@@ -247,7 +247,8 @@ function artist(id){
 <div class="wrap acols"><div><div class="bio"><p>${esc(a.bio[bl]||'')}</p></div>
 <p class="otherl">${esc(t('bioin'))}: ${Object.keys(LN).filter(l=>a.bio[l]).map(l=>`<button data-bl="${l}" ${l===bl?'aria-current="true" style="font-weight:800;color:var(--ink)"':''}>${LNAME[l]}</button>`).join(' ')}</p></div>
 <div class="side"><h3>${esc(t('disc'))}</h3><ul>${(a.disc||[]).map(d=>`<li><b>${esc(d.y)}</b> ${esc(d.t)}</li>`).join('')}</ul>
-<h3>${esc(t('links'))}</h3><ul>${links.map(([n,u])=>`<li><a href="${esc(u)}">${esc(n)} ↗</a></li>`).join('')}</ul></div>
+<h3>${esc(t('links'))}</h3><ul>${links.map(([n,u])=>`<li><a href="${esc(u)}">${esc(n)} ↗</a></li>`).join('')}</ul>
+<h3>${esc(t('src'))}</h3>${(a.src&&a.src.length)?`<ul>${a.src.map(x=>`<li><a href="${esc(x.u)}">${esc(x.n)} ↗</a></li>`).join('')}</ul>`:`<p class="otherl">${esc(t('srcnone'))}</p>`}</div>
 <div class="atracks"><h3 style="font-size:24px;margin:8px 0 16px">${esc(t('intl'))} · ${tr.length}</h3><div class="grid">${tr.map(card).join('')}</div></div></div>`;
   $('artist').classList.add('on');$('artist').scrollTop=0;document.body.style.overflow='hidden';
 }
@@ -256,19 +257,21 @@ function route(){
   if(h.startsWith('a-')){artist(h.slice(2));return}
   $('artist').classList.remove('on');document.body.style.overflow='';
 }
+function goHome(){history.pushState(null,'',location.pathname+location.search);route();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{
+  const h=e.target.closest('#home');if(h){e.preventDefault();goHome();return}
   const b=e.target.closest('button,g.cell');if(!b)return;
   if(b.dataset.l){L=b.dataset.l;st('lsg-lang',L);bioLang=null;applyLang();stats();drawMap();render();route();return}
   if(b.dataset.v){view=b.dataset.v;st('lsg-view',view);filter=null;applyLang();render();return}
   if('f' in b.dataset){const f=b.dataset.f;filter=f?{d:+f}:null;render();return}
   if(b.classList.contains('cell')){filter={d:+b.dataset.d};if(view==='a')view='d',applyLang();render();document.querySelector('.bar').scrollIntoView({behavior:'smooth'});return}
-  if(b.dataset.a){location.hash='a-'+b.dataset.a;return}
-  if(b.dataset.bl){bioLang=b.dataset.bl;artist(location.hash.slice(3));return}
-  if('back' in b.dataset){if(history.length>1)history.back();else location.hash='top';return}
+  if(b.dataset.a){inApp=true;location.hash='a-'+b.dataset.a;return}
+  if(b.dataset.bl){L=b.dataset.bl;st('lsg-lang',L);applyLang();stats();drawMap();render();route();return}
+  if('back' in b.dataset){if(inApp)history.back();else goHome();return}
   if(b.dataset.yt){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='YouTube';const w=document.createElement('div');w.className='vid';w.appendChild(f);b.replaceWith(w)}
 });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&$('artist').classList.contains('on')){location.hash='top'}
+  if(e.key==='Escape'&&$('artist').classList.contains('on')){goHome()}
   if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('g.cell')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
 });
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
