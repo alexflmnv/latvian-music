@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-19",
 "playlist": "6hxb3S0hdDZwoRpZ6dSk8y",
 "tracks": [
 {
@@ -1813,6 +1813,243 @@
 "yt": "w1veYAJfrn0",
 "added": "2026-11-14",
 "note": {}
+},
+{
+"n": 118,
+"t": "Mūsu mīlestība",
+"p": [
+"Sudden Lights"
+],
+"a": [
+"sudden-lights"
+],
+"al": "Mūsu mīlestība",
+"sp": "0OkU8xnHpHmbfrgdJa0NFs",
+"y": 2023,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": "sRgNbHF2evQ",
+"added": "2026-12-19",
+"note": {
+"en": "A new arrangement of the classic by the exile band Čikāgas piecīši, made for the Big Concert at Mežaparks in 2023 and recorded after the response on radio.",
+"ru": "Новая аранжировка классики эмигрантского ансамбля «Čikāgas piecīši», сделанная для «Большого концерта» в Межапарке в 2023 году и записанная после отклика на радио.",
+"lv": "Jauns aranžējums trimdas ansambļa \"Čikāgas piecīši\" klasikai, radīts Lielajam koncertam Mežaparkā 2023. gadā un ierakstīts pēc atsaucības radio."
+}
+},
+{
+"n": 119,
+"t": "Laternas",
+"p": [
+"Sudden Lights"
+],
+"a": [
+"sudden-lights"
+],
+"al": "Miljards vasaru",
+"sp": "3YUpElHV3qtXmraZXkbeaB",
+"y": 2022,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": "qaLGMm_FhVA",
+"added": "2026-12-19",
+"note": {
+"en": "Single from \"Miljards vasaru\"; reached second place in Latvian Radio's Muzikālā banka.",
+"ru": "Сингл с альбома «Miljards vasaru»; занял второе место в «Muzikālā banka» Латвийского радио.",
+"lv": "Singls no albuma \"Miljards vasaru\"; ieņēma 2. vietu Latvijas Radio \"Muzikālajā bankā\"."
+}
+},
+{
+"n": 120,
+"t": "Zinu, ka pāries",
+"p": [
+"Elizabete Gaile"
+],
+"a": [
+"elizabete-gaile"
+],
+"al": "Bez atvadām uz Miera ielas",
+"sp": "7aPx2II159PCqz0Vj1tz6C",
+"y": 2024,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 121,
+"t": "Dzeguzes balss",
+"p": [
+"Carnival Youth"
+],
+"a": [
+"carnival-youth"
+],
+"al": "Naivais ku-kū",
+"sp": "1I3qG35qZPrO7soaQ1OiGO",
+"y": 2020,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {
+"en": "From \"Naivais ku-kū\", the band's album of songs from classic Latvian films in indie arrangements.",
+"ru": "С альбома «Naivais ku-kū», где группа переиграла песни из классических латвийских фильмов в инди-аранжировках.",
+"lv": "No albuma \"Naivais ku-kū\", kurā grupa jaunās indie aranžijās atskaņo dziesmas no latviešu kino klasikas."
+}
+},
+{
+"n": 122,
+"t": "Piestāv tev",
+"p": [
+"Kautkaili"
+],
+"a": [
+"kautkaili"
+],
+"al": "Visas pasaules jūtas",
+"sp": "62Hywp9jwpxuxhxD3gRyed",
+"y": 2025,
+"ap": true,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 123,
+"t": "Nomodā",
+"p": [
+"Chris Noah"
+],
+"a": [
+"chris-noah"
+],
+"al": "Atvadas nav skumjas, ja zinām, ka drīz tiksimies",
+"sp": "0c1LucIknhNURRA3rakxWx",
+"y": 2024,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 124,
+"t": "Mēs pārtiekam viens no otra",
+"p": [
+"Chris Noah"
+],
+"a": [
+"chris-noah"
+],
+"al": "Mēs pārtiekam viens no otra",
+"sp": "2qasB24me8oOWnYKJZFSaa",
+"y": 2025,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {
+"en": "A new version of Juris Kulakovs's well-known song, arranged for the Big Concert at Mežaparks in 2025.",
+"ru": "Новая версия известной песни Юриса Кулакова, аранжированная для «Большого концерта» в Межапарке в 2025 году.",
+"lv": "Jura Kulakova zināmās dziesmas jauna versija, aranžēta Lielajam koncertam Mežaparkā 2025. gadā."
+}
+},
+{
+"n": 125,
+"t": "Tu pievelc",
+"p": [
+"Vēstnieks",
+"JULIANNA"
+],
+"a": [
+"vestnieks"
+],
+"al": "Tu pievelc",
+"sp": "5VU0atFw5ZUBmPtTpO8ejD",
+"y": 2025,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 126,
+"t": "STRāVA",
+"p": [
+"Vēstnieks"
+],
+"a": [
+"vestnieks"
+],
+"al": "FM Nostalģija",
+"sp": "73Iqvkm2mek8ToEKnGiEeX",
+"y": 2024,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 127,
+"t": "HZ3000",
+"p": [
+"Bel Tempo",
+"Vēstnieks"
+],
+"a": [
+"bel-tempo",
+"vestnieks"
+],
+"al": "HZ3000",
+"sp": "1ZzUSdIYhI4YpzqJ4t0n02",
+"y": 2024,
+"ap": false,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {}
+},
+{
+"n": 128,
+"t": "Akāciju palags (live)",
+"p": [
+"Kristīne Pāže",
+"Miķelis Putniņš",
+"Vēstnieks",
+"Kristians Priekulis",
+"Krišjānis Bremšs"
+],
+"a": [
+"vestnieks",
+"imants-kalnins"
+],
+"al": "Imanta Kalniņa jubilejas koncerts Vērmanes dārzā (Live)",
+"sp": "0TIAiiZHLcYKi1oW5NY0HC",
+"y": 2022,
+"ap": true,
+"d": 2020,
+"c": "LV",
+"yt": null,
+"added": "2026-12-19",
+"note": {
+"en": "Imants Kalniņš's song in the concert programme made for his 80th birthday, arranged by the band Ezeri with Rūdolfs Macats and Kristīne Pāže.",
+"ru": "Песня Иманта Калныньша из концертной программы к его 80-летию в аранжировке группы Ezeri, Рудольфа Мацатса и Кристине Паже.",
+"lv": "Imanta Kalniņa dziesma no viņa 80. jubilejas koncertprogrammas grupas \"Ezeri\", Rūdolfa Macata un Kristīnes Pāžes aranžijā."
+}
 }
 ],
 "artists": {
@@ -4306,6 +4543,196 @@
 "u": "https://www.lsm.lv/raksts/kultura/kulturtelpa/par-gada-ridzinieku-kluvis-komponists-boriss-rezniks.a338841/"
 }
 ]
+},
+"sudden-lights": {
+"id": "sudden-lights",
+"name": "Sudden Lights",
+"country": "LV",
+"years": "2012–",
+"genre": "Indie pop, indie rock",
+"sp": "3hUQbGcka7Ta13TPySOZ0O",
+"wiki": {
+"en": "Sudden_Lights"
+},
+"disc": [
+{
+"y": "2017",
+"t": "Priekšpilsētas"
+},
+{
+"y": "2019",
+"t": "Vislabāk ir tur, kur manis nav"
+},
+{
+"y": "2022",
+"t": "Miljards vasaru"
+},
+{
+"y": "2025",
+"t": "Īsas vasaras garas ziemas"
+}
+],
+"links": [],
+"src": [
+{
+"n": "en.wikipedia.org",
+"u": "https://en.wikipedia.org/wiki/Sudden_Lights"
+},
+{
+"n": "lsm.lv",
+"u": "https://www.lsm.lv/raksts/kultura/muzika/09.11.2025-trubaduri-maksimalisti-sudden-lights-albuma-apskats-koncerta-gaidas.a618708/"
+},
+{
+"n": "lsm.lv",
+"u": "https://www.lsm.lv/raksts/kultura/izklaide/04.08.2023-video-pirmo-un-vienigo-reizi-televizija-izskan-grupas-sudden-lights-izpildita-cikagas-piecisu-dziesma.a518949/"
+},
+{
+"n": "jauns.lv",
+"u": "https://jauns.lv/raksts/izklaide/501967-foto-jauna-albuma-laisanu-tautas-jestri-nosvin-pasmaju-grupa-sudden-lights"
+}
+],
+"bio": {
+"en": "Sudden Lights is an indie band from Riga built around the brothers Andrejs Reinis Zitmanis (vocals) and Kārlis Matīss Zitmanis (guitar), with Kārlis Vārtiņš on bass and Mārtis Matīss Zemītis on drums. After the debut album \"Priekšpilsētas\" they had their breakthrough with \"Haosā\", the Golden Microphone radio hit of the year in 2021, and the album \"Miljards vasaru\" (2022), a record of sunny nostalgia whose single \"Laternas\" reached second place in Latvian Radio's Muzikālā banka. In 2023 they represented Latvia at the Eurovision Song Contest with \"Aijā\". The same year they arranged \"Mūsu mīlestība\", a classic by the exile band Čikāgas piecīši, for the Big Concert at Mežaparks; it was meant for one performance, but the radio response was so strong that they recorded it. Their fourth album, \"Īsas vasaras garas ziemas\" (2025), includes a piano improvisation by Raimonds Pauls, and the band now fills arenas.",
+"ru": "Sudden Lights — инди-группа из Риги, которую основали братья Андрейс Рейнис Зитманис (вокал) и Карлис Матисс Зитманис (гитара); в составе также басист Карлис Вартиньш и барабанщик Мартис Матисс Земитис. После дебютного альбома «Priekšpilsētas» прорывом стали песня «Haosā» — радиохит года по версии «Золотого микрофона» в 2021 году — и альбом «Miljards vasaru» (2022), пластинка солнечной ностальгии, сингл из которой «Laternas» занял второе место в «Muzikālā banka» Латвийского радио. В 2023 году группа представляла Латвию на «Евровидении» с песней «Aijā». В том же году они сделали аранжировку «Mūsu mīlestība», классики эмигрантского ансамбля «Čikāgas piecīši», для «Большого концерта» в Межапарке; песню собирались спеть один раз, но отклик на радио был таким, что её записали. Четвёртый альбом «Īsas vasaras garas ziemas» (2025) включает фортепианную импровизацию Раймонда Паулса, а концерты группы теперь собирают арены.",
+"lv": "\"Sudden Lights\" ir indie grupa no Rīgas, kuras pamatā ir brāļi Andrejs Reinis Zitmanis (vokāls) un Kārlis Matīss Zitmanis (ģitāra), bet sastāvā spēlē arī basists Kārlis Vārtiņš un bundzinieks Mārtis Matīss Zemītis. Pēc debijas albuma \"Priekšpilsētas\" izrāvienu atnesa \"Haosā\" – \"Zelta mikrofona\" gada radio hits 2021. gadā – un albums \"Miljards vasaru\" (2022), saulainas nostalģijas ieraksts, kura singls \"Laternas\" ieņēma otro vietu Latvijas Radio \"Muzikālajā bankā\". 2023. gadā grupa pārstāvēja Latviju Eirovīzijā ar dziesmu \"Aijā\". Tajā pašā gadā viņi radīja savu aranžējumu trimdas ansambļa \"Čikāgas piecīši\" klasikai \"Mūsu mīlestība\" Lielajam koncertam Mežaparkā; to bija paredzēts nospēlēt vienreiz, taču atsaucība radio bija tik liela, ka dziesmu ierakstīja. Ceturtajā albumā \"Īsas vasaras garas ziemas\" (2025) dzirdama Raimonda Paula klavieru improvizācija, un grupas koncerti nu pulcē arēnas."
+}
+},
+"elizabete-gaile": {
+"id": "elizabete-gaile",
+"name": "Elizabete Gaile",
+"country": "LV",
+"years": "2019–",
+"genre": "Pop, indie pop",
+"sp": "54uwcACaAGTEVIFjDgysMU",
+"wiki": {},
+"disc": [
+{
+"y": "2025",
+"t": "Bez atvadām uz Miera ielas"
+}
+],
+"links": [
+{
+"n": "elizabetegaile.lv",
+"u": "https://elizabetegaile.lv/"
+}
+],
+"src": [
+{
+"n": "gammabalva.lv",
+"u": "https://www.gammabalva.lv/musician/elizabete-gaile"
+},
+{
+"n": "nra.lv",
+"u": "https://nra.lv/izklaide/507403-elizabete-gaile-bez-atvadam-uz-miera-ielas.htm"
+},
+{
+"n": "sejas.tvnet.lv",
+"u": "https://sejas.tvnet.lv/8359747/elizabete-gaile-laiz-klaja-debijas-albumu-un-aicina-uz-prezentaciju"
+},
+{
+"n": "kalendars.kuldigasnovads.lv",
+"u": "https://kalendars.kuldigasnovads.lv/event/dziedatajas-elizabetes-gailes-koncerts/"
+}
+],
+"bio": {
+"en": "Elizabete Gaile is a Riga singer and songwriter with a velvety, melancholy voice. She trained in piano at the Jāzeps Mediņš Riga 1st Music School, began writing songs at the piano and has been releasing them since 2019, while also teaching music to children. Her song \"Miera iela\", about Riga's Miera Street, became one of the most played Latvian songs on the country's radio stations in 2023; that year she also played Positivus and was a special guest at Astro'n'out's concert at Arēna Rīga. Her debut album, \"Bez atvadām uz Miera ielas\" (Without Goodbyes on Miera Street, 2025), gathers ten songs from recent years, including \"Pietura pie Laimas\", written as a sequel to \"Miera iela\". The album was nominated for the Golden Microphone as pop album of the year.",
+"ru": "Элизабете Гайле — рижская певица и автор песен с бархатным, меланхоличным голосом. Она окончила класс фортепиано Рижской 1-й музыкальной школы имени Язепа Мединя, начала писать песни за фортепиано и выпускает их с 2019 года, параллельно преподавая музыку детям. Её песня «Miera iela» — о рижской улице Миера — в 2023 году стала одной из самых часто звучащих латышских песен на радиостанциях страны; в тот же год она выступила на Positivus и была специальной гостьей концерта Astro'n'out на «Арене Рига». Дебютный альбом «Bez atvadām uz Miera ielas» («Без прощаний на улице Миера», 2025) собрал десять песен последних лет, в том числе «Pietura pie Laimas», написанную как продолжение «Miera iela». Альбом номинировался на «Золотой микрофон» как поп-альбом года.",
+"lv": "Elizabete Gaile ir dziedātāja un dziesmu autore no Rīgas ar samtainu, melanholisku balsi. Viņa absolvējusi Jāzepa Mediņa Rīgas 1. mūzikas skolas klavieru klasi, sāka rakstīt dziesmas pie klavierēm un izdod tās kopš 2019. gada, paralēli mācot mūziku bērniem. Dziesma \"Miera iela\" 2023. gadā kļuva par vienu no atskaņotākajām latviešu dziesmām Latvijas radiostacijās; tajā pašā gadā viņa uzstājās \"Positivus\" un bija īpašā viešņa \"Astro'n'out\" koncertā \"Arēnā Rīga\". Debijas albumā \"Bez atvadām uz Miera ielas\" (2025) apkopotas desmit pēdējo gadu dziesmas, tostarp \"Pietura pie Laimas\", kas tapusi kā \"Miera ielas\" turpinājums. Albums tika nominēts \"Zelta mikrofonam\" kā gada popmūzikas albums."
+}
+},
+"kautkaili": {
+"id": "kautkaili",
+"name": "Kautkaili",
+"country": "LV",
+"years": "2020s–",
+"genre": "Alternative pop, soul",
+"sp": "6TEN0WFRF6LcgKwcw0nAyX",
+"wiki": {
+"lv": "Kautkaili"
+},
+"disc": [
+{
+"y": "2023",
+"t": "Personas kods"
+},
+{
+"y": "2026",
+"t": "Visas pasaules jūtas"
+}
+],
+"links": [
+{
+"n": "kautkaili.lv",
+"u": "https://kautkaili.lv/"
+}
+],
+"src": [
+{
+"n": "lv.wikipedia.org",
+"u": "https://lv.wikipedia.org/wiki/Kautkaili"
+},
+{
+"n": "lsm.lv",
+"u": "https://www.lsm.lv/raksts/kultura/muzika/13.11.2026-kapumos-un-kritumos-izdzivotas-emocijas-grupa-kautkaili-par-albumu-visas-pasaules-jutas.a671815/"
+},
+{
+"n": "riga.lv",
+"u": "https://www.riga.lv/lv/notikums/muzikalie-parki-grupa-kautkaili"
+},
+{
+"n": "diena.lv",
+"u": "https://diena.lv/raksts/kd/muzika/grupa-kautkaili-izdod-jaunu-albumu-un-izzino-koncertu-siguldas-pilsdrupu-estrade"
+}
+],
+"bio": {
+"en": "Kautkaili is a Riga trio of singer Kristīne Pāže, Didzis Bardo and Krists Krūskops. The band plays with nostalgia, blending the Latvian alternative pop of the 1990s with soul and modern production, with Kristīne's velvety voice at its core. Their debut album \"Personas kods\" (November 2023) was nominated for the Golden Microphone as pop album of the year and won the audience vote at the Austra awards; it was followed by two sold-out concerts at Palladium and the acoustic tour \"Kur klusums zied\". In early 2026 they took second place in Supernova, Latvia's Eurovision selection, with \"Te un tagad\". Their second album, \"Visas pasaules jūtas\" (All the World's Feelings), came out on 30 October 2026, with ten songs about relationships and change written over three years, including \"Piestāv tev\".",
+"ru": "Kautkaili — рижское трио: певица Кристине Паже, Дидзис Бардо и Кристс Крускопс. Группа играет с ностальгией, соединяя латышский альтернативный поп 1990-х с соулом и современным звучанием; в центре — бархатный голос Кристине. Дебютный альбом «Personas kods» (ноябрь 2023) номинировался на «Золотой микрофон» как поп-альбом года и победил в зрительском голосовании премии Austra; за ним последовали два аншлаговых концерта в Palladium и акустический тур «Kur klusums zied». В начале 2026 года группа заняла второе место в Supernova — латвийском отборе на «Евровидение» — с песней «Te un tagad». Второй альбом «Visas pasaules jūtas» («Все чувства мира») вышел 30 октября 2026 года: десять песен об отношениях и переменах, написанных за три года, в том числе «Piestāv tev».",
+"lv": "\"Kautkaili\" ir Rīgas trio – dziedātāja Kristīne Pāže, Didzis Bardo un Krists Krūskops. Grupas pamatā ir eksperimenti ar nostalģiju, sakausējot latviešu 90. gadu alternatīvo popmūziku ar soulmūziku un mūsdienīgu skanējumu, bet tās kodols ir Kristīnes samtainā balss. Debijas albums \"Personas kods\" (2023. gada novembris) saņēma \"Zelta mikrofona\" nomināciju kā gada popmūzikas albums un uzvarēja \"Austras balvas\" publikas balsojumā; tam sekoja divi izpārdoti koncerti \"Palladium\" un elektroakustiskā tūre \"Kur klusums zied\". 2026. gada sākumā grupa ar dziesmu \"Te un tagad\" ieguva 2. vietu \"Supernovā\". Otrais albums \"Visas pasaules jūtas\" iznāca 2026. gada 30. oktobrī – desmit trīs gadu laikā tapušas dziesmas par attiecībām un pārmaiņām, tostarp \"Piestāv tev\"."
+}
+},
+"vestnieks": {
+"id": "vestnieks",
+"name": "Vēstnieks",
+"country": "LV",
+"years": "2020s–",
+"genre": "Pop, synth-pop",
+"sp": "2NHFFkxwZdIrxsI5ginzAj",
+"wiki": {},
+"disc": [
+{
+"y": "2024",
+"t": "FM Nostalģija"
+}
+],
+"links": [],
+"src": [
+{
+"n": "pieci.lv",
+"u": "https://pieci.lv/lv/lr5/raksts/izstasti-albumu/vestnieks-stasta-fm-nostalgija.a194852/"
+},
+{
+"n": "lsm.lv",
+"u": "https://www.lsm.lv/raksts/kultura/muzika/31.12.2024-24-pasmaju-muzikas-albumi-kurus-klausities-ari-2025-gada.a581677/"
+},
+{
+"n": "parmuziku.lv",
+"u": "https://parmuziku.lv/muzikas-zinas/latvija/vestnieks-izdod-uzreiz-divas-jaunas-dziesmas-9940"
+},
+{
+"n": "musiclatvia.lv",
+"u": "https://musiclatvia.lv/duo-bel-tempo-un-vestnieks-izdod-dejojamu-dziesmu-hz3000/"
+},
+{
+"n": "latgalesgors.lv",
+"u": "https://www.latgalesgors.lv/lv/imanta-kalnina-jubilejas-koncerts-kristine-paze-rudolfs-macats-un-grupa-ezeri-0"
+}
+],
+"bio": {
+"en": "Vēstnieks (The Messenger) is the project of Riga musician and producer Rūdolfs Macats, son of the producer, multi-instrumentalist and composer Raimonds Macats. His first full-length album, \"FM Nostalģija\", came out on 17 July 2024: he wrote, produced and arranged the songs himself, gathered a large band and young singers such as Julianna Tīruma, and played with clean sound and dissonance to evoke a radio signal drifting in and out. The record is dedicated to the greats of Latvian music, to his father and to lovers of the 1980s and 1990s, and echoes the sounds of his childhood, when his father played with Olga Rajecka; it was nominated for the Golden Microphone as pop album of the year. Macats also co-arranged, with the band Ezeri and Kristīne Pāže, the concert programme for Imants Kalniņš's 80th birthday, and has worked with the duo Bel Tempo (\"HZ3000\") and with JULIANNA (\"Tu pievelc\", 2025).",
+"ru": "Vēstnieks («Вестник») — проект рижского музыканта и продюсера Рудольфа Мацатса, сына продюсера, мультиинструменталиста и композитора Раймонда Мацатса. Его первый полноформатный альбом «FM Nostalģija» вышел 17 июля 2024 года: песни он написал, спродюсировал и аранжировал сам, собрал большой состав и молодых певиц вроде Юлианны Тирумы и играл с чистотой звука и диссонансом, чтобы напомнить радиосигнал, который то уплывает, то возвращается. Альбом посвящён великим латвийским музыкантам, отцу и всем, кто любит 1980-е и 1990-е, и отражает звуки детства Рудольфа, когда его отец играл вместе с Ольгой Раецкой; он номинировался на «Золотой микрофон» как поп-альбом года. Вместе с группой Ezeri и Кристине Паже Мацатс сделал аранжировки концертной программы к 80-летию Иманта Калныньша, а также работал с дуэтом Bel Tempo («HZ3000») и с JULIANNA («Tu pievelc», 2025).",
+"lv": "Vēstnieks ir Rīgas mūziķa un producenta Rūdolfa Macata projekts; viņš ir mūzikas producenta, multiinstrumentālista un komponista Raimonda Macata dēls. Pirmais pilnmetrāžas albums \"FM Nostalģija\" iznāca 2024. gada 17. jūlijā: dziesmas viņš pats sarakstījis, producējis un aranžējis, pulcējot plašu mūziķu sastāvu un jaunas dziedātājas, piemēram, Juliannu Tīrumu, un spēlējoties ar skaņas tīrību un disonansi, lai atgādinātu radio signālu, kas brīžiem aizplūst. Albums veltīts Latvijas mūzikas dižgariem, tēvam un visiem 80. un 90. gadu cienītājiem, un tas atspoguļo Rūdolfa bērnības skaņas, kad tēvs muzicēja kopā ar Olgu Rajecku; tas tika nominēts \"Zelta mikrofonam\" kā gada popmūzikas albums. Kopā ar grupu \"Ezeri\" un Kristīni Pāži Macats veidoja aranžijas Imanta Kalniņa 80. jubilejas koncertprogrammai, kā arī sadarbojies ar duetu \"Bel Tempo\" (\"HZ3000\") un JULIANNA (\"Tu pievelc\", 2025)."
+}
 }
 }
 }
